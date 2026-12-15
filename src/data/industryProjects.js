@@ -121,7 +121,7 @@ export const projects = [
                     ],
                 },
                 {
-                    // Still from the project film at 1:47.5 (public/videos/industry-projects/medicar.mp4)
+                    // Still from the project film at 1:49.5 (public/videos/industry-projects/medicar.mp4)
                     src: assetUrl('/images/projects/industry/medicar/lidar-pointcloud.webp'),
                     focus: '68% 60%',
                     label: ['Lidar-Sicht', 'Lidar view'],
