@@ -193,6 +193,47 @@ export const news = [
         people: ['zenkner', 'sesterhenn', 'grams', 'knab', 'marton', 'bartelt'],
     },
     {
+        slug: 'tfm-survey-website',
+        // The site went online in December 2026; the paper is not out yet.
+        // When it is, add it to publications.json and to the first thread on
+        // /core-tab (src/pages/CoreTab.jsx).
+        date: '2026-12',
+        tag: ['Forschung', 'Research'],
+        title: [
+            'tfm-survey.org ist online: ein Living Survey zu tabellarischen Foundation Models',
+            'tfm-survey.org is online: a living survey of tabular foundation models',
+        ],
+        teaser: [
+            'Die Website zu unserem Survey beschreibt tabellarische Foundation Models nach einer gemeinsamen Taxonomie: Architekturen, Benchmarks und Abstammung, mit einem Kurationseintrag pro Modell. Das Paper folgt.',
+            'The website of our survey describes tabular foundation models by one shared taxonomy: architectures, benchmarks and ancestry, with one curation record per model. The paper will follow.',
+        ],
+        lead: [
+            '[tfm-survey.org](https://tfm-survey.org) ist online: die Website zu „Tabular Foundation Models for Prediction: A Living Survey“. Tabellarische Foundation Models sind vortrainierte Modelle, die eine neue Tabelle anhand ihrer gelabelten Zeilen vorhersagen, ohne auf ihr trainiert zu werden.',
+            '[tfm-survey.org](https://tfm-survey.org) is online: the website of “Tabular Foundation Models for Prediction: A Living Survey”. Tabular foundation models are pretrained models that make predictions on a new table from its labelled rows, without training on it.',
+        ],
+        body: [
+            [
+                'Der Survey beschreibt jedes Modell anhand derselben sechs Module: Pretraining, Input, Compression, In-Context Learning, Output und Harness. Die [Taxonomie](https://tfm-survey.org/curation/taxonomy/) zeigt, welche Entscheidungen die Modelle in jedem Modul treffen. Die [Architekturen](https://tfm-survey.org/curation/architectures) sind in einem einheitlichen Standard gezeichnet und lassen sich nebeneinander vergleichen.',
+                'The survey describes every model by the same six modules: pretraining, input, compression, in-context learning, output and harness. The [taxonomy](https://tfm-survey.org/curation/taxonomy/) shows which choices the models make in each module. The [architectures](https://tfm-survey.org/curation/architectures) are drawn in one common standard and can be compared side by side.',
+            ],
+            [
+                'Weitere Seiten zeigen, wo die Modelle auf öffentlichen [Benchmarks](https://tfm-survey.org/curation/benchmarks) stehen, wann sie erschienen sind, [welches Modell auf welchem aufbaut](https://tfm-survey.org/curation/ancestry) und woher sie kommen. Hinter jedem Modell steht ein Kurationseintrag, dessen Werte mit Belegen aus Paper und Code hinterlegt sind: Die [Kurationstabelle](https://tfm-survey.org/curation/) zeigt sie alle, und jedes Modell hat [eine eigene Seite](https://tfm-survey.org/models/).',
+                'Further pages show where the models stand on public [benchmarks](https://tfm-survey.org/curation/benchmarks), when they were released, [which model builds on which](https://tfm-survey.org/curation/ancestry) and where they come from. Behind every model is a curation record whose values are backed by evidence from the paper and the code: the [curation table](https://tfm-survey.org/curation/) shows all of them, and every model has [a page of its own](https://tfm-survey.org/models/).',
+            ],
+            [
+                'Der Survey ist als Living Survey angelegt: Er wächst mit jedem neuen Modell. Er ist die gemeinsame Arbeit von 15 Autorinnen und Autoren. Aus dem CORE-Netzwerk sind Markus Herre als Erstautor, Sascha Marton, Patrick Knab und Christian Bartelt beteiligt. Das zugehörige Paper folgt.',
+                'The survey is a living one: it grows with every new model. It is the joint work of 15 authors. From the CORE network, Markus Herre as first author, Sascha Marton, Patrick Knab and Christian Bartelt are among them. The accompanying paper will follow.',
+            ],
+        ],
+        image: '/images/news/tfm-survey-website.webp',
+        imageFit: 'figure',
+        imageAlt: [
+            'Die Taxonomie des Surveys als Diagramm: Das Pretraining-Modul liefert den Prior; im Harness-Modul folgen Input-, Compression-, ICL- und Output-Modul aufeinander, von den Zieldaten bis zur Vorhersage',
+            'The survey’s taxonomy as a diagram: the pretraining module provides the prior; inside the harness module, the input, compression, ICL and output modules follow one another, from the target data to the prediction',
+        ],
+        people: ['herre', 'marton', 'knab', 'bartelt'],
+    },
+    {
         slug: 'ecml-pkdd-2026-transduction-induction',
         date: '2026-09',
         tag: ['Publikationen', 'Publications'],
