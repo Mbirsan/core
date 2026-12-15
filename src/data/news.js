@@ -14,8 +14,8 @@
  * required: consumers sort by `date`.
  *
  * Optional per item: `imageCredit` ([de, en] caption under the article photo),
- * `featured: true` puts the item on the homepage ahead of
- * newer ones (the homepage shows four), `logo` ({ src, alt }) for an organisation badge,
+ * `featured: true` keeps the item on the homepage, in the last of its four
+ * places, when newer ones would push it off, `logo` ({ src, alt }) for an organisation badge,
  * `imageFocus` (CSS object-position), `imageFit` ('contain': logo shown whole with air; 'figure': paper figure
  * shown whole, edge to edge),
  * `cta`, `people` (team.js slugs).
@@ -74,7 +74,6 @@ export const news = [
     },
     {
         slug: 'sascha-marton-nvidia',
-        featured: true,
         date: '2026-11',
         tag: ['Team', 'Team'],
         title: [
@@ -127,10 +126,9 @@ export const news = [
         people: ['marton', 'bartelt'],
     },
     {
-        // Listed after the Sascha Marton item on purpose: same month, both
-        // featured, and the sort is stable, so array order decides.
+        // Listed after the Sascha Marton item on purpose: same month, and the
+        // sort is stable, so array order decides.
         slug: 'neurips-2026',
-        featured: true,
         date: '2026-11',
         tag: ['Publikationen', 'Publications'],
         title: [
@@ -490,7 +488,15 @@ export const news = [
 
 export const newsByDate = [...news].sort((a, b) => b.date.localeCompare(a.date))
 
-/** Homepage order: featured items first (newest first), then everything else by date. */
-export const homepageNews = [...newsByDate.filter((item) => item.featured), ...newsByDate.filter((item) => !item.featured)]
+/** How many news items the homepage shows. */
+const HOMEPAGE_NEWS = 4
+
+const featuredNews = newsByDate.filter((item) => item.featured).slice(0, HOMEPAGE_NEWS)
+
+/** The homepage's items in order: the newest by date, then the featured ones in the last places. */
+export const homepageNews = [
+    ...newsByDate.filter((item) => !item.featured).slice(0, HOMEPAGE_NEWS - featuredNews.length),
+    ...featuredNews,
+]
 
 export const findNews = (slug) => news.find((item) => item.slug === slug)

@@ -134,7 +134,7 @@ the paper says otherwise (`memberInstitutionDefaults` in
 ## News
 
 File: `src/data/news.js`. Each item gets its own page at `/news/<slug>`, and
-the newest four show on the network home page.
+the network home page shows four: the newest, then any `featured` ones.
 
 ```js
 {
@@ -156,11 +156,11 @@ the newest four show on the network home page.
   with `/` stays on the site; anything else opens in a new tab.
 - **Headline style for an accepted paper:** "Our paper … has been accepted at
   …".
-- **Optional fields:** `featured: true` (on the home page ahead of newer
-  items), `imageFit: 'figure'` (a paper figure, shown whole) or `'contain'` (a
-  logo, shown whole with air), `imageFocus`, `imageCredit`, `logo`, `cta`,
-  `people` (slugs from `team.js`). The comment at the top of the file explains
-  each.
+- **Optional fields:** `featured: true` (stays on the home page, in the last
+  of its four places, when newer items would push it off), `imageFit: 'figure'`
+  (a paper figure, shown whole) or `'contain'` (a logo, shown whole with air),
+  `imageFocus`, `imageCredit`, `logo`, `cta`, `people` (slugs from `team.js`).
+  The comment at the top of the file explains each.
 
 ## Contacts and positions
 
