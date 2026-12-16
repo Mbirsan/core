@@ -469,6 +469,20 @@ const members = [
     email: 'shidan.chen@tu-clausthal.de',
     links: {}
   },
+  {
+    id: 26,
+    name: 'Xinyi Gao',
+    slug: 'xinyi-gao',
+    title: 'Student Assistant',
+    roleCategory: 'research_assistant',
+    affiliations: [
+      { institution: institutions.TUC, department: 'Institute for Software and Systems Engineering' }
+    ],
+    photo: '/members/xinyi-gao.webp',
+    bio: 'Student assistant at TU Clausthal, tutoring the exercise sessions of Informatik I / Grundlagen der Informatik.',
+    email: '',
+    links: {}
+  },
   // Support staff
   {
     id: 20,
