@@ -150,6 +150,7 @@ export const roleLabel = (m) => {
         'PhD Student': ['Doktorand:in', 'PhD student'],
         'PhD Student (External)': ['Externe Promotion', 'External PhD student'],
         'Research Assistant': ['Wiss. Hilfskraft', 'Research assistant'],
+        'Student Assistant': ['Studentische Hilfskraft', 'Student assistant'],
         'Administrative Assistant': ['Sekretariat', 'Administrative assistant'],
         'IT Specialist': ['IT', 'IT specialist'],
     }
