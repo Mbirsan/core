@@ -6,8 +6,13 @@ import {
 } from "react-icons/fa";
 import assetUrl from "../../utils/assetUrl";
 import LazyVideo from "../../components/common/LazyVideo";
+import ThemedLogo from "../../components/common/ThemedLogo";
 import { useLanguage } from "../../i18n/useLanguage";
 import { features } from "../../config/features";
+
+// The `image` of a project that has no picture yet. ProjectCard shows it through
+// ThemedLogo, so its lettering stays readable in dark mode.
+const CORE_LOGO = assetUrl("/logos/core/light-background/core.svg");
 
 const activeProjects = [
   {
@@ -46,7 +51,7 @@ const activeProjects = [
     titleDe: "FastMile",
     tag: "Intermodal Mobility / LLMs",
     tagDe: "Intermodale Mobilität / LLMs",
-    image: assetUrl("/logos/core/light-background/core.svg"),
+    image: CORE_LOGO,
     description:
       "A planned real-time routing platform that merges data from several mobility providers into one door-to-door chain, and uses language models to handle disruptions, cancellations, and events.",
     descriptionDe:
@@ -301,17 +306,27 @@ const ProjectCard = ({ project, className, upcoming = false }) => {
         />
       )}
       <div className="relative aspect-[16/6] overflow-hidden bg-slate-100">
-        <img
-          src={project.image}
-          alt={pick(project.title, project.titleDe)}
-          loading="lazy"
-          decoding="async"
-          className={`h-full w-full transition duration-500 ${
-            project.placeholder
-              ? "object-contain p-10 opacity-35 blur-[1px] grayscale"
-              : "object-cover group-hover:scale-105"
-          }`}
-        />
+        {project.image === CORE_LOGO ? (
+          <ThemedLogo
+            name="core"
+            alt="CORE"
+            loading="lazy"
+            decoding="async"
+            className={`h-full w-full object-contain px-6 pt-11 transition duration-500 group-hover:scale-105 ${upcoming ? "pb-11" : "pb-4"}`}
+          />
+        ) : (
+          <img
+            src={project.image}
+            alt={pick(project.title, project.titleDe)}
+            loading="lazy"
+            decoding="async"
+            className={`h-full w-full transition duration-500 ${
+              project.placeholder
+                ? "object-contain p-10 opacity-35 blur-[1px] grayscale"
+                : "object-cover group-hover:scale-105"
+            }`}
+          />
+        )}
         <span className="absolute left-3 top-3 z-20 rounded-full bg-slate-950/75 px-3 py-1 text-xs font-bold text-white">
           {pick(project.tag, project.tagDe)}
         </span>
