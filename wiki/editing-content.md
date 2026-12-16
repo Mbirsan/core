@@ -186,7 +186,7 @@ member of ([site-structure.md](site-structure.md)).
 | What | Where |
 |---|---|
 | Industry and funded projects (`/industry-projects`) | `src/data/industryProjects.js` |
-| Student projects (`/ai-team-projects`) | `activeProjects` and `archiveProjects` in `src/pages/tuc/AiTeamProjects.jsx`; each project page is `src/pages/tuc/projects/<Name>Project.jsx` |
+| Student projects (`/ai-team-projects`) | `activeProjects`, `upcomingProjects` (start next semester) and `archiveProjects` in `src/pages/tuc/AiTeamProjects.jsx`; each project page is `src/pages/tuc/projects/<Name>Project.jsx` |
 | Lab demonstrations on CORE Labs | `src/data/demonstrations.js` |
 
 A new project page is a new address: it needs a `<Route>` in `App.jsx` and an

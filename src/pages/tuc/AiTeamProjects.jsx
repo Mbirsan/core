@@ -26,22 +26,6 @@ const activeProjects = [
     placeholder: false,
   },
   {
-    id: "project-2",
-    title: "Visual Human Awareness Estimation for Mobile Robots",
-    titleDe:
-      "Visuelle Schätzung menschlicher Aufmerksamkeit für mobile Roboter",
-    tag: "AI Team / Cognitive Robotics",
-    tagDe: "AI-Team / Kognitive Robotik",
-    image: assetUrl("/images/projects/human-awareness-detection/intro.webp"),
-    description:
-      "A vision-based system combining person tracking, gaze, head and body orientation, motion, and gestures to estimate whether nearby people appear aware of a mobile robot.",
-    descriptionDe:
-      "Ein visionsbasiertes System kombiniert Personenverfolgung, Blickrichtung, Kopf- und Körperorientierung, Bewegung und Gesten, um einzuschätzen, ob Menschen in der Nähe einen mobilen Roboter wahrzunehmen scheinen.",
-    link: "/ai-team-projects/human-awareness-detection",
-    placeholder: false,
-    upcoming: true,
-  },
-  {
     id: "lectra",
     title: "LECTRA",
     titleDe: "LECTRA",
@@ -69,6 +53,28 @@ const activeProjects = [
       "Eine geplante Echtzeit-Routing-Plattform, die Daten mehrerer Mobilitätsdienstleister zu einer durchgehenden Wegekette verbindet und Störungen, Ausfälle und Veranstaltungen mithilfe von Sprachmodellen behandelt.",
     link: "/ai-team-projects/fastmile",
     pdfUrl: assetUrl("/documents/project-descriptions/fastmile-project-pitch.pdf"),
+    placeholder: false,
+  },
+];
+
+// Projects that start next semester: same fields as activeProjects. Move an
+// entry up into activeProjects when its semester begins. While this list is
+// empty the section is not rendered; then also remove its dot in
+// components/common/RightSidebar.jsx.
+const upcomingProjects = [
+  {
+    id: "human-awareness-detection",
+    title: "Visual Human Awareness Estimation for Mobile Robots",
+    titleDe:
+      "Visuelle Schätzung menschlicher Aufmerksamkeit für mobile Roboter",
+    tag: "AI Team / Cognitive Robotics",
+    tagDe: "AI-Team / Kognitive Robotik",
+    image: assetUrl("/images/projects/human-awareness-detection/intro.webp"),
+    description:
+      "A vision-based system combining person tracking, gaze, head and body orientation, motion, and gestures to estimate whether nearby people appear aware of a mobile robot.",
+    descriptionDe:
+      "Ein visionsbasiertes System kombiniert Personenverfolgung, Blickrichtung, Kopf- und Körperorientierung, Bewegung und Gesten, um einzuschätzen, ob Menschen in der Nähe einen mobilen Roboter wahrzunehmen scheinen.",
+    link: "/ai-team-projects/human-awareness-detection",
     placeholder: false,
   },
 ];
@@ -185,7 +191,7 @@ const testimonials = [
   assetUrl("/videos/testimonials/Student-Testim-3.mp4"),
 ];
 
-const activeProjectGridClass = (count) => {
+const projectGridClass = (count) => {
   if (count === 1) return "mx-auto max-w-xl grid-cols-1";
   if (count === 2 || count === 4) {
     return "mx-auto max-w-[60rem] sm:grid-cols-2 lg:grid-cols-2";
@@ -193,7 +199,7 @@ const activeProjectGridClass = (count) => {
   return "sm:grid-cols-2 lg:grid-cols-6";
 };
 
-const activeProjectCardClass = (count, index) => {
+const projectCardClass = (count, index) => {
   if (count < 3 || count === 4) return "";
 
   const remainder = count % 3;
@@ -270,9 +276,102 @@ const Media = ({ project, title }) => {
   );
 };
 
-const AiTeamProjects = () => {
+// One card in the "Active Projects" and "Upcoming Projects" grids.
+const ProjectCard = ({ project, className, upcoming = false }) => {
   const { pick } = useLanguage();
   const navigate = useNavigate();
+
+  return (
+    <article
+      onClick={(event) => {
+        if (project.placeholder || !project.link) return
+        if (event.target.closest("a")) return
+        navigate(project.link)
+      }}
+      className={`group relative flex h-full flex-col overflow-hidden rounded-lg bg-white shadow-lg shadow-slate-200/70 ${className} ${
+        project.placeholder
+          ? "border border-dashed border-slate-300 bg-white/70"
+          : `border border-slate-200 transition duration-300 hover:-translate-y-1 hover:shadow-xl ${project.link ? "cursor-pointer" : ""}`
+      }`}
+    >
+      {project.placeholder && (
+        <div
+          className="pointer-events-none absolute inset-0 z-10 bg-white/25 backdrop-blur-[1.5px]"
+          aria-hidden="true"
+        />
+      )}
+      <div className="relative aspect-[16/6] overflow-hidden bg-slate-100">
+        <img
+          src={project.image}
+          alt={pick(project.title, project.titleDe)}
+          loading="lazy"
+          decoding="async"
+          className={`h-full w-full transition duration-500 ${
+            project.placeholder
+              ? "object-contain p-10 opacity-35 blur-[1px] grayscale"
+              : "object-cover group-hover:scale-105"
+          }`}
+        />
+        <span className="absolute left-3 top-3 z-20 rounded-full bg-slate-950/75 px-3 py-1 text-xs font-bold text-white">
+          {pick(project.tag, project.tagDe)}
+        </span>
+        {project.placeholder && (
+          <span className="absolute bottom-3 right-3 z-20 rounded-full bg-white/90 px-3 py-1 text-xs font-bold text-slate-700 shadow-sm">
+            {pick("Coming soon", "Demnächst")}
+          </span>
+        )}
+        {upcoming && (
+          <span className="absolute bottom-3 right-3 z-20 rounded-full bg-primary-700 px-3 py-1 text-xs font-bold text-white shadow-sm">
+            {pick("Coming next semester", "Ab nächstem Semester")}
+          </span>
+        )}
+      </div>
+      <div className="relative z-20 flex flex-1 flex-col p-3.5">
+        <h3 className="mb-1 line-clamp-2 text-lg font-bold leading-6 text-primary-700">
+          {project.link ? (
+            <Link
+              to={project.link}
+              className="transition hover:text-primary-900"
+            >
+              {pick(project.title, project.titleDe)}
+            </Link>
+          ) : (
+            pick(project.title, project.titleDe)
+          )}
+        </h3>
+        <p className="line-clamp-2 text-sm leading-5 text-slate-600">
+          {pick(project.description, project.descriptionDe)}
+        </p>
+        <div className="mt-auto flex items-center justify-between gap-2 pt-2">
+          {project.link && (
+            <Link
+              to={project.link}
+              className="inline-flex items-center gap-2 text-sm font-bold text-primary-700 transition hover:text-primary-900"
+            >
+              {pick("View project", "Projekt ansehen")}
+              <FaArrowRight className="h-3 w-3" aria-hidden="true" />
+            </Link>
+          )}
+          {project.pdfUrl && (
+            <a
+              href={project.pdfUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              title={pick("Download project pitch (PDF)", "Projekt-Pitch herunterladen (PDF)")}
+              className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 px-2.5 py-1 text-xs font-bold text-slate-600 transition hover:border-primary-300 hover:text-primary-700"
+            >
+              <FaDownload className="h-3 w-3" aria-hidden="true" />
+              PDF
+            </a>
+          )}
+        </div>
+      </div>
+    </article>
+  );
+};
+
+const AiTeamProjects = () => {
+  const { pick } = useLanguage();
   const scrollToSection = (id) => {
     document
       .getElementById(id)
@@ -454,99 +553,53 @@ const AiTeamProjects = () => {
           </div>
 
           <div
-            className={`grid items-stretch gap-6 ${activeProjectGridClass(activeProjects.length)}`}
+            className={`grid items-stretch gap-6 ${projectGridClass(activeProjects.length)}`}
           >
             {activeProjects.map((project, index) => (
-              <article
+              <ProjectCard
                 key={project.id}
-                onClick={(event) => {
-                  if (project.placeholder || !project.link) return
-                  if (event.target.closest("a")) return
-                  navigate(project.link)
-                }}
-                className={`group relative flex h-full flex-col overflow-hidden rounded-lg bg-white shadow-lg shadow-slate-200/70 ${activeProjectCardClass(activeProjects.length, index)} ${
-                  project.placeholder
-                    ? "border border-dashed border-slate-300 bg-white/70"
-                    : `border border-slate-200 transition duration-300 hover:-translate-y-1 hover:shadow-xl ${project.link ? "cursor-pointer" : ""}`
-                }`}
-              >
-                {project.placeholder && (
-                  <div
-                    className="pointer-events-none absolute inset-0 z-10 bg-white/25 backdrop-blur-[1.5px]"
-                    aria-hidden="true"
-                  />
-                )}
-                <div className="relative aspect-[16/6] overflow-hidden bg-slate-100">
-                  <img
-                    src={project.image}
-                    alt={pick(project.title, project.titleDe)}
-                    loading="lazy"
-                    decoding="async"
-                    className={`h-full w-full transition duration-500 ${
-                      project.placeholder
-                        ? "object-contain p-10 opacity-35 blur-[1px] grayscale"
-                        : "object-cover group-hover:scale-105"
-                    }`}
-                  />
-                  <span className="absolute left-3 top-3 z-20 rounded-full bg-slate-950/75 px-3 py-1 text-xs font-bold text-white">
-                    {pick(project.tag, project.tagDe)}
-                  </span>
-                  {project.placeholder && (
-                    <span className="absolute bottom-3 right-3 z-20 rounded-full bg-white/90 px-3 py-1 text-xs font-bold text-slate-700 shadow-sm">
-                      {pick("Coming soon", "Demnächst")}
-                    </span>
-                  )}
-                  {project.upcoming && (
-                    <span className="absolute bottom-3 right-3 z-20 rounded-full bg-primary-700 px-3 py-1 text-xs font-bold text-white shadow-sm">
-                      {pick("Coming next semester", "Ab nächstem Semester")}
-                    </span>
-                  )}
-                </div>
-                <div className="relative z-20 flex flex-1 flex-col p-3.5">
-                  <h3 className="mb-1 line-clamp-2 text-lg font-bold leading-6 text-primary-700">
-                    {project.link ? (
-                      <Link
-                        to={project.link}
-                        className="transition hover:text-primary-900"
-                      >
-                        {pick(project.title, project.titleDe)}
-                      </Link>
-                    ) : (
-                      pick(project.title, project.titleDe)
-                    )}
-                  </h3>
-                  <p className="line-clamp-2 text-sm leading-5 text-slate-600">
-                    {pick(project.description, project.descriptionDe)}
-                  </p>
-                  <div className="mt-auto flex items-center justify-between gap-2 pt-2">
-                    {project.link && (
-                      <Link
-                        to={project.link}
-                        className="inline-flex items-center gap-2 text-sm font-bold text-primary-700 transition hover:text-primary-900"
-                      >
-                        {pick("View project", "Projekt ansehen")}
-                        <FaArrowRight className="h-3 w-3" aria-hidden="true" />
-                      </Link>
-                    )}
-                    {project.pdfUrl && (
-                      <a
-                        href={project.pdfUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        title={pick("Download project pitch (PDF)", "Projekt-Pitch herunterladen (PDF)")}
-                        className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 px-2.5 py-1 text-xs font-bold text-slate-600 transition hover:border-primary-300 hover:text-primary-700"
-                      >
-                        <FaDownload className="h-3 w-3" aria-hidden="true" />
-                        PDF
-                      </a>
-                    )}
-                  </div>
-                </div>
-              </article>
+                project={project}
+                className={projectCardClass(activeProjects.length, index)}
+              />
             ))}
           </div>
         </div>
       </section>
+
+      {upcomingProjects.length > 0 && (
+        <section
+          id="upcoming-projects"
+          className="scroll-mt-24 bg-slate-50 pb-14 pt-4 md:pb-16"
+        >
+          <div className="container mx-auto max-w-6xl px-6 md:px-10">
+            <div className="mb-8 text-center">
+              <h2 className="text-3xl font-light">
+                {pick("Upcoming Projects", "Kommende Projekte")}
+              </h2>
+              <div className="mx-auto mt-3 h-1 w-20 rounded-full bg-primary-600" />
+              <p className="mt-5 text-sm text-slate-500">
+                {pick(
+                  "Projects that start next semester.",
+                  "Projekte, die im nächsten Semester beginnen.",
+                )}
+              </p>
+            </div>
+
+            <div
+              className={`grid items-stretch gap-6 ${projectGridClass(upcomingProjects.length)}`}
+            >
+              {upcomingProjects.map((project, index) => (
+                <ProjectCard
+                  key={project.id}
+                  project={project}
+                  className={projectCardClass(upcomingProjects.length, index)}
+                  upcoming
+                />
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* Switched off, not removed: see showStudentTestimonials in
           config/features.js. */}

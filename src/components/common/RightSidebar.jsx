@@ -43,6 +43,7 @@ const ROUTE_SECTIONS = {
     '/ai-team-projects': [
         { id: 'hero', label: 'Overview' },
         { id: 'active-projects', label: 'Projects' },
+        { id: 'upcoming-projects', label: 'Upcoming' },
         // { id: 'testimonials', label: 'Voices' }, hidden with the section: see
         // showStudentTestimonials in config/features.js
         { id: 'archive', label: 'Archive' },

@@ -165,7 +165,7 @@ Current lists:
 |---|---|
 | `/`, `/network` | hero, news, research, network, team, contact |
 | `/core-robotics` | hero, initiative, dynamo, autonomous, augmentation, publications, cluj |
-| `/ai-team-projects` | hero, active-projects, archive (`testimonials` is switched off) |
+| `/ai-team-projects` | hero, active-projects, upcoming-projects, archive (`testimonials` is switched off; `upcoming-projects` only renders while `upcomingProjects` has an entry) |
 | `/compute-cluster` | hero, purpose, capabilities, sites, policies |
 
 When a section is added, removed, renamed or reordered on one of these pages,
