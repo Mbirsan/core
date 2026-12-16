@@ -181,7 +181,7 @@ const APPLY = [
         id: 'apply-hiwi',
         title: ['Studentische Hilfskraft', 'Student assistant'],
         to: 'Tobias Sesterhenn',
-        email: 'tobias.sesterhenn@tu-clausthal.de',
+        email: 'core-hr@isse.tu-clausthal.de',
         send: [
             ['Lebenslauf', 'CV'],
             ['Aktueller Notenspiegel', 'Current transcript of records'],
