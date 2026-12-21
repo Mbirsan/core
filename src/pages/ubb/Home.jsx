@@ -120,7 +120,8 @@ const displayName = (member) => (member.prefix ? `${member.prefix} ${member.name
 // have no card.
 const ReachLine = ({ member, className = '' }) => {
   const { pick } = useLanguage()
-  const cls = `inline-flex max-w-full items-center gap-2 break-all underline underline-offset-4 transition ${className}`
+  // relative z-10: above a name link stretched over the whole contact card.
+  const cls = `relative z-10 inline-flex max-w-full items-center gap-2 break-all underline underline-offset-4 transition ${className}`
   if (member.email) {
     return (
       <a href={`mailto:${member.email}`} className={cls}>
@@ -210,11 +211,11 @@ const UbbHome = () => {
                 'CORE Cluj hat jetzt einen Robotics Club. Studierende sind herzlich eingeladen mitzumachen.',
               )}
             </p>
-            <div className="mt-8 flex w-fit items-center gap-4 rounded-2xl border border-white/15 bg-white/5 py-3 pl-3 pr-6">
+            <div className={`relative mt-8 flex w-fit items-center gap-4 rounded-2xl border border-white/15 bg-white/5 py-3 pl-3 pr-6 transition ${hasCard(clubContact) ? 'group hover:border-white/30 hover:bg-white/10 has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-primary-400' : ''}`}>
               <MemberPhoto member={clubContact} className="h-14 w-14 shrink-0 rounded-full" />
               <div>
                 <p className="text-xs font-semibold text-slate-400">{pick('To join, get in touch with', 'Zum Mitmachen wenden Sie sich an')}</p>
-                <p className="font-semibold text-white"><MemberLink slug={clubContact.slug} className="transition-colors hover:text-primary-300">{displayName(clubContact)}</MemberLink></p>
+                <p className="font-semibold text-white"><MemberLink slug={clubContact.slug} className="transition-colors after:absolute after:inset-0 after:rounded-2xl after:content-[''] focus:outline-none group-hover:text-primary-300">{displayName(clubContact)}</MemberLink></p>
                 <p className="mt-0.5 text-sm"><ReachLine member={clubContact} className="text-primary-300 decoration-white/30 hover:decoration-primary-300" /></p>
               </div>
             </div>
@@ -271,11 +272,12 @@ const UbbHome = () => {
             {contacts.map((contact) => {
               const member = getMemberBySlug(contact.member)
               return (
-                <li key={contact.member} className="flex items-start gap-5 rounded-3xl border border-slate-200 bg-white p-6">
+                // With a business card, the whole contact card opens it.
+                <li key={contact.member} className={`relative flex items-start gap-5 rounded-3xl border border-slate-200 bg-white p-6 transition ${hasCard(member) ? 'group hover:-translate-y-0.5 hover:border-primary-300 hover:shadow-md has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-primary-400' : ''}`}>
                   <MemberPhoto member={member} className="h-16 w-16 shrink-0 rounded-full" />
                   <div className="min-w-0">
                     <p className={`${KICKER} text-site-900`}>{txt(contact.about)}</p>
-                    <p className="mt-1 text-lg font-bold text-slate-950"><MemberLink slug={member.slug} className="transition-colors hover:text-primary-700">{displayName(member)}</MemberLink></p>
+                    <p className="mt-1 text-lg font-bold text-slate-950"><MemberLink slug={member.slug} className="transition-colors after:absolute after:inset-0 after:rounded-3xl after:content-[''] focus:outline-none group-hover:text-primary-700">{displayName(member)}</MemberLink></p>
                     {contact.note && <p className="mt-1 text-sm leading-6 text-slate-600">{txt(contact.note)}</p>}
                     <p className="mt-1 text-sm"><ReachLine member={member} className="text-primary-700 decoration-primary-300 hover:decoration-primary-700" /></p>
                   </div>
