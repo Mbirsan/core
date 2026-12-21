@@ -51,7 +51,8 @@ const sites = [
 const COUNT_WORDS = { 2: ['Zwei', 'Two'], 3: ['Drei', 'Three'], 4: ['Vier', 'Four'], 5: ['Fünf', 'Five'] }
 
 const LinkIcons = ({ member }) => {
-  const iconClass = 'flex h-7 w-7 items-center justify-center rounded-full text-slate-500 transition hover:bg-primary-50 hover:text-primary-700'
+  // Above the name link, which is stretched over the whole card.
+  const iconClass = 'relative z-10 flex h-7 w-7 items-center justify-center rounded-full text-slate-500 transition hover:bg-primary-50 hover:text-primary-700'
   return (
     <div className="flex flex-wrap items-center justify-center gap-0.5">
       {member.email && (
@@ -303,7 +304,7 @@ const Home = () => {
               <li
                 key={member.id}
                 id={`member-${member.slug}`}
-                className={`relative flex scroll-mt-28 flex-col items-center rounded-xl border bg-white px-3 pb-3 pt-5 text-center shadow-sm transition hover:border-primary-200 hover:shadow-md ${
+                className={`group relative flex scroll-mt-28 flex-col items-center rounded-xl border bg-white px-3 pb-3 pt-5 text-center shadow-sm transition hover:-translate-y-0.5 hover:border-primary-300 hover:shadow-md has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-primary-400 ${
                   highlightedSlug === member.slug
                     ? 'border-primary-500 ring-2 ring-primary-400 ring-offset-2'
                     : 'border-slate-200'
@@ -316,7 +317,8 @@ const Home = () => {
                 </div>
                 <img src={assetUrl(member.photo)} alt={member.name} loading="lazy" decoding="async" className="h-16 w-16 rounded-full border border-slate-200 bg-slate-100 object-cover" />
                 <p className="mt-3 text-sm font-bold leading-5 text-slate-950">
-                  <MemberLink slug={member.slug} className="transition-colors hover:text-primary-700">{member.prefix ? `${member.prefix} ` : ''}{member.name}</MemberLink>
+                  {/* Stretched over the whole card: a click anywhere opens the business card. */}
+                  <MemberLink slug={member.slug} className="transition-colors after:absolute after:inset-0 after:rounded-xl after:content-[''] focus:outline-none group-hover:text-primary-700">{member.prefix ? `${member.prefix} ` : ''}{member.name}</MemberLink>
                 </p>
                 <p className="mt-0.5 text-xs font-semibold leading-5 text-primary-700">{member.title}</p>
                 <div className="mt-auto pt-2">
