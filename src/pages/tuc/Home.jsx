@@ -5,6 +5,7 @@ import { useLanguage } from '../../i18n/useLanguage'
 import ThirdPartyLogo from '../../components/common/ThirdPartyLogo'
 import ShellLink from '../../components/common/ShellLink'
 import { MemberPhoto, MemberLinks } from './home/shared'
+import MemberLink from '../../components/team/MemberLink'
 import { groupMembers, stats, hero, about, topics, work, affiliations, contact, groupPhoto, roleLabel, displayName } from './home/content'
 
 
@@ -26,7 +27,7 @@ const Person = ({ m, txt }) => (
     <li className="group flex items-center gap-4 rounded-xl p-3 transition hover:bg-site-100/50">
         <MemberPhoto member={m} className="h-16 w-16 shrink-0 rounded-full ring-2 ring-white shadow" />
         <div className="min-w-0">
-            <h3 className="font-semibold leading-snug">{displayName(m)}</h3>
+            <h3 className="font-semibold leading-snug"><MemberLink slug={m.slug} className="transition-colors hover:text-primary-700">{displayName(m)}</MemberLink></h3>
             <p className="text-sm text-slate-600">{txt(roleLabel(m))}</p>
             <MemberLinks member={m} className="-ml-2 text-slate-500 [&_a:hover]:bg-white [&_a:hover]:text-primary-700" />
         </div>
@@ -38,7 +39,7 @@ const LeadRow = ({ m, txt }) => (
     <div className="flex items-center gap-5 p-3">
         <MemberPhoto member={m} className="h-24 w-24 shrink-0 rounded-full ring-2 ring-white shadow" />
         <div className="min-w-0">
-            <h3 className="text-xl font-semibold leading-snug">{displayName(m)}</h3>
+            <h3 className="text-xl font-semibold leading-snug"><MemberLink slug={m.slug} className="transition-colors hover:text-primary-700">{displayName(m)}</MemberLink></h3>
             <p className="text-sm text-slate-600">{txt(roleLabel(m))}</p>
             <MemberLinks member={m} className="-ml-2 mt-1 text-slate-500 [&_a:hover]:bg-slate-100 [&_a:hover]:text-primary-700" />
         </div>

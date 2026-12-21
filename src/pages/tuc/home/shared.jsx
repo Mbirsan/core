@@ -1,5 +1,5 @@
-import { FaGithub, FaLinkedin, FaGlobe, FaEnvelope } from 'react-icons/fa'
-import { SiGooglescholar } from 'react-icons/si'
+import { FaEnvelope, FaRegIdCard } from 'react-icons/fa'
+import MemberLink from '../../../components/team/MemberLink'
 import assetUrl from '../../../utils/assetUrl'
 
 const initials = (name) => name.split(' ').map((n) => n[0]).join('').slice(0, 2)
@@ -26,34 +26,21 @@ export const MemberPhoto = ({ member, className = '', imgClassName = '', fallbac
     )
 }
 
-const LINKS = [
-    { key: 'email', icon: FaEnvelope, label: 'Email', href: (m) => (m.email ? `mailto:${m.email}` : null) },
-    { key: 'scholar', icon: SiGooglescholar, label: 'Google Scholar', href: (m) => m.links?.scholar },
-    { key: 'github', icon: FaGithub, label: 'GitHub', href: (m) => m.links?.github },
-    { key: 'linkedin', icon: FaLinkedin, label: 'LinkedIn', href: (m) => m.links?.linkedin },
-    { key: 'website', icon: FaGlobe, label: 'Website', href: (m) => m.links?.website },
-]
+const ICON_LINK = 'inline-flex h-8 w-8 items-center justify-center rounded-full transition-colors'
 
-// Icon links with a 32px hit area. Colour comes from className.
-export const MemberLinks = ({ member, className = '' }) => {
-    const items = LINKS.map((l) => ({ ...l, url: l.href(member) })).filter((l) => l.url)
-    if (!items.length) return null
-    return (
-        <div className={`flex flex-wrap items-center gap-1 ${className}`}>
-            {items.map(({ key, icon: Icon, label, url }) => (
-                <a
-                    key={key}
-                    href={url}
-                    target={key === 'email' ? undefined : '_blank'}
-                    rel="noreferrer"
-                    aria-label={`${member.name}: ${label}`}
-                    title={label}
-                    className="inline-flex h-8 w-8 items-center justify-center rounded-full transition-colors"
-                >
-                    <Icon size={15} />
-                </a>
-            ))}
-        </div>
-    )
-}
+// A person's two links: email and their business card, which carries the rest
+// (Scholar, ORCID, LinkedIn, X, GitHub, website). Icons with a 32px hit area;
+// colour comes from className.
+export const MemberLinks = ({ member, className = '' }) => (
+    <div className={`flex flex-wrap items-center gap-1 ${className}`}>
+        {member.email && (
+            <a href={`mailto:${member.email}`} aria-label={`${member.name}: Email`} title="Email" className={ICON_LINK}>
+                <FaEnvelope size={15} />
+            </a>
+        )}
+        <MemberLink slug={member.slug} aria-label={`${member.name}: Business card`} title="Business card" className={ICON_LINK}>
+            <FaRegIdCard size={16} />
+        </MemberLink>
+    </div>
+)
 

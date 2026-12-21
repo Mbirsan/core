@@ -7,6 +7,7 @@ import PublicationsSection from '../components/publications/PublicationsSection'
 import DemonstrationsSection from '../components/demonstrations/DemonstrationsSection'
 import assetUrl from '../utils/assetUrl'
 import { useLanguage } from '../i18n/useLanguage'
+import MemberLink from '../components/team/MemberLink'
 
 // Institutions card lists the PIs, grouped by site: Bartelt + Kunze (TUC),
 // Sacarea (UBB), Lüdtke (Rostock). The operations contact is a PhD student, so
@@ -39,11 +40,6 @@ const JUMPS = [
   { href: '#publications', label: ['Publikationen', 'Publications'] },
   { href: '#initiative', label: ['Beteiligte', 'People'] },
 ]
-
-// Every person here links to their card in the CORE Network team grid, which
-// Home.jsx scrolls to and ring-highlights off this hash. There is still no
-// per-member detail route (see wiki/open-issues.md, "A page per person"), so the grid is the target.
-const memberLink = (member) => `/#member-${member.slug}`
 
 const CoreLabs = () => {
   const { pick } = useLanguage()
@@ -130,7 +126,7 @@ const CoreLabs = () => {
                       {pick('Operations & contact', 'Betrieb & Kontakt')}
                     </p>
                     <p className="mt-0.5 text-sm font-bold leading-tight text-slate-950">
-                      <Link to={memberLink(contact)} className="transition after:absolute after:inset-0 after:rounded-xl after:content-[''] hover:text-primary-700 focus:outline-none">{contact.name}</Link>
+                      <MemberLink slug={contact.slug} className="transition after:absolute after:inset-0 after:rounded-xl after:content-[''] hover:text-primary-700 focus:outline-none">{contact.name}</MemberLink>
                       <span className="text-slate-300"> · </span>
                       <span className="text-xs font-semibold text-slate-500">{pick('PhD candidate', 'Doktorand')}</span>
                     </p>
@@ -160,9 +156,9 @@ const CoreLabs = () => {
               </p>
               <div className="mt-6 space-y-5">
                 {principalInvestigators.map((pi) => (
-                  <Link
+                  <MemberLink
                     key={pi.id}
-                    to={memberLink(pi)}
+                    slug={pi.slug}
                     className="flex items-center gap-4 rounded-xl bg-white p-3 shadow-sm transition hover:shadow-md hover:ring-1 hover:ring-primary-200"
                   >
                     <div className="h-14 w-14 overflow-hidden rounded-lg border border-slate-200 bg-slate-100">
@@ -173,7 +169,7 @@ const CoreLabs = () => {
                       <p className="text-xs font-semibold text-primary-700">{pick('Principal Investigator', 'Principal Investigator')}</p>
                       <p className="mt-0.5 text-xs font-semibold text-slate-500">{pi.affiliations[0].institution.name}</p>
                     </div>
-                  </Link>
+                  </MemberLink>
                 ))}
               </div>
             </div>
@@ -198,8 +194,8 @@ const CoreLabs = () => {
               <p className="mt-1.5 text-sm leading-6 text-slate-600">{pick(AUGMENTATION.text[1], AUGMENTATION.text[0])}</p>
             </div>
             {augmentationLead && (
-              <Link
-                to={memberLink(augmentationLead)}
+              <MemberLink
+                slug={augmentationLead.slug}
                 className="flex w-fit shrink-0 items-center gap-3 rounded-xl border border-slate-200 bg-white p-3 pr-5 shadow-sm transition hover:shadow-md hover:ring-1 hover:ring-primary-200"
               >
                 <span className="h-11 w-11 shrink-0 overflow-hidden rounded-full border border-slate-200 bg-slate-100">
@@ -209,7 +205,7 @@ const CoreLabs = () => {
                   <span className="block text-sm font-bold text-slate-950">{augmentationLead.prefix ? `${augmentationLead.prefix} ${augmentationLead.name}` : augmentationLead.name}</span>
                   <span className="block text-xs font-semibold text-slate-500">{augmentationLead.affiliations[0].institution.name}</span>
                 </span>
-              </Link>
+              </MemberLink>
             )}
           </div>
         </div>

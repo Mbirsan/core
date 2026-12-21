@@ -25,6 +25,7 @@
  */
 
 import { news } from './data/news.js'
+import { people } from './data/people/index.js'
 
 export const SITE_URL = 'https://www.core-network.ai'
 export const SITE_NAME = 'CORE — Cognitive Software'
@@ -83,6 +84,15 @@ export const routes = [
     description: DEFAULT_ROUTE_META.description,
     canonical: '/',
   },
+  // One business card per member (src/data/people). The same path as
+  // utils/memberPath.js. `source` is the person's own file, so <lastmod> moves
+  // when they edit their card.
+  ...people.map((member) => ({
+    path: `/network/member/${member.slug}`,
+    source: `src/data/people/${member.slug}.js`,
+    title: `${member.prefix ? `${member.prefix} ` : ''}${member.name} | CORE`,
+    description: `${member.name}, ${member.title}. ${member.bio ? member.bio[1] : ''}`.trim(),
+  })),
   {
     path: '/news',
     source: 'src/data/news.js',

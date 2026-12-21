@@ -1,9 +1,10 @@
 import { Link } from 'react-router-dom'
-import { FiArrowDown, FiArrowRight, FiArrowUpRight, FiGlobe, FiMail, FiMapPin } from 'react-icons/fi'
+import { FiArrowDown, FiArrowRight, FiArrowUpRight, FiCreditCard, FiMail, FiMapPin } from 'react-icons/fi'
 import PublicationsSection from '../../components/publications/PublicationsSection'
 import ShellLink from '../../components/common/ShellLink'
 import ThirdPartyLogo from '../../components/common/ThirdPartyLogo'
 import { MemberPhoto } from '../tuc/home/shared'
+import MemberLink from '../../components/team/MemberLink'
 import { getMemberBySlug, institutions } from '../../data/team'
 import assetUrl from '../../utils/assetUrl'
 import { useLanguage } from '../../i18n/useLanguage'
@@ -115,8 +116,9 @@ const displayName = (member) => (member.prefix ? `${member.prefix} ${member.name
 
 // How to reach a person, written out beside them: the email address itself,
 // so nobody has to guess that a name is a link. A member without an email
-// gets their own page instead; one with neither gets no line.
+// gets a link to their business card instead.
 const ReachLine = ({ member, className = '' }) => {
+  const { pick } = useLanguage()
   const cls = `inline-flex max-w-full items-center gap-2 break-all underline underline-offset-4 transition ${className}`
   if (member.email) {
     return (
@@ -126,15 +128,12 @@ const ReachLine = ({ member, className = '' }) => {
       </a>
     )
   }
-  if (member.links?.website) {
-    return (
-      <a href={member.links.website} target="_blank" rel="noreferrer" className={cls}>
-        <FiGlobe className="shrink-0" aria-hidden="true" />
-        {member.links.website.replace(/^https?:\/\//, '').replace(/\/$/, '')}
-      </a>
-    )
-  }
-  return null
+  return (
+    <MemberLink slug={member.slug} className={cls}>
+      <FiCreditCard className="shrink-0" aria-hidden="true" />
+      {pick('Business card', 'Visitenkarte')}
+    </MemberLink>
+  )
 }
 
 const UbbHome = () => {
@@ -203,7 +202,7 @@ const UbbHome = () => {
               <MemberPhoto member={clubContact} className="h-14 w-14 shrink-0 rounded-full" />
               <div>
                 <p className="text-xs font-semibold text-slate-400">{pick('To join, get in touch with', 'Zum Mitmachen wenden Sie sich an')}</p>
-                <p className="font-semibold text-white">{displayName(clubContact)}</p>
+                <p className="font-semibold text-white"><MemberLink slug={clubContact.slug} className="transition-colors hover:text-primary-300">{displayName(clubContact)}</MemberLink></p>
                 <p className="mt-0.5 text-sm"><ReachLine member={clubContact} className="text-primary-300 decoration-white/30 hover:decoration-primary-300" /></p>
               </div>
             </div>
@@ -264,7 +263,7 @@ const UbbHome = () => {
                   <MemberPhoto member={member} className="h-16 w-16 shrink-0 rounded-full" />
                   <div className="min-w-0">
                     <p className={`${KICKER} text-site-900`}>{txt(contact.about)}</p>
-                    <p className="mt-1 text-lg font-bold text-slate-950">{displayName(member)}</p>
+                    <p className="mt-1 text-lg font-bold text-slate-950"><MemberLink slug={member.slug} className="transition-colors hover:text-primary-700">{displayName(member)}</MemberLink></p>
                     {contact.note && <p className="mt-1 text-sm leading-6 text-slate-600">{txt(contact.note)}</p>}
                     <p className="mt-1 text-sm"><ReachLine member={member} className="text-primary-700 decoration-primary-300 hover:decoration-primary-700" /></p>
                   </div>

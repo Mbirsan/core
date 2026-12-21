@@ -5,6 +5,7 @@ import { publications } from '../data/publications'
 import { getMemberBySlug } from '../data/team'
 import assetUrl from '../utils/assetUrl'
 import { useLanguage } from '../i18n/useLanguage'
+import MemberLink from '../components/team/MemberLink'
 
 // CORE Tab: the second of the CORE Labs, on machine learning for tabular data
 // and tabular foundation models. Everything on this page comes from data the
@@ -91,7 +92,6 @@ const SPLIT_COLUMN = 2
 const SPLIT_AT = 0.42
 
 const byId = new Map(publications.map((paper) => [paper.id, paper]))
-const memberLink = (member) => `/#member-${member.slug}`
 const displayName = (member) => (member.prefix ? `${member.prefix} ${member.name}` : member.name)
 
 // Members who wrote at least one paper of this lab, most papers first.
@@ -300,8 +300,8 @@ const CoreTab = () => {
           <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {people.map(({ member, count }) => (
               <li key={member.slug}>
-                <Link
-                  to={memberLink(member)}
+                <MemberLink
+                  slug={member.slug}
                   className="flex h-full items-center gap-4 rounded-2xl border border-slate-200 bg-white p-4 shadow-sm transition hover:shadow-md hover:ring-1 hover:ring-primary-200"
                 >
                   <span className="h-14 w-14 shrink-0 overflow-hidden rounded-full border border-slate-200 bg-slate-100">
@@ -314,7 +314,7 @@ const CoreTab = () => {
                       {pick(`${count} ${count === 1 ? 'paper' : 'papers'} here`, `${count} ${count === 1 ? 'Arbeit' : 'Arbeiten'} hier`)}
                     </span>
                   </span>
-                </Link>
+                </MemberLink>
               </li>
             ))}
           </ul>

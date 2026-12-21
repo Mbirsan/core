@@ -1,12 +1,20 @@
-import { useEffect, useLayoutEffect, useState } from 'react'
+import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { useLocation } from 'react-router-dom'
 import { FaChevronUp } from 'react-icons/fa'
 
 const ScrollToTop = () => {
-    const { pathname, hash } = useLocation()
+    const { pathname, hash, state } = useLocation()
     const [isVisible, setIsVisible] = useState(false)
+    // A business card opening as a modal, or closing back to its page, changes
+    // the path but not the page underneath: leave the scroll where it is.
+    const overCard = Boolean(state?.background)
+    const wasOverCard = useRef(overCard)
 
     useLayoutEffect(() => {
+        const keepScroll = overCard || wasOverCard.current
+        wasOverCard.current = overCard
+        if (keepScroll) return
+
         // Stamps the route on <html> in the commit that shows it: ShellLink
         // waits for this to change before it lets a view transition run.
         document.documentElement.dataset.route = pathname
@@ -42,7 +50,7 @@ const ScrollToTop = () => {
             clearTimeout(timeout)
             clearTimeout(hashTimer)
         }
-    }, [pathname, hash])
+    }, [pathname, hash, overCard])
 
     useEffect(() => {
         const handleScroll = () => {

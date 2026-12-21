@@ -4,6 +4,7 @@ import formatAuthorName from '../../utils/formatAuthorName'
 import { topicLabel } from '../../data/publicationTopics'
 import { venueShortName } from '../../data/venueShortNames'
 import { useLanguage } from '../../i18n/useLanguage'
+import MemberLink from '../team/MemberLink'
 
 // What fills the image slot when a publication has neither a figure nor a
 // first-page image: a cover with the name researchers know the venue by
@@ -99,8 +100,21 @@ const PublicationRow = ({ publication, institutions = [] }) => {
           ))}
         </div>
         <h3 className="mt-1.5 line-clamp-3 text-base font-bold leading-snug text-slate-950" title={publication.title}>{title}</h3>
+        {/* Members' names open their business card; they sit above the title
+            link that is stretched over the whole card. */}
         <p className="mt-1.5 line-clamp-1 text-sm leading-5 text-slate-600">
-          {publication.authors.map((author) => formatAuthorName(author.name)).join(', ')}
+          {publication.authors.map((author, index) => (
+            <span key={`${author.name}-${index}`}>
+              {index > 0 && ', '}
+              {author.memberSlug ? (
+                <MemberLink slug={author.memberSlug} className="relative z-10 font-semibold text-slate-700 transition hover:text-primary-700 hover:underline">
+                  {formatAuthorName(author.name)}
+                </MemberLink>
+              ) : (
+                formatAuthorName(author.name)
+              )}
+            </span>
+          ))}
         </p>
         {publication.topics?.length > 0 && (
           <ul className="mt-2 flex flex-wrap gap-1.5" aria-label={pick('Topics', 'Themen')}>

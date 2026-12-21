@@ -6,6 +6,7 @@ import { findNews } from '../data/news'
 import { getMemberBySlug } from '../data/team'
 import { useLanguage } from '../i18n/useLanguage'
 import assetUrl from '../utils/assetUrl'
+import MemberLink from '../components/team/MemberLink'
 
 const txt = (pick, pair) => pick(pair[1], pair[0])
 
@@ -89,14 +90,14 @@ const NewsArticle = () => {
             <ul className="mt-4 flex flex-wrap gap-3">
               {people.map((member) => (
                 <li key={member.slug}>
-                  <Link
-                    to={`/#member-${member.slug}`}
+                  <MemberLink
+                    slug={member.slug}
                     className="flex items-center gap-3 rounded-full border border-slate-200 bg-white py-1.5 pl-1.5 pr-4 text-sm font-semibold text-slate-800 transition hover:border-primary-300 hover:text-primary-700"
                   >
                     <img src={assetUrl(member.photo)} alt="" loading="lazy" className="h-8 w-8 rounded-full object-cover" />
                     {member.prefix ? `${member.prefix} ` : ''}
                     {member.name}
-                  </Link>
+                  </MemberLink>
                 </li>
               ))}
             </ul>

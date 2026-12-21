@@ -30,6 +30,8 @@ const Iclr2025 = lazy(() => import('./pages/Iclr2025'))
 const Impressum = lazy(() => import('./pages/legal/Impressum'))
 const Datenschutz = lazy(() => import('./pages/legal/Datenschutz'))
 const UbbHome = lazy(() => import('./pages/ubb/Home'))
+const MemberCard = lazy(() => import('./pages/MemberCard'))
+const BusinessCardModal = lazy(() => import('./components/team/BusinessCardModal'))
 
 // /tuc/* pages
 const TucHome = lazy(() => import('./pages/tuc/Home'))
@@ -80,6 +82,7 @@ function CoreShell() {
             {/* /demos only repeated the demo cards of /core-robotics; retired 2026-12. */}
             <Route path="/demos" element={<Navigate to="/core-robotics#demonstrations" replace />} />
             <Route path="/network" element={<Home />} />
+            <Route path="/network/member/:slug" element={<MemberCard />} />
             <Route path="/publications" element={<Publications />} />
             <Route path="/industry-projects" element={<UnderNavbar><IndustryProjects /></UnderNavbar>} />
             <Route path="/industry-projects/medicar" element={<UnderNavbar><MediCar /></UnderNavbar>} />
@@ -148,6 +151,31 @@ function UbbShell() {
   )
 }
 
+// A business card clicked on the site carries the page it was opened from as
+// `background` (components/team/MemberLink). The shells then keep rendering that
+// page, and the card opens over it as a modal. Opened from outside, the same
+// address has no background and shows the card's own page (pages/MemberCard).
+function AppRoutes() {
+  const location = useLocation()
+  const background = location.state?.background
+  return (
+    <>
+      <Routes location={background ?? location}>
+        <Route path="/tuc/*" element={<TucShell />} />
+        <Route path="/ubb/*" element={<UbbShell />} />
+        <Route path="/*" element={<CoreShell />} />
+      </Routes>
+      {background && (
+        <Suspense fallback={null}>
+          <Routes>
+            <Route path="/network/member/:slug" element={<BusinessCardModal />} />
+          </Routes>
+        </Suspense>
+      )}
+    </>
+  )
+}
+
 function App() {
   return (
     <BrowserRouter>
@@ -159,11 +187,7 @@ function App() {
           <LanguageToggle />
           <ThemeToggle />
         </div>
-        <Routes>
-          <Route path="/tuc/*" element={<TucShell />} />
-          <Route path="/ubb/*" element={<UbbShell />} />
-          <Route path="/*" element={<CoreShell />} />
-        </Routes>
+        <AppRoutes />
       </LanguageProvider>
     </BrowserRouter>
   )

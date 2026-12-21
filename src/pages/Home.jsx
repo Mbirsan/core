@@ -1,14 +1,13 @@
 import { useEffect, useState } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import {
-  FaArrowRight, FaCode, FaComments, FaEnvelope, FaEye, FaGithub, FaGlobe, FaLightbulb, FaLinkedin, FaRobot, FaTable,
+  FaArrowRight, FaCode, FaComments, FaEnvelope, FaEye, FaLightbulb, FaRegIdCard, FaRobot, FaTable,
 } from 'react-icons/fa'
-import { FaXTwitter } from 'react-icons/fa6'
-import { SiGooglescholar } from 'react-icons/si'
 import NewsCard from '../components/news/NewsCard'
 import { formatNewsDate } from '../components/news/newsText'
 import PublicationMiniCarousel from '../components/publications/PublicationMiniCarousel'
 import ThirdPartyLogo from '../components/common/ThirdPartyLogo'
+import MemberLink from '../components/team/MemberLink'
 import { getNetworkMembers, institutions } from '../data/team'
 import { homepageNews } from '../data/news'
 import { topics } from './tuc/home/content'
@@ -51,14 +50,6 @@ const sites = [
 
 const COUNT_WORDS = { 2: ['Zwei', 'Two'], 3: ['Drei', 'Three'], 4: ['Vier', 'Four'], 5: ['Fünf', 'Five'] }
 
-const LINK_ICONS = [
-  { key: 'scholar', icon: SiGooglescholar, title: 'Google Scholar' },
-  { key: 'github', icon: FaGithub, title: 'GitHub' },
-  { key: 'linkedin', icon: FaLinkedin, title: 'LinkedIn' },
-  { key: 'x', icon: FaXTwitter, title: 'X' },
-  { key: 'website', icon: FaGlobe, title: 'Website' },
-]
-
 const LinkIcons = ({ member }) => {
   const iconClass = 'flex h-7 w-7 items-center justify-center rounded-full text-slate-500 transition hover:bg-primary-50 hover:text-primary-700'
   return (
@@ -68,11 +59,9 @@ const LinkIcons = ({ member }) => {
           <FaEnvelope className="h-3.5 w-3.5" />
         </a>
       )}
-      {LINK_ICONS.filter(({ key }) => member.links?.[key]).map(({ key, icon: Icon, title }) => (
-        <a key={key} href={member.links[key]} target="_blank" rel="noopener noreferrer" title={title} aria-label={`${member.name} on ${title}`} className={iconClass}>
-          <Icon className="h-3.5 w-3.5" />
-        </a>
-      ))}
+      <MemberLink slug={member.slug} title="Business card" aria-label={`${member.name}: business card`} className={iconClass}>
+        <FaRegIdCard className="h-4 w-4" />
+      </MemberLink>
     </div>
   )
 }
@@ -326,7 +315,9 @@ const Home = () => {
                   ))}
                 </div>
                 <img src={assetUrl(member.photo)} alt={member.name} loading="lazy" decoding="async" className="h-16 w-16 rounded-full border border-slate-200 bg-slate-100 object-cover" />
-                <p className="mt-3 text-sm font-bold leading-5 text-slate-950">{member.prefix ? `${member.prefix} ` : ''}{member.name}</p>
+                <p className="mt-3 text-sm font-bold leading-5 text-slate-950">
+                  <MemberLink slug={member.slug} className="transition-colors hover:text-primary-700">{member.prefix ? `${member.prefix} ` : ''}{member.name}</MemberLink>
+                </p>
                 <p className="mt-0.5 text-xs font-semibold leading-5 text-primary-700">{member.title}</p>
                 <div className="mt-auto pt-2">
                   <LinkIcons member={member} />
