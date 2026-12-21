@@ -16,59 +16,104 @@ When you are done, see [Check and publish](#check-and-publish) at the end.
 
 ## People
 
-File: `src/data/team.js`. It is the only place people are listed; the team
-grid on the network home page, the group pages and the contact cards all read
-it.
+Every person is one file: `src/data/people/<slug>.js`. Those files are the
+only place people are described; `src/data/team.js` gathers them, and the team
+grid on the network home page, the group pages, the contact cards and each
+person's business card all read them.
 
-Add an entry to `members`:
+**Your own card:** edit your own file and nothing else. Write your `bio` and
+`researchTopics`, add the links you want shown, open a pull request. Your
+papers are not in this file; see [Publications](#publications).
+
+**A new person:** create `src/data/people/<slug>.js`, then add one line for it
+to `src/data/people/index.js`, in the group where they belong:
 
 ```js
-{
-  id: 26,                      // a number no other member has: search the file first
+import { institutions } from '../institutions.js'
+
+export default {
+  id: 27,                      // a number no other member has: search src/data/people first
   name: 'Jane Doe',
   slug: 'doe',                 // short, lower case, unique; links use it, so never rename it later
   prefix: 'Dr.',               // optional: 'Prof. Dr.', 'Dr.', 'Dr. Ing.'
-  title: 'PhD Student',        // shown as the role
+  title: 'PhD Student',        // shown as the role; German labels in src/data/titles.js
   roleCategory: 'phd_student', // see the list below
   affiliations: [
     { institution: institutions.TUC, department: 'Institute for Software and Systems Engineering' },
   ],
   photo: '/members/jane-doe.webp',   // or leave it out: a placeholder is shown
-  bio: 'One sentence.',
+  bio: [                       // a few sentences about your work, German first; or null
+    'Promoviert zu …',
+    'PhD student working on …',
+  ],
+  researchTopics: [            // a few short topics, each German first; or []
+    ['Erklärbare KI', 'Explainable AI'],
+  ],
   email: 'jane.doe@tu-clausthal.de', // or ''
-  links: { scholar: '…', github: '…', linkedin: '…', website: '…' },  // each optional
-},
+  links: {                     // each optional; leave out what you do not have
+    website: '…', scholar: '…', orcid: '…', linkedin: '…', x: '…', github: '…',
+  },
+}
 ```
+
+**The business card.** Every person has one at `/network/member/<slug>`.
+Clicked on the site it opens as a modal over the page; opened from outside,
+it is a page of its own, so the address can go on a profile or in a mail
+signature. It shows the fields above and every paper the person co-wrote.
+An empty `bio` or `researchTopics` reads "TBD" on the card; a person without
+papers on file gets their Scholar link there instead.
 
 - **`roleCategory`** is one of `professor`, `assistant_professor`, `lecturer`,
   `postdoc`, `phd_student`, `research_assistant`, `support_staff`,
   `network_member`. It decides the group a person is listed under. Research
   assistants and support staff appear on their group's page but not in the
   network's team grid.
-- **Order in the file is the order on the site.** Add `external: true` to move
-  someone to the end of their role group.
-- **Institutions** are defined at the top of the same file (`TUC`, `UBB`,
+- **The order of `src/data/people/index.js` is the order on the site.** Add
+  `external: true` to move someone to the end of their role group.
+- **Institutions** are defined in `src/data/institutions.js` (`TUC`, `UBB`,
   `ROSTOCK`, …). A person can have two affiliations.
 - **Photo:** square or portrait, as WebP, in `public/members/`, named
   `first-last.webp`.
 - **An email set here shows everywhere that person appears,** as a mail icon in
-  the team grid and written out on contact cards. Only add an address the
-  person wants public.
+  the team grid, on the business card and written out on contact cards. Only
+  add an address the person wants public.
+- **Links appear on the business card only.** Person cards elsewhere on the
+  site link to the email address and the business card, nothing else.
 
-To remove someone, delete their entry, then search `src/` for their `slug`:
-contact cards and news items may name it.
+To remove someone, delete their file and its line in `people/index.js`, then
+search `src/` for their `slug`: contact cards, news items and `memberSlug` in
+the paper files may name it.
 
 ## Publications
 
-File: `src/data/publications.json`. Nothing else: the publication list, the
-CORE Labs carousel, the group pages and the home page all read it.
+Every paper is one file: `src/data/papers/<id>.json`, stored once with all
+its authors. Nothing else: the publication list, the CORE Labs carousel, the
+group pages, the home page and the business cards all read them, through
+`src/data/publications.js`.
+
+**Add a paper from its DOI** (or arXiv id):
+
+```bash
+npm run add-paper -- 10.1109/ICTAI62512.2024.00067
+npm run add-paper -- arXiv:2509.20899
+```
+
+It asks doi.org for the paper's record and writes the file with title,
+authors, venue, year, date, type, status and link. Authors who are members
+get their `memberSlug`. It then lists what is left to you: `topics`, a short
+`venue` name where the list uses one, and anything the record lacked. Read
+the file before you commit it. Add `--dry-run` to see the entry without
+writing it. A paper without a DOI: copy any file in `src/data/papers`, rename
+it to the new id and fill it in.
+
+A paper by two members is still one file: it appears on both cards.
 
 ```jsonc
 {
   "id": "doe2026example",           // unique; also the file name for its PDF page image
   "title": "…",
   "authors": [
-    { "name": "Doe, Jane", "memberSlug": "doe" },      // memberSlug: their slug in team.js, or null
+    { "name": "Doe, Jane", "memberSlug": "doe" },      // memberSlug: their slug in src/data/people, or null
     { "name": "Smith, A.", "memberSlug": null }
   ],
   "venue": "Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems",
@@ -120,7 +165,7 @@ The topic list and most assignments were drafted from the titles in November
 
 The "TUC" / "UBB" / "Rostock" badge and the institution filter come from the
 authors: an author with a `memberSlug` counts for the institutions that member
-has in `team.js`. Two ways to override that:
+has in their file in `src/data/people`. Two ways to override that:
 
 - for one author of one paper, add `"institution": "UBB"` to that author's
   entry;
@@ -159,7 +204,7 @@ the network home page shows four: the newest, then any `featured` ones.
 - **Optional fields:** `featured: true` (stays on the home page, in the last
   of its four places, when newer items would push it off), `imageFit: 'figure'`
   (a paper figure, shown whole) or `'contain'` (a logo, shown whole with air),
-  `imageFocus`, `imageCredit`, `logo`, `cta`, `people` (slugs from `team.js`).
+  `imageFocus`, `imageCredit`, `logo`, `cta`, `people` (slugs from `src/data/people`).
   The comment at the top of the file explains each.
 
 ## Contacts and positions
@@ -174,8 +219,8 @@ the network home page shows four: the newest, then any `featured` ones.
 | The operations contact on CORE Labs | `OPERATIONS_CONTACT_ID` in `src/pages/CoreLabs.jsx` |
 | The operator in the Impressum | `src/data/legal.js` |
 
-A contact is a person from `team.js`: the name, photo and email come from
-there. Change an email in `team.js`, not on the page.
+A contact is a person from `src/data/people`: the name, photo and email come
+from their file. Change an email there, not on the page.
 
 **A position belongs to a group.** Do not put Goslar's positions on the
 network's Join Us page, and do not list someone under a group they are not a

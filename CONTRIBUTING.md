@@ -19,6 +19,16 @@ You do not need to know React for content changes.
 [wiki/editing-content.md](wiki/editing-content.md) names the one file to edit
 for each kind of content and shows what to write.
 
+**Keeping your own entry current** is the commonest change, and it touches
+only your own files:
+
+- your business card (bio, research topics, links):
+  `src/data/people/<your-slug>.js`;
+- a new paper: `npm run add-paper -- <DOI>` writes `src/data/papers/<id>.json`;
+  check the file, add its `topics`.
+
+A pull request that changes only your own files is the quickest to review.
+
 ## Once: set up
 
 You need [Node.js](https://nodejs.org) 20 or newer and Git.

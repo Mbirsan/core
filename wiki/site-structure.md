@@ -75,6 +75,7 @@ How the headers work, and how the jump between shells is animated, is in
 | `/join-us` | joining the network; where to ask for a position | `pages/tuc/JoinUs.jsx` |
 | `/join-us/tuc` | positions at the TU Clausthal group in Goslar | `pages/tuc/JoinUs.jsx` (`lab="tuc"`) |
 | `/news`, `/news/<slug>` | news | `pages/News.jsx`, `pages/NewsArticle.jsx` |
+| `/network/member/<slug>` | a person's business card; clicked on the site it opens as a modal instead | `pages/MemberCard.jsx`, `components/team/BusinessCard.jsx` |
 | `/iclr-2025` | papers at ICLR and ICSE 2025; its data is in the page file, its images in `public/images/iclr-2025/` | `pages/Iclr2025.jsx` |
 | `/impressum`, `/datenschutz` | legal pages | `pages/legal/*.jsx` |
 
@@ -116,8 +117,8 @@ There is no `/tuc/publications` and no `/ai-team-projects/dynamo`.
 
 | You have | It goes |
 |---|---|
-| a paper | `publications.json`; it appears on `/publications`, and on `/core-robotics` if tagged `robotics` |
-| a new person | `team.js`; they appear in the network's team grid and on their group's page |
+| a paper | a file in `src/data/papers` (`npm run add-paper -- <DOI>`); it appears on `/publications`, on its authors' business cards, and on `/core-robotics` if tagged `robotics` |
+| a new person | a file in `src/data/people` plus a line in its `index.js`; they appear in the network's team grid, on their group's page and get a business card |
 | a lab demo, a robot, a lab photo | `/core-robotics` |
 | something a group offers (a club, a course, a position) | that group's page |
 | a position | the group's own Join Us page if it has one (`/join-us/tuc`), else its card on `/join-us` |

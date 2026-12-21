@@ -17,8 +17,7 @@ Windows, and the prerender step is only verified once a pull request is open.
 
 ### The BibTeX export is far behind
 
-`public/data/publications.bib` has 13 entries; `src/data/publications.json`
-has 65. Either generate the `.bib` from the JSON at build time, or stop
+`public/data/publications.bib` has 13 entries; `src/data/papers` has 91. Either generate the `.bib` from the JSON at build time, or stop
 shipping it. Nothing on the site links to it at present. Once it is generated,
 a "Download BibTeX" link on `/publications` is a small addition.
 
@@ -51,14 +50,6 @@ since a broken workflow only shows after it has failed on `main`.
 - **The legal texts** are drafts ([legal-pages.md](legal-pages.md)).
 
 ## Not built
-
-### A page per person
-
-`publications.json` records `memberSlug` per author and `team.js` a `slug` per
-member, but there is no `/network/member/<slug>` page, so author names are
-plain text. Until it exists, a person is linked as `/#member-<slug>` into the
-team grid ([navigation.md](navigation.md)); that is the link to replace when
-the page lands.
 
 ### Side dots on more pages
 

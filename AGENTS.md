@@ -66,7 +66,7 @@ Network pages: `/` and `/network` (same page), `/publications`,
 `/industry-projects` (+ `/medicar`), `/core-robotics`, `/core-tab`, `/dynamo`,
 `/vial-sort`, `/leader-following`, `/ai-team-projects` (+ 11 project pages),
 `/compute-cluster`, `/join-us`, `/join-us/tuc`, `/news` (+ one page per item),
-`/iclr-2025`, `/impressum`, `/datenschutz`. The full table with files, and the
+`/network/member/<slug>` (one business card per person), `/iclr-2025`, `/impressum`, `/datenschutz`. The full table with files, and the
 old addresses that forward, is in `wiki/site-structure.md`.
 
 Several network pages live in `pages/tuc/` (AI Team Projects, Industry
@@ -84,8 +84,9 @@ Each is one line here; the linked page has the reasoning.
   not prerendered, has no title and is in no sitemap. A moved page keeps its
   old address as a `<Navigate>` plus an alias entry with `canonical`.
   (`wiki/routing-and-seo.md`)
-- `routes.js` and `data/news.js` are loaded by plain Node in the build scripts:
-  no bundler-only imports in them.
+- `routes.js`, `data/news.js` and `data/people/` (with `data/institutions.js`)
+  are loaded by plain Node in the build scripts and `add-paper`: no
+  bundler-only imports in them.
 - Links that cross between the network site and a group site use `ShellLink`,
   never inside one shell. The `viewTransitionName`s (`shell-*`) in `Navbar.jsx`
   and `LabHeader.jsx` must each be on one visible element per page.
@@ -101,12 +102,15 @@ Each is one line here; the linked page has the reasoning.
 
 **Content**
 
-- People: `src/data/team.js` only. `id` and `slug` must be unique; a `slug` is
-  used in links, so never rename one.
-- Publications: `src/data/publications.json` only; consumers import it through
-  `data/publications.js`. `page` is written by `scripts/paper-pages.mjs`, not by
-  hand. A paper tagged `robotics` appears on `/core-robotics`.
-  (`wiki/editing-content.md`)
+- People: one file each in `src/data/people`, listed in display order by
+  `people/index.js`; `team.js` gathers them. `id` and `slug` must be unique;
+  a `slug` is used in links, so never rename one. Every person has a business
+  card at `/network/member/<slug>`; link to it with `MemberLink`, which opens
+  it as a modal. (`wiki/navigation.md`)
+- Publications: one file each in `src/data/papers` (`npm run add-paper --
+  <DOI>` writes one); consumers import them through `data/publications.js`.
+  `page` is written by `scripts/paper-pages.mjs`, not by hand. A paper tagged
+  `robotics` appears on `/core-robotics`. (`wiki/editing-content.md`)
 - Everything about a laboratory goes on `/core-robotics`, once; a group's page
   links there. A group's page is shaped by what that group has to show: do not
   copy `/tuc`'s layout onto `/ubb`. (`wiki/site-structure.md`)
@@ -162,8 +166,10 @@ src/
   i18n/                EN/DE: LanguageProvider, useLanguage() -> pick(en, de)
   utils/               assetUrl (base path for /public files), formatAuthorName
   data/
-    team.js            people and institutions, with lookup helpers
-    publications.json  every paper; publications.js sorts and exports it
+    people/            one file per person; index.js sets the order
+    team.js            gathers people/, with lookup helpers
+    institutions.js    the universities and employers people belong to
+    papers/            one JSON file per paper; publications.js gathers and sorts them
     publicationTopics.js  topic ids and labels for the filter
     venueShortNames.js    "CHI", "UbiComp": covers for papers without a picture
     news.js            news items, one prerendered page each

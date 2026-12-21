@@ -178,12 +178,22 @@ change the list in the same commit.
   moment, because pages load lazily and a link from another page arrives
   before its target exists. Give the target `scroll-mt-24` so the header does
   not cover it.
-- **A link to a person** is `/#member-<slug>`: their card in the team grid on
-  the network home page, which scrolls into view and is ringed for five
-  seconds. `pages/Home.jsx` owns both halves. The slug is `slug` in `team.js`,
-  so renaming a slug breaks every link that spells it out. Research assistants
-  and support staff are not in that grid and have no anchor. There is no page
-  per person yet ([open-issues.md](open-issues.md)).
+- **A link to a person** is `<MemberLink slug="…">`
+  (`components/team/MemberLink.jsx`): it opens their business card at
+  `/network/member/<slug>` as a modal over the current page. The link passes
+  the current location along as `state.background`; `AppRoutes` in `App.jsx`
+  then keeps rendering that page and draws `BusinessCardModal` on top.
+  Closing goes back one history step, so Back, Escape and the close button
+  agree, and `ScrollToTop.jsx` leaves the scroll alone on the way in and out.
+  The same address without a background (a link from outside, a reload in a
+  new tab) renders `pages/MemberCard.jsx`, the card on its own page. A plain
+  `<Link to="/network/member/…">` works too, but always shows that page.
+
+- **The old person link** `/#member-<slug>` still works: it scrolls the team
+  grid on the network home page to their card and rings it for five seconds.
+  Nothing on the site uses it any more, but addresses copied before
+  2026-12 do. Research assistants and support staff are not in that grid and
+  have no anchor.
 
   Two details of that code are deliberate. It scrolls twice, at once and again
   after 600 ms, because the lazily loaded member photos resize the grid while

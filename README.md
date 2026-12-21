@@ -46,8 +46,8 @@ In short:
 
 | What | File |
 |---|---|
-| People | `src/data/team.js` |
-| Publications | `src/data/publications.json` |
+| People | `src/data/people/<slug>.js`, one file each |
+| Publications | `src/data/papers/<id>.json`, one file each; `npm run add-paper -- <DOI>` writes it |
 | News | `src/data/news.js` |
 | Industry projects | `src/data/industryProjects.js` |
 | Video | `src/data/videos.js`, and read [wiki/video.md](wiki/video.md) first: the build enforces its rules |
