@@ -1,4 +1,5 @@
-import { FaGithub, FaTwitter, FaLinkedin, FaGlobe, FaEnvelope } from 'react-icons/fa'
+import { FaGithub, FaLinkedin, FaGlobe, FaEnvelope } from 'react-icons/fa'
+import { FaXTwitter } from 'react-icons/fa6'
 import { SiGooglescholar } from 'react-icons/si'
 import assetUrl from '../../utils/assetUrl'
 
@@ -91,15 +92,15 @@ const TeamMemberCard = ({ member, showAffiliations = true }) => {
               <FaGithub className="text-xl" />
             </a>
           )}
-          {member.links?.twitter && (
+          {member.links?.x && (
             <a
-              href={member.links.twitter}
+              href={member.links.x}
               target="_blank"
               rel="noopener noreferrer"
               className="relative text-slate-600 transition-colors hover:text-primary-600 after:absolute after:-inset-1 after:content-['']"
-              title="Twitter"
+              title="X"
             >
-              <FaTwitter className="text-xl" />
+              <FaXTwitter className="text-xl" />
             </a>
           )}
           {member.links?.linkedin && (

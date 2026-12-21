@@ -1,8 +1,9 @@
 import { useEffect, useState } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import {
-  FaArrowRight, FaCode, FaComments, FaEnvelope, FaEye, FaGithub, FaGlobe, FaLightbulb, FaLinkedin, FaRobot, FaTable, FaTwitter,
+  FaArrowRight, FaCode, FaComments, FaEnvelope, FaEye, FaGithub, FaGlobe, FaLightbulb, FaLinkedin, FaRobot, FaTable,
 } from 'react-icons/fa'
+import { FaXTwitter } from 'react-icons/fa6'
 import { SiGooglescholar } from 'react-icons/si'
 import NewsCard from '../components/news/NewsCard'
 import { formatNewsDate } from '../components/news/newsText'
@@ -54,7 +55,7 @@ const LINK_ICONS = [
   { key: 'scholar', icon: SiGooglescholar, title: 'Google Scholar' },
   { key: 'github', icon: FaGithub, title: 'GitHub' },
   { key: 'linkedin', icon: FaLinkedin, title: 'LinkedIn' },
-  { key: 'twitter', icon: FaTwitter, title: 'Twitter' },
+  { key: 'x', icon: FaXTwitter, title: 'X' },
   { key: 'website', icon: FaGlobe, title: 'Website' },
 ]
 
