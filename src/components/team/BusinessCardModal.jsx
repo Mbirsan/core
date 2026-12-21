@@ -1,7 +1,7 @@
 import { useEffect, useRef } from 'react'
 import { useNavigate, useParams } from 'react-router-dom'
 import { FaTimes } from 'react-icons/fa'
-import { getMemberBySlug } from '../../data/team'
+import { getMemberBySlug, hasCard } from '../../data/team'
 import { useLanguage } from '../../i18n/useLanguage'
 import BusinessCard from './BusinessCard'
 
@@ -58,7 +58,7 @@ const BusinessCardModal = () => {
     panel.current?.scrollTo(0, 0)
   }, [slug])
 
-  if (!member) return null
+  if (!hasCard(member)) return null
   const headingId = `card-${member.slug}`
 
   return (

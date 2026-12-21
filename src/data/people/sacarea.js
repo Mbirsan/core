@@ -4,6 +4,7 @@ export default {
   id: 2,
   name: 'Christian Sacarea',
   slug: 'sacarea',
+  card: false,                // no business card for now; links show beside the name instead
   prefix: 'Dr.',
   title: 'Professor',
   roleCategory: 'professor',

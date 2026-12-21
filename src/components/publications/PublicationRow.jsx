@@ -5,6 +5,7 @@ import { topicLabel } from '../../data/publicationTopics'
 import { venueShortName } from '../../data/venueShortNames'
 import { useLanguage } from '../../i18n/useLanguage'
 import MemberLink from '../team/MemberLink'
+import { getMemberBySlug, hasCard } from '../../data/team'
 
 // What fills the image slot when a publication has neither a figure nor a
 // first-page image: a cover with the name researchers know the venue by
@@ -106,7 +107,7 @@ const PublicationRow = ({ publication, institutions = [] }) => {
           {publication.authors.map((author, index) => (
             <span key={`${author.name}-${index}`}>
               {index > 0 && ', '}
-              {author.memberSlug ? (
+              {hasCard(getMemberBySlug(author.memberSlug)) ? (
                 <MemberLink slug={author.memberSlug} className="relative z-10 font-semibold text-slate-700 transition hover:text-primary-700 hover:underline">
                   {formatAuthorName(author.name)}
                 </MemberLink>

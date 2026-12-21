@@ -63,6 +63,12 @@ signature. It shows the fields above and every paper the person co-wrote.
 An empty `bio` or `researchTopics` reads "TBD" on the card; a person without
 papers on file gets their Scholar link there instead.
 
+`card: false` in a person's file switches their card off: no page, nothing
+links to one, and their profile links show beside their name in the team
+grid and on their group's page instead. Since 2026-12-21 this is set, for
+now, for Bartelt, Sacarea, Kunze, Lüdtke, Marton, Wulff, Nedungadi, Schulz
+and Homa.
+
 - **`roleCategory`** is one of `professor`, `assistant_professor`, `lecturer`,
   `postdoc`, `phd_student`, `research_assistant`, `support_staff`,
   `network_member`. It decides the group a person is listed under. Research

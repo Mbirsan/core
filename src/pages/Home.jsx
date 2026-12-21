@@ -1,14 +1,16 @@
 import { useEffect, useState } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import {
-  FaArrowRight, FaCode, FaComments, FaEnvelope, FaEye, FaLightbulb, FaRegIdCard, FaRobot, FaTable,
+  FaArrowRight, FaCode, FaComments, FaEnvelope, FaEye, FaGithub, FaGlobe, FaLightbulb, FaLinkedin, FaRegIdCard, FaRobot, FaTable,
 } from 'react-icons/fa'
+import { FaXTwitter } from 'react-icons/fa6'
+import { SiGooglescholar, SiOrcid } from 'react-icons/si'
 import NewsCard from '../components/news/NewsCard'
 import { formatNewsDate } from '../components/news/newsText'
 import PublicationMiniCarousel from '../components/publications/PublicationMiniCarousel'
 import ThirdPartyLogo from '../components/common/ThirdPartyLogo'
 import MemberLink from '../components/team/MemberLink'
-import { getNetworkMembers, institutions } from '../data/team'
+import { getNetworkMembers, hasCard, institutions } from '../data/team'
 import { homepageNews } from '../data/news'
 import { topics } from './tuc/home/content'
 import assetUrl from '../utils/assetUrl'
@@ -50,6 +52,17 @@ const sites = [
 
 const COUNT_WORDS = { 2: ['Zwei', 'Two'], 3: ['Drei', 'Three'], 4: ['Vier', 'Four'], 5: ['Fünf', 'Five'] }
 
+// The links of a member without a business card, shown on their grid card instead.
+const PROFILE_ICONS = [
+  { key: 'website', icon: FaGlobe, title: 'Website' },
+  { key: 'scholar', icon: SiGooglescholar, title: 'Google Scholar' },
+  { key: 'orcid', icon: SiOrcid, title: 'ORCID' },
+  { key: 'linkedin', icon: FaLinkedin, title: 'LinkedIn' },
+  { key: 'x', icon: FaXTwitter, title: 'X' },
+  { key: 'github', icon: FaGithub, title: 'GitHub' },
+]
+
+// Email and business card; a member without a card gets their profile links.
 const LinkIcons = ({ member }) => {
   // Above the name link, which is stretched over the whole card.
   const iconClass = 'relative z-10 flex h-7 w-7 items-center justify-center rounded-full text-slate-500 transition hover:bg-primary-50 hover:text-primary-700'
@@ -60,9 +73,17 @@ const LinkIcons = ({ member }) => {
           <FaEnvelope className="h-3.5 w-3.5" />
         </a>
       )}
-      <MemberLink slug={member.slug} title="Business card" aria-label={`${member.name}: business card`} className={iconClass}>
-        <FaRegIdCard className="h-4 w-4" />
-      </MemberLink>
+      {hasCard(member) ? (
+        <MemberLink slug={member.slug} title="Business card" aria-label={`${member.name}: business card`} className={iconClass}>
+          <FaRegIdCard className="h-4 w-4" />
+        </MemberLink>
+      ) : (
+        PROFILE_ICONS.filter(({ key }) => member.links?.[key]).map(({ key, icon: Icon, title }) => (
+          <a key={key} href={member.links[key]} target="_blank" rel="noopener noreferrer" title={title} aria-label={`${member.name} on ${title}`} className={iconClass}>
+            <Icon className="h-3.5 w-3.5" />
+          </a>
+        ))
+      )}
     </div>
   )
 }
@@ -304,7 +325,9 @@ const Home = () => {
               <li
                 key={member.id}
                 id={`member-${member.slug}`}
-                className={`group relative flex scroll-mt-28 flex-col items-center rounded-xl border bg-white px-3 pb-3 pt-5 text-center shadow-sm transition hover:-translate-y-0.5 hover:border-primary-300 hover:shadow-md has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-primary-400 ${
+                className={`group relative flex scroll-mt-28 flex-col items-center rounded-xl border bg-white px-3 pb-3 pt-5 text-center shadow-sm transition ${
+                  hasCard(member) ? 'hover:-translate-y-0.5 hover:border-primary-300 hover:shadow-md has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-primary-400' : ''
+                } ${
                   highlightedSlug === member.slug
                     ? 'border-primary-500 ring-2 ring-primary-400 ring-offset-2'
                     : 'border-slate-200'
@@ -318,7 +341,11 @@ const Home = () => {
                 <img src={assetUrl(member.photo)} alt={member.name} loading="lazy" decoding="async" className="h-16 w-16 rounded-full border border-slate-200 bg-slate-100 object-cover" />
                 <p className="mt-3 text-sm font-bold leading-5 text-slate-950">
                   {/* Stretched over the whole card: a click anywhere opens the business card. */}
-                  <MemberLink slug={member.slug} className="transition-colors after:absolute after:inset-0 after:rounded-xl after:content-[''] focus:outline-none group-hover:text-primary-700">{member.prefix ? `${member.prefix} ` : ''}{member.name}</MemberLink>
+                  {hasCard(member) ? (
+                    <MemberLink slug={member.slug} className="transition-colors after:absolute after:inset-0 after:rounded-xl after:content-[''] focus:outline-none group-hover:text-primary-700">{member.prefix ? `${member.prefix} ` : ''}{member.name}</MemberLink>
+                  ) : (
+                    <>{member.prefix ? `${member.prefix} ` : ''}{member.name}</>
+                  )}
                 </p>
                 <p className="mt-0.5 text-xs font-semibold leading-5 text-primary-700">{member.title}</p>
                 <div className="mt-auto pt-2">

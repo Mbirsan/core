@@ -1,11 +1,11 @@
 import { Link } from 'react-router-dom'
-import { FiArrowDown, FiArrowRight, FiArrowUpRight, FiCreditCard, FiMail, FiMapPin } from 'react-icons/fi'
+import { FiArrowDown, FiArrowRight, FiArrowUpRight, FiCreditCard, FiGlobe, FiMail, FiMapPin } from 'react-icons/fi'
 import PublicationsSection from '../../components/publications/PublicationsSection'
 import ShellLink from '../../components/common/ShellLink'
 import ThirdPartyLogo from '../../components/common/ThirdPartyLogo'
 import { MemberPhoto } from '../tuc/home/shared'
 import MemberLink from '../../components/team/MemberLink'
-import { getMemberBySlug, institutions } from '../../data/team'
+import { getMemberBySlug, hasCard, institutions } from '../../data/team'
 import assetUrl from '../../utils/assetUrl'
 import { useLanguage } from '../../i18n/useLanguage'
 
@@ -116,7 +116,8 @@ const displayName = (member) => (member.prefix ? `${member.prefix} ${member.name
 
 // How to reach a person, written out beside them: the email address itself,
 // so nobody has to guess that a name is a link. A member without an email
-// gets a link to their business card instead.
+// gets a link to their business card instead, or to their website if they
+// have no card.
 const ReachLine = ({ member, className = '' }) => {
   const { pick } = useLanguage()
   const cls = `inline-flex max-w-full items-center gap-2 break-all underline underline-offset-4 transition ${className}`
@@ -128,12 +129,23 @@ const ReachLine = ({ member, className = '' }) => {
       </a>
     )
   }
-  return (
-    <MemberLink slug={member.slug} className={cls}>
-      <FiCreditCard className="shrink-0" aria-hidden="true" />
-      {pick('Business card', 'Visitenkarte')}
-    </MemberLink>
-  )
+  if (hasCard(member)) {
+    return (
+      <MemberLink slug={member.slug} className={cls}>
+        <FiCreditCard className="shrink-0" aria-hidden="true" />
+        {pick('Business card', 'Visitenkarte')}
+      </MemberLink>
+    )
+  }
+  if (member.links?.website) {
+    return (
+      <a href={member.links.website} target="_blank" rel="noreferrer" className={cls}>
+        <FiGlobe className="shrink-0" aria-hidden="true" />
+        {member.links.website.replace(/^https?:\/\//, '').replace(/\/$/, '')}
+      </a>
+    )
+  }
+  return null
 }
 
 const UbbHome = () => {

@@ -67,6 +67,12 @@ export const getMembersByInstitution = (shortName) => {
 }
 
 /**
+ * Whether a member has a business card at /network/member/<slug>. A person file
+ * with `card: false` has none: no page, and nothing links to one.
+ */
+export const hasCard = (member) => Boolean(member) && member.card !== false
+
+/**
  * Look up a member by slug.
  */
 export const getMemberBySlug = (slug) => {

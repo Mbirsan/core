@@ -3,6 +3,7 @@ import { FaCheck, FaEnvelope, FaExternalLinkAlt, FaGithub, FaGlobe, FaLink, FaLi
 import { FaXTwitter } from 'react-icons/fa6'
 import { SiGooglescholar, SiOrcid } from 'react-icons/si'
 import { publicationsByMember } from '../../data/publications'
+import { getMemberBySlug, hasCard } from '../../data/team'
 import { titleLabel } from '../../data/titles'
 import { useLanguage } from '../../i18n/useLanguage'
 import assetUrl from '../../utils/assetUrl'
@@ -79,7 +80,7 @@ const Paper = ({ publication, slug }) => {
         {publication.authors.map((author, index) => (
           <span key={`${author.name}-${index}`}>
             {index > 0 && ', '}
-            {author.memberSlug && author.memberSlug !== slug ? (
+            {author.memberSlug && author.memberSlug !== slug && hasCard(getMemberBySlug(author.memberSlug)) ? (
               <MemberLink slug={author.memberSlug} className="font-semibold text-slate-700 underline decoration-slate-300 underline-offset-2 transition hover:text-primary-700 hover:decoration-primary-400">
                 {formatAuthorName(author.name)}
               </MemberLink>

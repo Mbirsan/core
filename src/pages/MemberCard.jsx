@@ -1,7 +1,7 @@
 import { Link, Navigate, useParams } from 'react-router-dom'
 import { FaArrowLeft } from 'react-icons/fa'
 import BusinessCard from '../components/team/BusinessCard'
-import { getMemberBySlug } from '../data/team'
+import { getMemberBySlug, hasCard } from '../data/team'
 import { useLanguage } from '../i18n/useLanguage'
 
 /**
@@ -13,7 +13,7 @@ const MemberCard = () => {
   const { slug } = useParams()
   const { pick } = useLanguage()
   const member = getMemberBySlug(slug)
-  if (!member) return <Navigate to="/#team" replace />
+  if (!hasCard(member)) return <Navigate to="/#team" replace />
 
   return (
     <div className="bg-slate-50 px-4 pb-16 pt-[5.5rem] sm:px-6 sm:pt-28 lg:pt-36">

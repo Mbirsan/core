@@ -4,6 +4,7 @@ export default {
   id: 24,
   name: 'Kai Kunze',
   slug: 'kai-kunze',
+  card: false,                // no business card for now; links show beside the name instead
   prefix: 'Prof. Dr.',
   title: 'Professor',
   roleCategory: 'professor',
