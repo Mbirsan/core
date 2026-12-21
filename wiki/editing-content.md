@@ -21,9 +21,11 @@ only place people are described; `src/data/team.js` gathers them, and the team
 grid on the network home page, the group pages, the contact cards and each
 person's business card all read them.
 
-**Your own card:** edit your own file and nothing else. Write your `bio` and
-`researchTopics`, add the links you want shown, open a pull request. Your
-papers are not in this file; see [Publications](#publications).
+**Your own card:** hand [your-business-card.md](your-business-card.md) to
+your coding agent. It asks you for what goes on the card, writes your file
+and your papers, and opens the pull request. By hand: edit your own file and
+nothing else, then open a pull request. Your papers are not in this file; see
+[Publications](#publications).
 
 **A new person:** create `src/data/people/<slug>.js`, then add one line for it
 to `src/data/people/index.js`, in the group where they belong:
@@ -35,6 +37,7 @@ export default {
   id: 27,                      // a number no other member has: search src/data/people first
   name: 'Jane Doe',
   slug: 'doe',                 // short, lower case, unique; links use it, so never rename it later
+  card: true,                  // the business card; leave it out and there is none
   prefix: 'Dr.',               // optional: 'Prof. Dr.', 'Dr.', 'Dr. Ing.'
   title: 'PhD Student',        // shown as the role; German labels in src/data/titles.js
   roleCategory: 'phd_student', // see the list below
@@ -50,24 +53,35 @@ export default {
     ['Erklärbare KI', 'Explainable AI'],
   ],
   email: 'jane.doe@tu-clausthal.de', // or ''
-  links: {                     // each optional; leave out what you do not have
-    website: '…', scholar: '…', orcid: '…', linkedin: '…', x: '…', github: '…',
+  links: {
+    scholar: 'https://scholar.google.com/citations?user=…',  // required with card: true
+    orcid: 'https://orcid.org/0000-0000-0000-0000',          // required with card: true
+    website: '…', linkedin: '…', x: '…', github: '…',       // each optional: only what the person chose
   },
 }
 ```
 
-**The business card.** Every person has one at `/network/member/<slug>`.
-Clicked on the site it opens as a modal over the page; opened from outside,
-it is a page of its own, so the address can go on a profile or in a mail
-signature. It shows the fields above and every paper the person co-wrote.
-An empty `bio` or `researchTopics` reads "TBD" on the card; a person without
-papers on file gets their Scholar link there instead.
+**The business card.** A person whose file has `card: true` has one at
+`/network/member/<slug>`. Clicked on the site it opens as a modal over the
+page; opened from outside, it is a page of its own, so the address can go on
+a profile or in a mail signature. It shows the fields above and every paper
+the person co-wrote. An empty `bio` or `researchTopics` reads "TBD" on the
+card; a person without papers on file gets their Scholar link there instead.
 
-`card: false` in a person's file switches their card off: no page, nothing
-links to one, and their profile links show beside their name in the team
-grid and on their group's page instead. Since 2026-12-21 this is set, for
-now, for Bartelt, Sacarea, Benta, Kunze, Lüdtke, Marton, Wulff, Nedungadi,
-Schulz and Homa.
+- **Without `card: true` there is no card:** no page, nothing links to one,
+  and the person's links show beside their name in the team grid and on
+  their group's page instead. New people start without. As of 2026-12-21
+  the card is on for Kolthoff, Brinkmann, Szilagyi, Knab, Grams, Zenkner,
+  Sesterhenn, Birsan, Herre and Koenig.
+- **A card must link Google Scholar and ORCID.** `npm run check-cards`
+  checks every person file a branch adds or changes, and the pull request
+  check on GitHub runs it, so a card without both cannot be merged.
+  `npm run check-cards -- --all` shows every card that still lacks them.
+- **Other links are the person's own choice.** In December 2026 the website,
+  LinkedIn, X and GitHub links on file for the card holders were taken out
+  (Git keeps them); a link is back once its owner adds it in their own pull
+  request. The site does not check or second-guess what a member writes on
+  their card.
 
 - **`roleCategory`** is one of `professor`, `assistant_professor`, `lecturer`,
   `postdoc`, `phd_student`, `research_assistant`, `support_staff`,

@@ -15,7 +15,8 @@
     "brand-guide": "node scripts/brand-guide.mjs",
     "brand-kit": "node scripts/brand-guide.mjs && node scripts/brand-kit.mjs",
     "replace-video": "node scripts/replace-video.mjs",
-    "add-paper": "node scripts/add-paper.mjs"
+    "add-paper": "node scripts/add-paper.mjs",
+    "check-cards": "node scripts/check-cards.mjs"
   },
   "dependencies": {
     "@fontsource/ibm-plex-sans": "5.3.0",

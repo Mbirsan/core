@@ -84,11 +84,11 @@ export const routes = [
     description: DEFAULT_ROUTE_META.description,
     canonical: '/',
   },
-  // One business card per member (src/data/people), except those with
-  // `card: false`. The same path as
+  // One business card per member with `card: true` in their file
+  // (src/data/people). The same path as
   // utils/memberPath.js. `source` is the person's own file, so <lastmod> moves
   // when they edit their card.
-  ...people.filter((member) => member.card !== false).map((member) => ({
+  ...people.filter((member) => member.card === true).map((member) => ({
     path: `/network/member/${member.slug}`,
     source: `src/data/people/${member.slug}.js`,
     title: `${member.prefix ? `${member.prefix} ` : ''}${member.name} | CORE`,

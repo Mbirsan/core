@@ -4,6 +4,7 @@ export default {
   id: 16,
   name: 'Markus Herre',
   slug: 'herre',
+  card: true,                 // business card at /network/member/<slug>
   title: 'PhD Student',
   roleCategory: 'phd_student',
   affiliations: [
@@ -17,9 +18,6 @@ export default {
   researchTopics: [],
   email: 'markus.herre@tu-clausthal.de',
   links: {
-    scholar: 'https://scholar.google.de/citations?user=tRHay2QAAAAJ&hl=de',
-    github: 'https://github.com/m-herre',
-    linkedin: 'https://www.linkedin.com/in/markus-herre/',
-    website: 'https://m-herre.github.io/'
+    scholar: 'https://scholar.google.de/citations?user=tRHay2QAAAAJ&hl=de'
   }
 }

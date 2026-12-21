@@ -44,6 +44,12 @@ jobs:
       - name: Lint
         run: npm run lint
 
+      # Every business card this pull request adds or changes must link Google
+      # Scholar and ORCID (scripts/check-cards.mjs). Only the changed person
+      # files are checked, against the pull request's base.
+      - name: Business cards link Scholar and ORCID
+        run: npm run check-cards
+
       # The build's last step renders every page in headless Chromium.
       - name: Cache Playwright browsers
         uses: actions/cache@v4

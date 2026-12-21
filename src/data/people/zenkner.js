@@ -4,6 +4,7 @@ export default {
   id: 12,
   name: 'Janis Zenkner',
   slug: 'zenkner',
+  card: true,                 // business card at /network/member/<slug>
   title: 'PhD Student',
   roleCategory: 'phd_student',
   affiliations: [
@@ -17,7 +18,6 @@ export default {
   researchTopics: [],
   email: 'janis.zenkner@tu-clausthal.de',
   links: {
-    scholar: 'https://scholar.google.de/citations?user=beX-uhUAAAAJ',
-    linkedin: 'https://www.linkedin.com/in/janis-zenkner-704b8a188/'
+    scholar: 'https://scholar.google.de/citations?user=beX-uhUAAAAJ'
   }
 }

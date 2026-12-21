@@ -4,6 +4,7 @@ export default {
   id: 13,
   name: 'Tobias Sesterhenn',
   slug: 'sesterhenn',
+  card: true,                 // business card at /network/member/<slug>
   title: 'PhD Student',
   roleCategory: 'phd_student',
   affiliations: [
@@ -16,7 +17,5 @@ export default {
   ],
   researchTopics: [],
   email: 'tobias.sesterhenn@tu-clausthal.de',
-  links: {
-    github: 'https://github.com/Tsesterh'
-  }
+  links: {}
 }

@@ -188,8 +188,8 @@ change the list in the same commit.
   The same address without a background (a link from outside, a reload in a
   new tab) renders `pages/MemberCard.jsx`, the card on its own page. A plain
   `<Link to="/network/member/…">` works too, but always shows that page.
-  For a member with `card: false`, `MemberLink` renders its children as a
-  plain span with the same classes, so callers need no check of their own;
+  For a member without `card: true`, `MemberLink` renders its children as a
+  plain span with the same classes (minus the `after:` stretch), so callers need no check of their own;
   use `hasCard(member)` from `data/team.js` where the layout should differ.
 
 - **The old person link** `/#member-<slug>` still works: it scrolls the team

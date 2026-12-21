@@ -4,6 +4,7 @@ export default {
   id: 8,
   name: 'Tim Grams',
   slug: 'grams',
+  card: true,                 // business card at /network/member/<slug>
   title: 'PhD Student',
   roleCategory: 'phd_student',
   affiliations: [

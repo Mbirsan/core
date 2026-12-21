@@ -4,7 +4,6 @@ export default {
   id: 3,
   name: 'Kuderna Iulian Benţa',
   slug: 'benta',
-  card: false,                // no business card for now; links show beside the name instead
   prefix: 'Dr. Ing.',
   title: 'Lecturer',
   roleCategory: 'lecturer',

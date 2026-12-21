@@ -4,6 +4,7 @@ export default {
   id: 7,
   name: 'Patrick Knab',
   slug: 'knab',
+  card: true,                 // business card at /network/member/<slug>
   title: 'PhD Student',
   roleCategory: 'phd_student',
   affiliations: [
@@ -17,11 +18,7 @@ export default {
   researchTopics: [],
   email: 'patrick.knab@tu-clausthal.de',
   links: {
-    scholar: 'https://scholar.google.com/citations?user=pzg1sbgAAAAJ',
-    github: 'https://github.com/patrick-knab',
-    x: 'https://twitter.com/p_knab',
-    linkedin: 'https://www.linkedin.com/in/patrick-knab-4396261b4',
-    website: 'https://patrick-knab.github.io'
+    scholar: 'https://scholar.google.com/citations?user=pzg1sbgAAAAJ'
   },
   coreLabsLead: {
     labName: 'Perception Lab',

@@ -20,10 +20,12 @@ You do not need to know React for content changes.
 for each kind of content and shows what to write.
 
 **Keeping your own entry current** is the commonest change, and it touches
-only your own files:
+only your own files. The quickest way: give
+[wiki/your-business-card.md](wiki/your-business-card.md) to your coding
+agent; it asks you what to put on the card and opens the pull request.
 
-- your business card (bio, research topics, links):
-  `src/data/people/<your-slug>.js`;
+- your business card (bio, research topics, links; Google Scholar and ORCID
+  are required): `src/data/people/<your-slug>.js`;
 - a new paper: `npm run add-paper -- <DOI>` writes `src/data/papers/<id>.json`;
   check the file, add its `topics`.
 

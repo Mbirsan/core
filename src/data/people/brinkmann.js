@@ -4,6 +4,7 @@ export default {
   id: 11,
   name: 'Jannik Brinkmann',
   slug: 'brinkmann',
+  card: true,                 // business card at /network/member/<slug>
   title: 'PhD Student',
   roleCategory: 'phd_student',
   affiliations: [
@@ -17,8 +18,6 @@ export default {
   researchTopics: [],
   email: 'jannik.brinkmann@tu-clausthal.de',
   links: {
-    scholar: 'https://scholar.google.com/citations?hl=en&user=YtdTeaMAAAAJ',
-    github: 'https://github.com/jannik-brinkmann',
-    website: 'https://jannik-brinkmann.github.io/'
+    scholar: 'https://scholar.google.com/citations?hl=en&user=YtdTeaMAAAAJ'
   }
 }

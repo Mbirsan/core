@@ -4,7 +4,6 @@ export default {
   id: 6,
   name: 'Ashwin Nedungadi',
   slug: 'nedungadi',
-  card: false,                // no business card for now; links show beside the name instead
   title: 'PhD Student',
   roleCategory: 'phd_student',
   affiliations: [

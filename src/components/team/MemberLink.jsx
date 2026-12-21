@@ -8,7 +8,7 @@ import memberPath from '../../utils/memberPath'
  * `background` (App.jsx keeps rendering it under the modal). A card opened from
  * inside another card keeps the page that was under the first one.
  *
- * A member without a card (`card: false`) gets no link: the children are shown
+ * A member without a card (no `card: true` in their file) gets no link: the children are shown
  * as they are, in a span with the same className minus its `after:` classes,
  * which only stretch a link over its card and would cover the card for nothing.
  */

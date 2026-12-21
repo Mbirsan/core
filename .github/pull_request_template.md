@@ -12,6 +12,7 @@
 - [ ] ... in German and in dark mode
 - [ ] ... at phone width
 - [ ] `npm run lint` passes
+- [ ] If I changed a person file: `npm run check-cards` passes
 - [ ] `npm run build` passes (on Windows: `npm run build:fast`, and I say so here)
 - [ ] New text is there in both German and English
 - [ ] If this made a sentence in `wiki/` or `README.md` wrong, I corrected it

@@ -4,7 +4,6 @@ export default {
   id: 19,
   name: 'Daniel Wulff',
   slug: 'wulff',
-  card: false,                // no business card for now; links show beside the name instead
   prefix: 'Dr.',
   title: 'Postdoc',
   roleCategory: 'postdoc',

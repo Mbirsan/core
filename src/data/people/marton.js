@@ -4,7 +4,6 @@ export default {
   id: 9,
   name: 'Sascha Marton',
   slug: 'marton',
-  card: false,                // no business card for now; links show beside the name instead
   prefix: 'Dr.',
   // Postdoc at TU Clausthal until he joined NVIDIA in November 2026; stays in
   // the network (see src/data/news.js, 'sascha-marton-nvidia'). The TU email

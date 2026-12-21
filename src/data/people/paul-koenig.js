@@ -4,6 +4,7 @@ export default {
   id: 17,
   name: 'Paul Koenig',
   slug: 'paul-koenig',
+  card: true,                 // business card at /network/member/<slug>
   title: 'PhD Student',
   roleCategory: 'phd_student',
   affiliations: [
@@ -16,7 +17,5 @@ export default {
   ],
   researchTopics: [],
   email: '',
-  links: {
-    linkedin: 'https://de.linkedin.com/in/p-koenig'
-  }
+  links: {}
 }

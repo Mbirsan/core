@@ -4,6 +4,7 @@ export default {
   id: 10,
   name: 'Kristian Kolthoff',
   slug: 'kolthoff',
+  card: true,                 // business card at /network/member/<slug>
   prefix: 'Dr.',
   title: 'Postdoc',
   roleCategory: 'postdoc',

@@ -4,6 +4,7 @@ export default {
   id: 14,
   name: 'Mihail Birsan',
   slug: 'birsan',
+  card: true,                 // business card at /network/member/<slug>
   title: 'PhD Student',
   roleCategory: 'phd_student',
   affiliations: [
@@ -16,7 +17,5 @@ export default {
   ],
   researchTopics: [],
   email: '',
-  links: {
-    linkedin: 'https://www.linkedin.com/in/mihail-birsan-4b1916207/'
-  }
+  links: {}
 }

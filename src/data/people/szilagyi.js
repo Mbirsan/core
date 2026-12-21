@@ -4,6 +4,7 @@ export default {
   id: 5,
   name: 'David Szilagyi',
   slug: 'szilagyi',
+  card: true,                 // business card at /network/member/<slug>
   title: 'PhD Student',
   roleCategory: 'phd_student',
   affiliations: [
@@ -18,9 +19,7 @@ export default {
   researchTopics: [],
   email: 'david.szilagyi@tu-clausthal.de',
   links: {
-    scholar: 'https://scholar.google.com/citations?user=YAvZ-WoAAAAJ&hl=en',
-    github: 'https://github.com/davszi',
-    linkedin: 'https://www.linkedin.com/in/david-t-szilagyi/'
+    scholar: 'https://scholar.google.com/citations?user=YAvZ-WoAAAAJ&hl=en'
   },
   coreLabsLead: {
     labName: 'Physical AI Lab',

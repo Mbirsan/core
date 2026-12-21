@@ -4,7 +4,6 @@ export default {
   id: 4,
   name: 'Stefan Lüdtke',
   slug: 'ludtke',
-  card: false,                // no business card for now; links show beside the name instead
   prefix: 'Prof. Dr.',
   title: 'Asst. Professor',
   roleCategory: 'assistant_professor',

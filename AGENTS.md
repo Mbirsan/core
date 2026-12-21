@@ -104,9 +104,11 @@ Each is one line here; the linked page has the reasoning.
 
 - People: one file each in `src/data/people`, listed in display order by
   `people/index.js`; `team.js` gathers them. `id` and `slug` must be unique;
-  a `slug` is used in links, so never rename one. Every person has a business
-  card at `/network/member/<slug>`; link to it with `MemberLink`, which opens
-  it as a modal. (`wiki/navigation.md`)
+  a `slug` is used in links, so never rename one. A person with `card: true`
+  has a business card at `/network/member/<slug>`; link to it with
+  `MemberLink`, which opens it as a modal (`wiki/navigation.md`). A card must
+  link Scholar and ORCID: `npm run check-cards`, run by the pull request
+  check. Members update their own card with `wiki/your-business-card.md`.
 - Publications: one file each in `src/data/papers` (`npm run add-paper --
   <DOI>` writes one); consumers import them through `data/publications.js`.
   `page` is written by `scripts/paper-pages.mjs`, not by hand. A paper tagged
@@ -209,6 +211,8 @@ scripts/
   seo-files.mjs        robots.txt, sitemap.xml, llms.txt, og-image
   prerender.mjs        static HTML for every route (needs Chromium)
   paper-pages.mjs      first-page images for papers, from PDFs
+  add-paper.mjs        a paper file from a DOI (npm run add-paper)
+  check-cards.mjs      business cards link Scholar and ORCID (npm run check-cards)
   dark-logos.mjs       dark-mode versions of logos
   optimize-images.mjs  large PNG/JPEG to WebP
   replace-video.mjs compress-videos.ps1   video tooling
