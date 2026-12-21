@@ -1,0 +1,30 @@
+{
+  "id": "zenkner2025shedding",
+  "title": "Shedding Light on Task Decomposition in Program Synthesis: The Driving Force of the Synthesizer Model",
+  "authors": [
+    {
+      "name": "Zenkner, Janis",
+      "memberSlug": "zenkner"
+    },
+    {
+      "name": "Sesterhenn, Tobias",
+      "memberSlug": "sesterhenn"
+    },
+    {
+      "name": "Bartelt, Christian",
+      "memberSlug": "bartelt"
+    }
+  ],
+  "venue": "ICLR 2025 (DL4C Workshop)",
+  "year": 2025,
+  "date": "2025-03",
+  "type": "Workshop",
+  "status": "Published",
+  "url": "https://openreview.net/pdf?id=3vqnyd2Xe8",
+  "code": null,
+  "image": "/papers/accuracy_barplot_deepcoder.svg",
+  "abstract": null,
+  "topics": [
+    "llm"
+  ]
+}

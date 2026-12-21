@@ -1,0 +1,54 @@
+{
+  "id": "nanayakkara2026inbody",
+  "title": "Inbody Interactions",
+  "authors": [
+    {
+      "name": "Nanayakkara, Suranga",
+      "memberSlug": null
+    },
+    {
+      "name": "Inami, Masahiko",
+      "memberSlug": null
+    },
+    {
+      "name": "Kunze, Kai",
+      "memberSlug": "kai-kunze"
+    },
+    {
+      "name": "Churchill, Elizabeth",
+      "memberSlug": null
+    },
+    {
+      "name": "Chen, Kanyu",
+      "memberSlug": null
+    },
+    {
+      "name": "Peng, Danyang",
+      "memberSlug": null
+    },
+    {
+      "name": "Sasikumar, Prasanth",
+      "memberSlug": null
+    },
+    {
+      "name": "Wei, Yize",
+      "memberSlug": null
+    },
+    {
+      "name": "Nguyen, Mia Huong",
+      "memberSlug": null
+    }
+  ],
+  "venue": "Proceedings of the Augmented Humans International Conference 2026",
+  "year": 2026,
+  "date": "2026-03",
+  "type": "Conference",
+  "status": "Published",
+  "url": "https://doi.org/10.1145/3795011.3797157",
+  "code": null,
+  "image": null,
+  "abstract": null,
+  "topics": [
+    "xr"
+  ]
+}

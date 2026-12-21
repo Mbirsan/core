@@ -1,0 +1,47 @@
+{
+  "id": "meng2026abstract",
+  "title": "Abstraction Beats Realism: Physiological Visualizations Enhance Arousal Synchrony in VR Concert Recreations",
+  "authors": [
+    {
+      "name": "Meng, Xiaru",
+      "memberSlug": null
+    },
+    {
+      "name": "Ju, Yulan",
+      "memberSlug": null
+    },
+    {
+      "name": "Hoppe, Matthias",
+      "memberSlug": null
+    },
+    {
+      "name": "Han, Jiawen",
+      "memberSlug": null
+    },
+    {
+      "name": "He, Yan",
+      "memberSlug": null
+    },
+    {
+      "name": "Minamizawa, Kouta",
+      "memberSlug": null
+    },
+    {
+      "name": "Kunze, Kai",
+      "memberSlug": "kai-kunze"
+    }
+  ],
+  "venue": "The Augmented Humans International Conference 2026 (AHs 2026), March 16–19, 2026, Okinawa, Japan",
+  "year": 2026,
+  "date": "2026-03",
+  "type": "Conference",
+  "status": "Published",
+  "url": "https://doi.org/10.1145/3795011.3795059",
+  "code": null,
+  "image": null,
+  "abstract": null,
+  "page": "/papers/pages/meng2026abstract.webp",
+  "topics": [
+    "xr"
+  ]
+}

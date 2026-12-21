@@ -1,0 +1,42 @@
+{
+  "id": "tschalzev2025unreflected",
+  "title": "Unreflected Use of Tabular Data Repositories Can Undermine Research Quality",
+  "authors": [
+    {
+      "name": "Tschalzev, Andrej",
+      "memberSlug": null
+    },
+    {
+      "name": "Purucker, Lennart",
+      "memberSlug": null
+    },
+    {
+      "name": "Lüdtke, Stefan",
+      "memberSlug": "ludtke"
+    },
+    {
+      "name": "Hutter, Frank",
+      "memberSlug": null
+    },
+    {
+      "name": "Bartelt, Christian",
+      "memberSlug": "bartelt"
+    },
+    {
+      "name": "Stuckenschmidt, Heiner",
+      "memberSlug": null
+    }
+  ],
+  "venue": "ICLR 2025 (MLDPR Workshop)",
+  "year": 2025,
+  "date": "2025-03",
+  "type": "Workshop",
+  "status": "Published",
+  "url": "https://arxiv.org/abs/2503.09159",
+  "code": null,
+  "image": null,
+  "abstract": "Shows with recent OpenML-based studies how taking datasets and task setups from repositories unchecked leads to weak model selection, missing baselines and unsuitable preprocessing, and suggests how repositories could prevent it.",
+  "topics": [
+    "tabular"
+  ]
+}

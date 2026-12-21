@@ -1,0 +1,38 @@
+{
+  "id": "kolthoff2024interlinking",
+  "title": "Interlinking User Stories and GUI Prototyping: A Semi-Automatic LLM-based Approach",
+  "authors": [
+    {
+      "name": "Kolthoff, Kristian",
+      "memberSlug": "kolthoff"
+    },
+    {
+      "name": "Kretzer, Felix",
+      "memberSlug": null
+    },
+    {
+      "name": "Bartelt, Christian",
+      "memberSlug": "bartelt"
+    },
+    {
+      "name": "Maedche, Alexander",
+      "memberSlug": null
+    },
+    {
+      "name": "Ponzetto, Simone Paolo",
+      "memberSlug": null
+    }
+  ],
+  "venue": "RE 2024",
+  "year": 2024,
+  "date": "2024-06",
+  "type": "Conference",
+  "status": "Published",
+  "url": "https://ieeexplore.ieee.org/abstract/document/10628517/",
+  "code": "https://github.com/IUS-GUI-Prototyping/IUS-GUI",
+  "image": "/papers/interlinking_user_stories_and_gui_prototyping.webp",
+  "abstract": null,
+  "topics": [
+    "llm"
+  ]
+}

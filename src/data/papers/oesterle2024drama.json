@@ -1,0 +1,30 @@
+{
+  "id": "oesterle2024drama",
+  "title": "DRAMA at the PettingZoo: Dynamically Restricted Action Spaces for Multi-Agent Reinforcement Learning Frameworks",
+  "authors": [
+    {
+      "name": "Oesterle, Michael",
+      "memberSlug": null
+    },
+    {
+      "name": "Grams, Tim",
+      "memberSlug": "grams"
+    },
+    {
+      "name": "Bartelt, Christian",
+      "memberSlug": "bartelt"
+    }
+  ],
+  "venue": "HICSS 2024",
+  "year": 2024,
+  "date": "2024-01",
+  "type": "Conference",
+  "status": "Published",
+  "url": "https://hdl.handle.net/10125/107324",
+  "code": null,
+  "image": "/papers/DRAMA.webp",
+  "abstract": null,
+  "topics": [
+    "ml"
+  ]
+}

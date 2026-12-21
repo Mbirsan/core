@@ -1,0 +1,34 @@
+{
+  "id": "kolthoff2024self-elicitation",
+  "title": "Self-Elicitation of Requirements with Automated GUI Prototyping",
+  "authors": [
+    {
+      "name": "Kolthoff, Kristian",
+      "memberSlug": "kolthoff"
+    },
+    {
+      "name": "Bartelt, Christian",
+      "memberSlug": "bartelt"
+    },
+    {
+      "name": "Ponzetto, Simone Paolo",
+      "memberSlug": null
+    },
+    {
+      "name": "Schneider, Kurt",
+      "memberSlug": null
+    }
+  ],
+  "venue": "ASE 2024",
+  "year": 2024,
+  "date": "2024-10",
+  "type": "Conference",
+  "status": "Published",
+  "url": "https://dl.acm.org/doi/abs/10.1145/3691620.3695350",
+  "code": "https://github.com/SERGUI-Prototyper/SERGUI-Prototyping",
+  "image": "/papers/self_elicitation_of_requirements.webp",
+  "abstract": null,
+  "topics": [
+    "llm"
+  ]
+}

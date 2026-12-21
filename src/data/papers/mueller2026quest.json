@@ -1,0 +1,71 @@
+{
+  "id": "mueller2026quest",
+  "title": "The Quest for the Right Mediator: Surveying Mechanistic Interpretability for NLP Through the Lens of Causal Mediation Analysis",
+  "authors": [
+    {
+      "name": "Mueller, Aaron",
+      "memberSlug": null
+    },
+    {
+      "name": "Brinkmann, Jannik",
+      "memberSlug": "brinkmann"
+    },
+    {
+      "name": "Li, Millicent",
+      "memberSlug": null
+    },
+    {
+      "name": "Marks, Samuel",
+      "memberSlug": null
+    },
+    {
+      "name": "Pal, Koyena",
+      "memberSlug": null
+    },
+    {
+      "name": "Prakash, Nikhil",
+      "memberSlug": null
+    },
+    {
+      "name": "Rager, Can",
+      "memberSlug": null
+    },
+    {
+      "name": "Sankaranarayanan, Aruna",
+      "memberSlug": null
+    },
+    {
+      "name": "Sen Sharma, Arnab",
+      "memberSlug": null
+    },
+    {
+      "name": "Sun, Jiuding",
+      "memberSlug": null
+    },
+    {
+      "name": "Todd, Eric",
+      "memberSlug": null
+    },
+    {
+      "name": "Bau, David",
+      "memberSlug": null
+    },
+    {
+      "name": "Belinkov, Yonatan",
+      "memberSlug": null
+    }
+  ],
+  "venue": "Computational Linguistics",
+  "year": 2026,
+  "date": "2026-03",
+  "type": "Journal",
+  "status": "Published",
+  "url": "https://aclanthology.org/2026.cl-1.10/",
+  "code": null,
+  "image": null,
+  "abstract": "A survey that organises interpretability methods by which internal parts of a model they test as the cause of a behaviour and how they search for them, with directions for future work.",
+  "topics": [
+    "xai",
+    "llm"
+  ]
+}

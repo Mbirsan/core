@@ -1,0 +1,50 @@
+{
+  "id": "chen2025introduction",
+  "title": "Introduction of the VCSD Dataset: A Vocal Cords Dataset Using EMG and Ultrasonography for Singing Pitch Skill Recognition",
+  "authors": [
+    {
+      "name": "Chen, Kanyu",
+      "memberSlug": null
+    },
+    {
+      "name": "Wu, Erwin",
+      "memberSlug": null
+    },
+    {
+      "name": "Liao, Chen-Chieh",
+      "memberSlug": null
+    },
+    {
+      "name": "Saito, Daichi",
+      "memberSlug": null
+    },
+    {
+      "name": "Peng, Yichen",
+      "memberSlug": null
+    },
+    {
+      "name": "Akira, Kato",
+      "memberSlug": null
+    },
+    {
+      "name": "Koike, Hideki",
+      "memberSlug": null
+    },
+    {
+      "name": "Kunze, Kai",
+      "memberSlug": "kai-kunze"
+    }
+  ],
+  "venue": "Companion of the 2025 ACM International Joint Conference on Pervasive and Ubiquitous Computing",
+  "year": 2025,
+  "date": "2025-10",
+  "type": "Conference",
+  "status": "Published",
+  "url": "https://doi.org/10.1145/3714394.3754407",
+  "code": null,
+  "image": null,
+  "abstract": null,
+  "topics": [
+    "wearables"
+  ]
+}

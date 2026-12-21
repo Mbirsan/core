@@ -16,7 +16,7 @@ const PI_IDS = [1, 24, 2, 4]
 const OPERATIONS_CONTACT_ID = 5
 
 // The papers this page lists: every publication tagged with one of these
-// topics (the `topics` field in publications.json, ids from
+// topics (the `topics` field of the paper files in src/data/papers, ids from
 // data/publicationTopics.js). To add a paper here, give it the topic.
 const LAB_TOPICS = ['robotics']
 

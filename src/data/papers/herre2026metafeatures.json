@@ -1,0 +1,34 @@
+{
+  "id": "herre2026metafeatures",
+  "title": "Explaining Tabular Foundation Model Differences Through Meta-Features",
+  "authors": [
+    {
+      "name": "Herre, Markus",
+      "memberSlug": "herre"
+    },
+    {
+      "name": "Tschalzev, Andrej",
+      "memberSlug": null
+    },
+    {
+      "name": "Marton, Sascha",
+      "memberSlug": "marton"
+    },
+    {
+      "name": "Bartelt, Christian",
+      "memberSlug": "bartelt"
+    }
+  ],
+  "venue": "arXiv preprint arXiv:2605.28418",
+  "year": 2026,
+  "date": "2026-05",
+  "type": "Preprint",
+  "status": "Preprint",
+  "url": "https://arxiv.org/abs/2605.28418",
+  "code": null,
+  "image": null,
+  "abstract": "Uses TabArena benchmark results to test whether properties of a dataset explain when tabular foundation models beat traditional models, as a guide for choosing a model for a new table.",
+  "topics": [
+    "tabular"
+  ]
+}

@@ -7,10 +7,10 @@
  *
  * Run:  node scripts/paper-pages.mjs <folder with PDFs>
  *
- * The folder holds one PDF per paper, named after the paper's `id` in
- * src/data/publications.json: either <id>.pdf or <id>/paper.pdf. For each PDF
+ * The folder holds one PDF per paper, named after the paper's `id` (its file
+ * name in src/data/papers): either <id>.pdf or <id>/paper.pdf. For each PDF
  * whose id is known, it writes public/papers/pages/<id>.webp and sets
- * `"page": "/papers/pages/<id>.webp"` on the entry. PDFs are not copied into
+ * `"page": "/papers/pages/<id>.webp"` in src/data/papers/<id>.json. PDFs are not copied into
  * the repo. Re-runnable: existing pages are overwritten, other entries are
  * left alone.
  *
@@ -27,7 +27,7 @@ import { fileURLToPath } from 'node:url'
 import sharp from 'sharp'
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..')
-const DATA = path.join(ROOT, 'src', 'data', 'publications.json')
+const PAPERS = path.join(ROOT, 'src', 'data', 'papers')
 const OUT = path.join(ROOT, 'public', 'papers', 'pages')
 const WIDTH = 520 // px; shown at up to about 180px wide, so this covers 2x screens
 
@@ -49,24 +49,30 @@ for (const name of readdirSync(source)) {
   }
 }
 
-const raw = readFileSync(DATA, 'utf8')
-const data = JSON.parse(raw)
-const byId = new Map(data.publications.map((p) => [p.id, p]))
 mkdirSync(OUT, { recursive: true })
 const tmp = mkdtempSync(path.join(os.tmpdir(), 'paper-pages-'))
 let made = 0
 
+/** Set `page` in one paper file, keeping its line endings and trailing newline. */
+function writePage(file, page) {
+  const raw = readFileSync(file, 'utf8')
+  const entry = JSON.parse(raw)
+  entry.page = page
+  const eol = raw.includes('\r\n') ? '\r\n' : '\n'
+  writeFileSync(file, JSON.stringify(entry, null, 2).replace(/\n/g, eol) + (raw.endsWith('\n') ? eol : ''))
+}
+
 try {
   for (const [id, pdf] of pdfs) {
-    const entry = byId.get(id)
-    if (!entry) { console.warn(`skip  ${id}: no publication with this id`); continue }
+    const file = path.join(PAPERS, `${id}.json`)
+    if (!existsSync(file)) { console.warn(`skip  ${id}: no publication with this id`); continue }
     const prefix = path.join(tmp, 'page')
     try {
       execFileSync('pdftoppm', ['-f', '1', '-l', '1', '-r', '110', '-png', '-singlefile', pdf, prefix], { stdio: 'pipe' })
       const png = readFileSync(`${prefix}.png`)
       const webp = await sharp(png).resize({ width: WIDTH }).webp({ quality: 82 }).toBuffer()
       writeFileSync(path.join(OUT, `${id}.webp`), webp)
-      entry.page = `/papers/pages/${id}.webp`
+      writePage(file, `/papers/pages/${id}.webp`)
       made++
       console.log(`page  ${id}  ${Math.round(webp.length / 1024)} KB`)
     } catch (error) {
@@ -77,8 +83,4 @@ try {
   rmSync(tmp, { recursive: true, force: true })
 }
 
-// Keep the file's own line endings and trailing newline, so the diff is only
-// the added `page` lines.
-const eol = raw.includes('\r\n') ? '\r\n' : '\n'
-writeFileSync(DATA, JSON.stringify(data, null, 2).replace(/\n/g, eol) + (raw.endsWith('\n') ? eol : ''))
 console.log(`\n${made} page image(s) written to public/papers/pages/`)

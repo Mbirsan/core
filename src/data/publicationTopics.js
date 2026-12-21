@@ -1,9 +1,9 @@
-// Topics for the publications filter. Each publication in publications.json
+// Topics for the publications filter. Each paper file in src/data/papers
 // carries one or two of these ids in `topics`.
 //
 // DRAFT (2026-11): the list and every assignment were made from the paper
 // titles alone and have not been reviewed by the authors. Expect a few wrong
-// ones; fix them in publications.json. A paper may carry two topics.
+// ones; fix them in the paper files. A paper may carry two topics.
 //
 // Labels are [German, English], like the rest of the site's data.
 export const publicationTopics = [

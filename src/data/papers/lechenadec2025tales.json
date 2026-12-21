@@ -1,0 +1,46 @@
+{
+  "id": "lechenadec2025tales",
+  "title": "Tales from a Graph: a Pipeline for Mathematical Problem Generation",
+  "authors": [
+    {
+      "name": "Le Chenadec, Bastien",
+      "memberSlug": null
+    },
+    {
+      "name": "Kreacic, Eleonora",
+      "memberSlug": null
+    },
+    {
+      "name": "Sibue, Mathieu",
+      "memberSlug": null
+    },
+    {
+      "name": "Mercier, Gabriel",
+      "memberSlug": null
+    },
+    {
+      "name": "Brinkmann, Jannik",
+      "memberSlug": "brinkmann"
+    },
+    {
+      "name": "Vadori, Nelson",
+      "memberSlug": null
+    },
+    {
+      "name": "Veloso, Manuela",
+      "memberSlug": null
+    }
+  ],
+  "venue": "NeurIPS 2025 (MATH-AI Workshop)",
+  "year": 2025,
+  "date": "2025-12",
+  "type": "Workshop",
+  "status": "Published",
+  "url": "https://openreview.net/forum?id=fqtdnjcHTp",
+  "code": null,
+  "image": null,
+  "abstract": "Generates pairs of a bare math problem and a word problem from one symbolically solved graph, giving verified answers with controllable difficulty.",
+  "topics": [
+    "llm"
+  ]
+}

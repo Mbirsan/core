@@ -1,0 +1,50 @@
+{
+  "id": "knab2026whats",
+  "title": "What’s in the Bottle? A Survey and Roadmap of Concept Bottleneck Models",
+  "authors": [
+    {
+      "name": "Knab, Patrick",
+      "memberSlug": "knab"
+    },
+    {
+      "name": "Steinmann, David",
+      "memberSlug": null
+    },
+    {
+      "name": "Bartelt, Christian",
+      "memberSlug": "bartelt"
+    },
+    {
+      "name": "Kersting, Kristian",
+      "memberSlug": null
+    },
+    {
+      "name": "Schiele, Bernt",
+      "memberSlug": null
+    },
+    {
+      "name": "Seidl, Thomas",
+      "memberSlug": null
+    },
+    {
+      "name": "Schlegel, Udo",
+      "memberSlug": null
+    },
+    {
+      "name": "Stammer, Wolfgang",
+      "memberSlug": null
+    }
+  ],
+  "venue": "Transactions on Machine Learning Research",
+  "year": 2026,
+  "date": "2026-05",
+  "type": "Journal",
+  "status": "Published",
+  "url": "https://openreview.net/forum?id=IF5vnqxBEW",
+  "code": null,
+  "image": "/papers/whats-in-the-bottle.webp",
+  "abstract": "Surveys the Concept Bottleneck Model literature, identifies core components and challenges, and proposes a unified taxonomy and roadmap for future interpretable concept-based learning systems.",
+  "topics": [
+    "xai"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "elgarba2026enhancing",
+  "title": "Enhancing Contextual Awareness in (Non)Critical Care Situations - Results from an Exploratory Study to Inform Decision-Making with Smart Glasses and Telepresence Robots in Night Shifts",
+  "authors": [
+    {
+      "name": "Elgarba, Ahmed Ashraf Abdelazim",
+      "memberSlug": null
+    },
+    {
+      "name": "Schulz, Dominik",
+      "memberSlug": "dominik-schulz"
+    },
+    {
+      "name": "Arjmand Boroujeni, Seyed Behzad",
+      "memberSlug": null
+    },
+    {
+      "name": "Unbehaun, David",
+      "memberSlug": null
+    },
+    {
+      "name": "Wulf, Volker",
+      "memberSlug": null
+    }
+  ],
+  "venue": "ACM Transactions on Computing for Healthcare",
+  "year": 2026,
+  "date": "2026-08",
+  "type": "Journal",
+  "status": "Published",
+  "url": "https://doi.org/10.1145/3837075",
+  "code": null,
+  "image": null,
+  "abstract": null,
+  "topics": [
+    "health"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "marton2026thesis",
+  "title": "Learning Tree-Based Models with Gradient Descent",
+  "authors": [
+    {
+      "name": "Marton, Sascha",
+      "memberSlug": "marton"
+    }
+  ],
+  "venue": "PhD thesis, University of Mannheim",
+  "year": 2026,
+  "date": "2026-03",
+  "type": "Thesis",
+  "status": "Published",
+  "url": "https://arxiv.org/abs/2603.11117",
+  "code": null,
+  "image": null,
+  "abstract": "Doctoral thesis on learning decision trees and tree ensembles with gradient descent instead of greedy search, keeping their interpretability while making them as flexible to train as neural networks.",
+  "topics": [
+    "tabular",
+    "xai"
+  ]
+}

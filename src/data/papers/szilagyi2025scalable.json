@@ -1,0 +1,31 @@
+{
+  "id": "szilagyi2025scalable",
+  "title": "Scalable Aggregation Under Client-Side Compute Variability in Federated Learning",
+  "authors": [
+    {
+      "name": "Szilagyi, David",
+      "memberSlug": "szilagyi",
+      "institution": "UBB"
+    },
+    {
+      "name": "Petec, R.G.",
+      "memberSlug": null
+    },
+    {
+      "name": "Benta, K.I.",
+      "memberSlug": "benta"
+    }
+  ],
+  "venue": "IEEE 37th ICTAI",
+  "year": 2025,
+  "date": "2025-10",
+  "type": "Conference",
+  "status": "Published",
+  "url": "https://doi.ieeecomputersociety.org/10.1109/ICTAI66417.2025.00085",
+  "code": null,
+  "image": "/papers/fedcompavg-setup.webp",
+  "abstract": "Proposes FedCompAvg, a compute-aware aggregation strategy for Federated Learning.",
+  "topics": [
+    "ml"
+  ]
+}

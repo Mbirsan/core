@@ -1,0 +1,31 @@
+{
+  "id": "szilagyi2025accelerating",
+  "title": "Accelerating Intelligent Vehicle Vision: A Hybrid Python-Rust Architecture with Partial-Blocking Inter-Process Communication",
+  "authors": [
+    {
+      "name": "Szilagyi, David",
+      "memberSlug": "szilagyi",
+      "institution": "UBB"
+    },
+    {
+      "name": "Filea, R.",
+      "memberSlug": null
+    },
+    {
+      "name": "Benta, K.I.",
+      "memberSlug": "benta"
+    }
+  ],
+  "venue": "Romanian Journal of Information Technology and Automatic Control",
+  "year": 2025,
+  "date": "2025-01",
+  "type": "Journal",
+  "status": "Published",
+  "url": "https://doi.org/10.33436/v35i3y202508",
+  "code": null,
+  "image": "/papers/vehicle-vision-shared-message.webp",
+  "abstract": "A hybrid Python-Rust architecture for intelligent vehicle vision systems.",
+  "topics": [
+    "robotics"
+  ]
+}

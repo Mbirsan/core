@@ -1,0 +1,34 @@
+{
+  "id": "tschalzev2026aggregation",
+  "title": "Lost in Aggregation: How Benchmarks Overlook Irreplaceable Model Strengths",
+  "authors": [
+    {
+      "name": "Tschalzev, Andrej",
+      "memberSlug": null
+    },
+    {
+      "name": "Lüdtke, Stefan",
+      "memberSlug": "ludtke"
+    },
+    {
+      "name": "Stuckenschmidt, Heiner",
+      "memberSlug": null
+    },
+    {
+      "name": "Bartelt, Christian",
+      "memberSlug": "bartelt"
+    }
+  ],
+  "venue": "arXiv preprint arXiv:2608.18919",
+  "year": 2026,
+  "date": "2026-08",
+  "type": "Preprint",
+  "status": "Preprint",
+  "url": "https://arxiv.org/abs/2608.18919",
+  "code": null,
+  "image": null,
+  "abstract": "Argues that tabular benchmarks which average scores across datasets hide which models are needed for the best result on a particular dataset, and proposes evaluating against a per-dataset peak performance frontier instead.",
+  "topics": [
+    "tabular"
+  ]
+}

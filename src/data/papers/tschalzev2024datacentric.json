@@ -1,0 +1,38 @@
+{
+  "id": "tschalzev2024datacentric",
+  "title": "A Data-Centric Perspective on Evaluating Machine Learning Models for Tabular Data",
+  "authors": [
+    {
+      "name": "Tschalzev, Andrej",
+      "memberSlug": null
+    },
+    {
+      "name": "Marton, Sascha",
+      "memberSlug": "marton"
+    },
+    {
+      "name": "Lüdtke, Stefan",
+      "memberSlug": "ludtke"
+    },
+    {
+      "name": "Bartelt, Christian",
+      "memberSlug": "bartelt"
+    },
+    {
+      "name": "Stuckenschmidt, Heiner",
+      "memberSlug": null
+    }
+  ],
+  "venue": "NeurIPS 2024 (Datasets and Benchmarks Track)",
+  "year": 2024,
+  "date": "2024-12",
+  "type": "Conference",
+  "status": "Published",
+  "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/ae00e5ce7142d02e30a8235ede1ec6fc-Abstract.html",
+  "code": null,
+  "image": null,
+  "abstract": "Re-evaluates tabular models on Kaggle datasets with expert, dataset-specific preprocessing and finds that feature engineering changes the model rankings and narrows the gaps that standard benchmarks report.",
+  "topics": [
+    "tabular"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "gruenerbl20252nd",
+  "title": "2nd International Workshop on Mobile Cognitive-Augmenting and Cognition-Altering Technologies (CAT) in Human-Centered AI",
+  "authors": [
+    {
+      "name": "Gruenerbl, Agnes",
+      "memberSlug": null
+    },
+    {
+      "name": "Spilski, Jan",
+      "memberSlug": null
+    },
+    {
+      "name": "Barbareschi, Giulia",
+      "memberSlug": null
+    },
+    {
+      "name": "Kunze, Kai",
+      "memberSlug": "kai-kunze"
+    },
+    {
+      "name": "ElAgroudy, Passant",
+      "memberSlug": null
+    },
+    {
+      "name": "Lachmann, Thomas",
+      "memberSlug": null
+    },
+    {
+      "name": "Lukowicz, Paul",
+      "memberSlug": null
+    }
+  ],
+  "venue": "Adjunct Proceedings of the 27th International Conference on Mobile Human-Computer Interaction",
+  "year": 2025,
+  "date": "2025-09",
+  "type": "Conference",
+  "status": "Published",
+  "url": "https://doi.org/10.1145/3737821.3743747",
+  "code": null,
+  "image": null,
+  "abstract": null,
+  "topics": [
+    "xr"
+  ]
+}

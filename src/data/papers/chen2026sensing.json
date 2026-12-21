@@ -1,0 +1,67 @@
+{
+  "id": "chen2026sensing",
+  "title": "Sensing Your Vocals: Exploring the Activity of Vocal Cord Muscles for Pitch Assessment Using Electromyography and Ultrasonography",
+  "authors": [
+    {
+      "name": "Chen, Kanyu",
+      "memberSlug": null
+    },
+    {
+      "name": "Panskus, Rebecca",
+      "memberSlug": null
+    },
+    {
+      "name": "Wu, Erwin",
+      "memberSlug": null
+    },
+    {
+      "name": "Peng, Yichen",
+      "memberSlug": null
+    },
+    {
+      "name": "Saito, Daichi",
+      "memberSlug": null
+    },
+    {
+      "name": "Kamiyama, Emiko",
+      "memberSlug": null
+    },
+    {
+      "name": "Li, Ruiteng",
+      "memberSlug": null
+    },
+    {
+      "name": "Liao, Chen-Chieh",
+      "memberSlug": null
+    },
+    {
+      "name": "Marky, Karola",
+      "memberSlug": null
+    },
+    {
+      "name": "Akira, Kato",
+      "memberSlug": null
+    },
+    {
+      "name": "Koike, Hideki",
+      "memberSlug": null
+    },
+    {
+      "name": "Kunze, Kai",
+      "memberSlug": "kai-kunze"
+    }
+  ],
+  "venue": "Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems",
+  "year": 2026,
+  "date": "2026-04",
+  "type": "Conference",
+  "status": "Published",
+  "url": "https://doi.org/10.1145/3772318.3790965",
+  "code": null,
+  "image": null,
+  "abstract": null,
+  "page": "/papers/pages/chen2026sensing.webp",
+  "topics": [
+    "wearables"
+  ]
+}

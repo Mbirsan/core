@@ -1,0 +1,99 @@
+{
+  "id": "fiottokaufman2025nnsight",
+  "title": "NNsight and NDIF: Democratizing Access to Open-Weight Foundation Model Internals",
+  "authors": [
+    {
+      "name": "Fiotto-Kaufman, Jaden",
+      "memberSlug": null
+    },
+    {
+      "name": "Loftus, Alexander R.",
+      "memberSlug": null
+    },
+    {
+      "name": "Todd, Eric",
+      "memberSlug": null
+    },
+    {
+      "name": "Brinkmann, Jannik",
+      "memberSlug": "brinkmann"
+    },
+    {
+      "name": "Pal, Koyena",
+      "memberSlug": null
+    },
+    {
+      "name": "Troitskii, Dmitrii",
+      "memberSlug": null
+    },
+    {
+      "name": "Ripa, Michael",
+      "memberSlug": null
+    },
+    {
+      "name": "Belfki, Adam",
+      "memberSlug": null
+    },
+    {
+      "name": "Rager, Can",
+      "memberSlug": null
+    },
+    {
+      "name": "Juang, Caden",
+      "memberSlug": null
+    },
+    {
+      "name": "Mueller, Aaron",
+      "memberSlug": null
+    },
+    {
+      "name": "Marks, Samuel",
+      "memberSlug": null
+    },
+    {
+      "name": "Sen Sharma, Arnab",
+      "memberSlug": null
+    },
+    {
+      "name": "Lucchetti, Francesca",
+      "memberSlug": null
+    },
+    {
+      "name": "Prakash, Nikhil",
+      "memberSlug": null
+    },
+    {
+      "name": "Brodley, Carla",
+      "memberSlug": null
+    },
+    {
+      "name": "Guha, Arjun",
+      "memberSlug": null
+    },
+    {
+      "name": "Bell, Jonathan",
+      "memberSlug": null
+    },
+    {
+      "name": "Wallace, Byron C.",
+      "memberSlug": null
+    },
+    {
+      "name": "Bau, David",
+      "memberSlug": null
+    }
+  ],
+  "venue": "ICLR 2025",
+  "year": 2025,
+  "date": "2025-04",
+  "type": "Conference",
+  "status": "Published",
+  "url": "https://openreview.net/forum?id=MxbEiFRf39",
+  "code": "https://nnsight.net",
+  "image": null,
+  "abstract": "Presents NNsight, a PyTorch extension for interpretability experiments, and NDIF, a shared service that runs them remotely, so researchers can study very large open-weight models without hosting them.",
+  "topics": [
+    "xai",
+    "llm"
+  ]
+}

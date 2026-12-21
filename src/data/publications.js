@@ -1,27 +1,30 @@
 /**
  * Publications, resolved at build time.
  *
- * This list used to be fetched from `/data/publications.json` in an effect, on each of
- * the six routes that show publications. That cost a round-trip per route, made every
- * one of them render an empty state first, and — worst — meant the prerendered HTML
- * shipped with no publications in it at all: the crawler captured the loading message,
- * not the content. The file only changes when a human edits it, so the bundler is the
- * right place to read it.
+ * Every paper is one file in `src/data/papers/<id>.json`, stored once with all its
+ * authors. Add one with `npm run add-paper -- <DOI>` (scripts/add-paper.mjs), or copy
+ * an existing file. The schema is documented in wiki/editing-content.md; `memberSlug`
+ * on an author resolves against `slug` in `./team.js`.
  *
- * Edit `src/data/publications.json` and nothing else. The schema is documented in
- * wiki/editing-content.md; `memberSlug` on an author resolves against `slug` in `./team.js`.
+ * The files are bundled, not fetched: the prerendered HTML then ships with the
+ * publications in it, and no route renders an empty state first.
  */
-import data from './publications.json'
+const files = import.meta.glob('./papers/*.json', { eager: true, import: 'default' })
 
 /**
- * Every publication, newest first — the order all three consumers wanted, so no call
- * site sorts again. Entries with no `date` sort last.
+ * Every publication, newest first — the order all consumers want, so no call site
+ * sorts again. Entries with no `date` sort last; papers of the same month sort by id,
+ * so the order does not depend on how the files are listed.
  */
-export const publications = [...data.publications].sort((a, b) =>
-  (b.date || '').localeCompare(a.date || ''),
+export const publications = Object.values(files).sort(
+  (a, b) => (b.date || '').localeCompare(a.date || '') || a.id.localeCompare(b.id),
 )
 
 /** The subset carrying a preview image, for the two carousels. */
 export const publicationsWithImages = publications.filter((publication) => publication.image)
+
+/** The papers a member co-wrote, newest first. */
+export const publicationsByMember = (slug) =>
+  publications.filter((publication) => publication.authors.some((author) => author.memberSlug === slug))
 
 export default publications

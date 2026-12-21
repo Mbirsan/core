@@ -1,0 +1,78 @@
+{
+  "id": "minder2026persona",
+  "title": "Synthetic Persona Pretraining: Alignment from Token Zero",
+  "authors": [
+    {
+      "name": "Minder, Julian",
+      "memberSlug": null
+    },
+    {
+      "name": "Moskvoretskii, Viktor",
+      "memberSlug": null
+    },
+    {
+      "name": "Singhal, Raghav",
+      "memberSlug": null
+    },
+    {
+      "name": "Jiao, Difan",
+      "memberSlug": null
+    },
+    {
+      "name": "Arditi, Andy",
+      "memberSlug": null
+    },
+    {
+      "name": "Cui, Shaobo",
+      "memberSlug": null
+    },
+    {
+      "name": "Borjigin, Yiderigun",
+      "memberSlug": null
+    },
+    {
+      "name": "Bali, Kartik",
+      "memberSlug": null
+    },
+    {
+      "name": "Krsteski, Stefan",
+      "memberSlug": null
+    },
+    {
+      "name": "Raj, Harsh",
+      "memberSlug": null
+    },
+    {
+      "name": "Nguyen, Huu",
+      "memberSlug": null
+    },
+    {
+      "name": "Brinkmann, Jannik",
+      "memberSlug": "brinkmann"
+    },
+    {
+      "name": "Anderson, Ashton",
+      "memberSlug": null
+    },
+    {
+      "name": "Aydin, Roland",
+      "memberSlug": null
+    },
+    {
+      "name": "West, Robert",
+      "memberSlug": null
+    }
+  ],
+  "venue": "NeurIPS 2026 (AI4Good Workshop)",
+  "year": 2026,
+  "date": "2026-11",
+  "type": "Workshop",
+  "status": "Accepted",
+  "url": "https://openreview.net/forum?id=o5fzrIaaQd",
+  "code": "https://github.com/epfl-dlab/spp",
+  "image": null,
+  "abstract": "Adds first-person reflections drawn from a written value constitution to pretraining documents, so a model learns an aligned persona from the start, then binds that persona to the assistant role in post-training.",
+  "topics": [
+    "llm"
+  ]
+}

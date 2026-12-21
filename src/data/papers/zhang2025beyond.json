@@ -1,0 +1,47 @@
+{
+  "id": "zhang2025beyond",
+  "title": "Beyond Symbols: Motion Perception Cues Enhance Dual-Task Performance with Wearable Directional Guidance",
+  "authors": [
+    {
+      "name": "Zhang, Qing",
+      "memberSlug": null
+    },
+    {
+      "name": "Chen, Junyu",
+      "memberSlug": null
+    },
+    {
+      "name": "Huang, Yifei",
+      "memberSlug": null
+    },
+    {
+      "name": "Huang, Jing",
+      "memberSlug": null
+    },
+    {
+      "name": "Starner, Thad",
+      "memberSlug": null
+    },
+    {
+      "name": "Kunze, Kai",
+      "memberSlug": "kai-kunze"
+    },
+    {
+      "name": "Rekimoto, Jun",
+      "memberSlug": null
+    }
+  ],
+  "venue": "Proceedings of the 2025 ACM International Symposium on Wearable Computers, 22-29",
+  "year": 2025,
+  "date": "2025-10",
+  "type": "Conference",
+  "status": "Published",
+  "url": "https://doi.org/10.1145/3715071.3750418",
+  "code": null,
+  "image": null,
+  "abstract": null,
+  "page": "/papers/pages/zhang2025beyond.webp",
+  "topics": [
+    "wearables"
+  ]
+}

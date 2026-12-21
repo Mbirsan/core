@@ -1,0 +1,42 @@
+{
+  "id": "peng2025conscious",
+  "title": "Conscious or Unconscious Meditation? Haptic Interaction Design in Meditation Augmentation Using Physiological Sensing",
+  "authors": [
+    {
+      "name": "Peng, Danyang",
+      "memberSlug": null
+    },
+    {
+      "name": "Chen, Kanyu",
+      "memberSlug": null
+    },
+    {
+      "name": "Pai, Yun Suen",
+      "memberSlug": null
+    },
+    {
+      "name": "Barbareschi, Giulia",
+      "memberSlug": null
+    },
+    {
+      "name": "Minamizawa, Kouta",
+      "memberSlug": null
+    },
+    {
+      "name": "Kunze, Kai",
+      "memberSlug": "kai-kunze"
+    }
+  ],
+  "venue": "Companion of the 2025 ACM International Joint Conference on Pervasive and Ubiquitous Computing",
+  "year": 2025,
+  "date": "2025-10",
+  "type": "Conference",
+  "status": "Published",
+  "url": "https://doi.org/10.1145/3714394.3756165",
+  "code": null,
+  "image": null,
+  "abstract": null,
+  "topics": [
+    "wearables"
+  ]
+}

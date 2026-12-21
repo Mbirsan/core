@@ -1,0 +1,38 @@
+{
+  "id": "kretzer2025closing",
+  "title": "Closing the Loop Between User Stories and GUI Prototypes: An LLM-based Assistant for Cross-Functional Integration in Software Development",
+  "authors": [
+    {
+      "name": "Kretzer, Felix",
+      "memberSlug": null
+    },
+    {
+      "name": "Kolthoff, Kristian",
+      "memberSlug": "kolthoff"
+    },
+    {
+      "name": "Bartelt, Christian",
+      "memberSlug": "bartelt"
+    },
+    {
+      "name": "Ponzetto, Simone Paolo",
+      "memberSlug": null
+    },
+    {
+      "name": "Maedche, Alexander",
+      "memberSlug": null
+    }
+  ],
+  "venue": "CHI 2025",
+  "year": 2025,
+  "date": "2025-04",
+  "type": "Conference",
+  "status": "Published",
+  "url": "https://dl.acm.org/doi/full/10.1145/3706598.3713932",
+  "code": null,
+  "image": "/papers/closing_the_loop.webp",
+  "abstract": null,
+  "topics": [
+    "llm"
+  ]
+}

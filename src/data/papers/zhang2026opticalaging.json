@@ -1,0 +1,52 @@
+{
+  "id": "zhang2026opticalaging",
+  "title": "OpticalAging: Real-time Presbyopia Simulation for Inclusive Design via Tunable Lenses",
+  "authors": [
+    {
+      "name": "Zhang, Qing",
+      "memberSlug": null
+    },
+    {
+      "name": "Su, Zixiong",
+      "memberSlug": null
+    },
+    {
+      "name": "Kondoh, Yoshihito",
+      "memberSlug": null
+    },
+    {
+      "name": "Asada, Kazunori",
+      "memberSlug": null
+    },
+    {
+      "name": "Starner, Thad",
+      "memberSlug": null
+    },
+    {
+      "name": "Kunze, Kai",
+      "memberSlug": "kai-kunze"
+    },
+    {
+      "name": "Itoh, Yuta",
+      "memberSlug": null
+    },
+    {
+      "name": "Rekimoto, Jun",
+      "memberSlug": null
+    }
+  ],
+  "venue": "Proceedings of the Augmented Humans International Conference 2026",
+  "year": 2026,
+  "date": "2026-03",
+  "type": "Conference",
+  "status": "Published",
+  "url": "https://doi.org/10.1145/3795011.3795035",
+  "code": null,
+  "image": null,
+  "abstract": null,
+  "page": "/papers/pages/zhang2026opticalaging.webp",
+  "topics": [
+    "design",
+    "xr"
+  ]
+}

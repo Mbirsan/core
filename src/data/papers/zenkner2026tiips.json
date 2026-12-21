@@ -1,0 +1,30 @@
+{
+  "id": "zenkner2026tiips",
+  "title": "Beyond Either-Or Reasoning: Transduction and Induction as Cooperative Problem-Solving Paradigms",
+  "authors": [
+    {
+      "name": "Zenkner, Janis",
+      "memberSlug": "zenkner"
+    },
+    {
+      "name": "Sesterhenn, Tobias",
+      "memberSlug": "sesterhenn"
+    },
+    {
+      "name": "Bartelt, Christian",
+      "memberSlug": "bartelt"
+    }
+  ],
+  "venue": "ECML PKDD 2026",
+  "year": 2026,
+  "date": "2026-09",
+  "type": "Conference",
+  "status": "Accepted",
+  "url": "https://arxiv.org/abs/2505.14744",
+  "code": null,
+  "image": "/papers/tiips.webp",
+  "abstract": "Introduces TIIPS, a cooperative transductive-inductive framework that interleaves transduction and induction for Programming-by-Example to guide program synthesis and improve solution behavior.",
+  "topics": [
+    "llm"
+  ]
+}

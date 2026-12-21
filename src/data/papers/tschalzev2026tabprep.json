@@ -1,0 +1,46 @@
+{
+  "id": "tschalzev2026tabprep",
+  "title": "TabPrep: Closing the Feature Engineering Gap in Tabular Benchmarks",
+  "authors": [
+    {
+      "name": "Tschalzev, Andrej",
+      "memberSlug": null
+    },
+    {
+      "name": "Erickson, Nick",
+      "memberSlug": null
+    },
+    {
+      "name": "Wang, Yuyang",
+      "memberSlug": null
+    },
+    {
+      "name": "Rangwala, Huzefa",
+      "memberSlug": null
+    },
+    {
+      "name": "Lüdtke, Stefan",
+      "memberSlug": "ludtke"
+    },
+    {
+      "name": "Stuckenschmidt, Heiner",
+      "memberSlug": null
+    },
+    {
+      "name": "Bartelt, Christian",
+      "memberSlug": "bartelt"
+    }
+  ],
+  "venue": "arXiv preprint arXiv:2606.02384",
+  "year": 2026,
+  "date": "2026-06",
+  "type": "Preprint",
+  "status": "Preprint",
+  "url": "https://arxiv.org/abs/2606.02384",
+  "code": null,
+  "image": null,
+  "abstract": "Introduces TabPrep, a lightweight feature engineering pipeline, to measure how much modern tabular benchmarks miss by leaving out the feature engineering that real modelling pipelines rely on.",
+  "topics": [
+    "tabular"
+  ]
+}

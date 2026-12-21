@@ -1,0 +1,39 @@
+{
+  "id": "dcbm",
+  "title": "DCBM: Data-Efficient Visual Concept Bottleneck Models",
+  "authors": [
+    {
+      "name": "Prasse, Katharina",
+      "memberSlug": null
+    },
+    {
+      "name": "Knab, Patrick",
+      "memberSlug": "knab"
+    },
+    {
+      "name": "Marton, Sascha",
+      "memberSlug": "marton"
+    },
+    {
+      "name": "Bartelt, Christian",
+      "memberSlug": "bartelt"
+    },
+    {
+      "name": "Keuper, Margret",
+      "memberSlug": null
+    }
+  ],
+  "venue": "ICML 2025",
+  "year": 2025,
+  "date": "2025-07",
+  "type": "Conference",
+  "status": "Published",
+  "url": "https://arxiv.org/abs/2412.11576",
+  "code": null,
+  "image": null,
+  "abstract": null,
+  "page": "/papers/pages/dcbm.webp",
+  "topics": [
+    "xai"
+  ]
+}

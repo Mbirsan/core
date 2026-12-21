@@ -1,0 +1,42 @@
+{
+  "id": "kirchdorfer2026investigating",
+  "title": "Investigating Uncertainty Weighting for Multi-Task Learning: Insights and Analytical Alternative",
+  "authors": [
+    {
+      "name": "Kirchdorfer, Lukas",
+      "memberSlug": null
+    },
+    {
+      "name": "Sesterhenn, Tobias",
+      "memberSlug": "sesterhenn"
+    },
+    {
+      "name": "Bartelt, Christian",
+      "memberSlug": "bartelt"
+    },
+    {
+      "name": "Stuckenschmidt, Heiner",
+      "memberSlug": null
+    },
+    {
+      "name": "Schott, Lukas",
+      "memberSlug": null
+    },
+    {
+      "name": "Köhler, Jan M.",
+      "memberSlug": null
+    }
+  ],
+  "venue": "International Journal of Computer Vision",
+  "year": 2026,
+  "date": "2026-02",
+  "type": "Journal",
+  "status": "Accepted",
+  "url": "https://link.springer.com/article/10.1007/s11263-025-02625-x",
+  "code": null,
+  "image": "/papers/uwso.webp",
+  "abstract": null,
+  "topics": [
+    "ml"
+  ]
+}

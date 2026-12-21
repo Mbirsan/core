@@ -1,0 +1,35 @@
+{
+  "id": "kosch2026cognitive",
+  "title": "Cognitive Sensing and Interaction (Dagstuhl Seminar 25422)",
+  "authors": [
+    {
+      "name": "Kosch, Thomas",
+      "memberSlug": null
+    },
+    {
+      "name": "Kunze, Kai",
+      "memberSlug": "kai-kunze"
+    },
+    {
+      "name": "Schneegass, Christina",
+      "memberSlug": null
+    },
+    {
+      "name": "Starner, Thad",
+      "memberSlug": null
+    }
+  ],
+  "venue": "Dagstuhl Reports",
+  "year": 2026,
+  "date": "2026-06",
+  "type": "Conference",
+  "status": "Published",
+  "url": "https://doi.org/10.4230/DagRep.15.10.75",
+  "code": null,
+  "image": null,
+  "abstract": null,
+  "page": "/papers/pages/kosch2026cognitive.webp",
+  "topics": [
+    "wearables"
+  ]
+}

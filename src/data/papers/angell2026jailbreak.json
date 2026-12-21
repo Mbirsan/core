@@ -1,0 +1,31 @@
+{
+  "id": "angell2026jailbreak",
+  "title": "Jailbreak Transferability Emerges from Shared Representations",
+  "authors": [
+    {
+      "name": "Angell, Rico",
+      "memberSlug": null
+    },
+    {
+      "name": "Brinkmann, Jannik",
+      "memberSlug": "brinkmann"
+    },
+    {
+      "name": "He, He",
+      "memberSlug": null
+    }
+  ],
+  "venue": "ICLR 2026",
+  "year": 2026,
+  "date": "2026-04",
+  "type": "Conference",
+  "status": "Published",
+  "url": "https://openreview.net/forum?id=UQK3tUsouK",
+  "code": null,
+  "image": null,
+  "abstract": "Shows across 20 open-weight models and 33 jailbreaks that a jailbreak transfers between two models more often when their internal representations are similar and when it is strong on the source model.",
+  "topics": [
+    "llm",
+    "xai"
+  ]
+}

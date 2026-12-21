@@ -1,0 +1,38 @@
+{
+  "id": "kogalniceanu2026underice",
+  "title": "Why 3D Reconstruction Breaks Down on Under-Ice AUV Video, and How to Predict It",
+  "authors": [
+    {
+      "name": "Kogălniceanu, Ana-Ştefania",
+      "memberSlug": null
+    },
+    {
+      "name": "Orbán, Klára",
+      "memberSlug": null
+    },
+    {
+      "name": "Nedungadi, Ashwin",
+      "memberSlug": "nedungadi"
+    },
+    {
+      "name": "Lüdtke, Stefan",
+      "memberSlug": "ludtke"
+    },
+    {
+      "name": "Benta, K.I.",
+      "memberSlug": "benta"
+    }
+  ],
+  "venue": "ECCV 2026 (Marine Vision Workshop)",
+  "year": 2026,
+  "date": "2026-09",
+  "type": "Workshop",
+  "status": "Published",
+  "url": "https://openreview.net/forum?id=6wgkZngDjW",
+  "code": null,
+  "image": null,
+  "abstract": "Runs four kinds of 3D reconstruction on the same Antarctic under-ice AUV video; all four fail, each in its own way, and the paper shows how to predict that from the footage.",
+  "topics": [
+    "robotics"
+  ]
+}

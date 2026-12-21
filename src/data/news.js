@@ -193,7 +193,7 @@ export const news = [
     {
         slug: 'tfm-survey-website',
         // The site went online in December 2026; the paper is not out yet.
-        // When it is, add it to publications.json and to the first thread on
+        // When it is, add it to src/data/papers and to the first thread on
         // /core-tab (src/pages/CoreTab.jsx).
         date: '2026-12',
         tag: ['Forschung', 'Research'],

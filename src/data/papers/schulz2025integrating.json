@@ -1,0 +1,35 @@
+{
+  "id": "schulz2025integrating",
+  "title": "Integrating Augmented Reality and Game-Based Learning for Chemistry Education: A Participatory Design Approach",
+  "authors": [
+    {
+      "name": "Schulz, Dominik",
+      "memberSlug": "dominik-schulz"
+    },
+    {
+      "name": "Unbehaun, David",
+      "memberSlug": null
+    },
+    {
+      "name": "Alkountar, Dani",
+      "memberSlug": null
+    },
+    {
+      "name": "Dawod, Mohamed",
+      "memberSlug": null
+    }
+  ],
+  "venue": "Proceedings of the 12th International Conference on Communities & Technologies",
+  "year": 2025,
+  "date": "2025-07",
+  "type": "Conference",
+  "status": "Published",
+  "url": "https://doi.org/10.1145/3742800.3742854",
+  "code": null,
+  "image": null,
+  "abstract": null,
+  "topics": [
+    "design",
+    "xr"
+  ]
+}

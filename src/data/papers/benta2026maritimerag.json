@@ -1,0 +1,30 @@
+{
+  "id": "benta2026maritimerag",
+  "title": "Dynamic Decision Support Systems: Customizing RAG Knowledge Bases for Specific Maritime Missions",
+  "authors": [
+    {
+      "name": "Benta, K.I.",
+      "memberSlug": "benta"
+    },
+    {
+      "name": "Orbán, Klára",
+      "memberSlug": null
+    },
+    {
+      "name": "Deselnicu, Dana-Corina",
+      "memberSlug": null
+    }
+  ],
+  "venue": "International Maritime Transport and Logistic Journal",
+  "year": 2026,
+  "date": "2026-05",
+  "type": "Journal",
+  "status": "Published",
+  "url": "https://doi.org/10.21622/marlog.2026.15.1.121",
+  "code": null,
+  "image": null,
+  "abstract": "Proposes an offline retrieval-augmented generation system for ship crews on long voyages without internet, built on the vessel’s manuals, cargo safety sheets and the regulations of its route.",
+  "topics": [
+    "llm"
+  ]
+}

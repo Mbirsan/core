@@ -1,0 +1,30 @@
+{
+  "id": "kim2025eye",
+  "title": "Eye-Tracking for Cognitive Well-Being: Balancing Detection and Ethical Feedback",
+  "authors": [
+    {
+      "name": "Kim, Christopher Changmok",
+      "memberSlug": null
+    },
+    {
+      "name": "Hoppe, Matthias",
+      "memberSlug": null
+    },
+    {
+      "name": "Kunze, Kai",
+      "memberSlug": "kai-kunze"
+    }
+  ],
+  "venue": "Proceedings of the 2025 Symposium on Eye Tracking Research and Applications",
+  "year": 2025,
+  "date": "2025-05",
+  "type": "Conference",
+  "status": "Published",
+  "url": "https://doi.org/10.1145/3715669.3726817",
+  "code": null,
+  "image": null,
+  "abstract": null,
+  "topics": [
+    "wearables"
+  ]
+}

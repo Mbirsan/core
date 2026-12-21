@@ -1,0 +1,35 @@
+{
+  "id": "klerings2026mood",
+  "title": "Mood Matters: How Syntactic Sensitivity Undermines Safety Alignment",
+  "authors": [
+    {
+      "name": "Klerings, Alina",
+      "memberSlug": null
+    },
+    {
+      "name": "Brinkmann, Jannik",
+      "memberSlug": "brinkmann"
+    },
+    {
+      "name": "Stuckenschmidt, Heiner",
+      "memberSlug": null
+    },
+    {
+      "name": "Ponzetto, Simone Paolo",
+      "memberSlug": null
+    }
+  ],
+  "venue": "EMNLP 2026",
+  "year": 2026,
+  "date": "2026-10",
+  "type": "Conference",
+  "status": "Published",
+  "url": "https://aclanthology.org/2026.emnlp-main.317/",
+  "code": null,
+  "image": null,
+  "abstract": "Shows across 16 models that changing a request’s grammatical mood or tense can get around refusals, and traces this to syntactic features upstream of the refusal decision.",
+  "topics": [
+    "llm",
+    "xai"
+  ]
+}

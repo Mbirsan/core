@@ -1,0 +1,35 @@
+{
+  "id": "brinton2026interlingua",
+  "title": "The Interlingua Hypothesis: LLMs Translate via a Latent Task-agnostic Feature Space",
+  "authors": [
+    {
+      "name": "Brinton, Jacob",
+      "memberSlug": null
+    },
+    {
+      "name": "Brinkmann, Jannik",
+      "memberSlug": "brinkmann"
+    },
+    {
+      "name": "Crovella, Mark",
+      "memberSlug": null
+    },
+    {
+      "name": "Mueller, Aaron",
+      "memberSlug": null
+    }
+  ],
+  "venue": "EMNLP 2026",
+  "year": 2026,
+  "date": "2026-10",
+  "type": "Conference",
+  "status": "Published",
+  "url": "https://aclanthology.org/2026.emnlp-main.2470/",
+  "code": null,
+  "image": null,
+  "abstract": "Gives three lines of evidence that language models translate by encoding the source into a shared, task-agnostic latent feature space and generating the target from it.",
+  "topics": [
+    "llm",
+    "xai"
+  ]
+}

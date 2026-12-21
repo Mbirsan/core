@@ -1,0 +1,43 @@
+{
+  "id": "marton2025sympol",
+  "title": "Mitigating Information Loss in Tree-Based Reinforcement Learning via Direct Optimization",
+  "authors": [
+    {
+      "name": "Marton, Sascha",
+      "memberSlug": "marton"
+    },
+    {
+      "name": "Grams, Tim",
+      "memberSlug": "grams"
+    },
+    {
+      "name": "Vogt, Florian",
+      "memberSlug": null
+    },
+    {
+      "name": "Lüdtke, Stefan",
+      "memberSlug": "ludtke"
+    },
+    {
+      "name": "Bartelt, Christian",
+      "memberSlug": "bartelt"
+    },
+    {
+      "name": "Stuckenschmidt, Heiner",
+      "memberSlug": null
+    }
+  ],
+  "venue": "ICLR 2025",
+  "year": 2025,
+  "date": "2025-04",
+  "type": "Conference",
+  "status": "Published",
+  "url": "https://arxiv.org/pdf/2408.08761",
+  "code": null,
+  "image": "/papers/mitigating.webp",
+  "abstract": "Addresses how reinforcement learning has seen significant success across various domains, but its adoption is often limited by the black-box nature of neural network policies.",
+  "topics": [
+    "xai",
+    "ml"
+  ]
+}

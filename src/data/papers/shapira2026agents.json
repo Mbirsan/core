@@ -1,0 +1,170 @@
+{
+  "id": "shapira2026agents",
+  "title": "Agents of Chaos",
+  "authors": [
+    {
+      "name": "Shapira, Natalie",
+      "memberSlug": null
+    },
+    {
+      "name": "Wendler, Chris",
+      "memberSlug": null
+    },
+    {
+      "name": "Yen, Avery",
+      "memberSlug": null
+    },
+    {
+      "name": "Sarti, Gabriele",
+      "memberSlug": null
+    },
+    {
+      "name": "Pal, Koyena",
+      "memberSlug": null
+    },
+    {
+      "name": "Floody, Olivia",
+      "memberSlug": null
+    },
+    {
+      "name": "Belfki, Adam",
+      "memberSlug": null
+    },
+    {
+      "name": "Loftus, Alex",
+      "memberSlug": null
+    },
+    {
+      "name": "Jannali, Aditya Ratan",
+      "memberSlug": null
+    },
+    {
+      "name": "Prakash, Nikhil",
+      "memberSlug": null
+    },
+    {
+      "name": "Cui, Jasmine",
+      "memberSlug": null
+    },
+    {
+      "name": "Rogers, Giordano",
+      "memberSlug": null
+    },
+    {
+      "name": "Brinkmann, Jannik",
+      "memberSlug": "brinkmann"
+    },
+    {
+      "name": "Rager, Can",
+      "memberSlug": null
+    },
+    {
+      "name": "Zur, Amir",
+      "memberSlug": null
+    },
+    {
+      "name": "Ripa, Michael",
+      "memberSlug": null
+    },
+    {
+      "name": "Sankaranarayanan, Aruna",
+      "memberSlug": null
+    },
+    {
+      "name": "Atkinson, David",
+      "memberSlug": null
+    },
+    {
+      "name": "Gandikota, Rohit",
+      "memberSlug": null
+    },
+    {
+      "name": "Fiotto-Kaufman, Jaden",
+      "memberSlug": null
+    },
+    {
+      "name": "Hwang, EunJeong",
+      "memberSlug": null
+    },
+    {
+      "name": "Orgad, Hadas",
+      "memberSlug": null
+    },
+    {
+      "name": "Sahil, P Sam",
+      "memberSlug": null
+    },
+    {
+      "name": "Taglicht, Negev",
+      "memberSlug": null
+    },
+    {
+      "name": "Shabtay, Tomer",
+      "memberSlug": null
+    },
+    {
+      "name": "Ambus, Atai",
+      "memberSlug": null
+    },
+    {
+      "name": "Alon, Nitay",
+      "memberSlug": null
+    },
+    {
+      "name": "Oron, Shiri",
+      "memberSlug": null
+    },
+    {
+      "name": "Gordon-Tapiero, Ayelet",
+      "memberSlug": null
+    },
+    {
+      "name": "Kaplan, Yotam",
+      "memberSlug": null
+    },
+    {
+      "name": "Shwartz, Vered",
+      "memberSlug": null
+    },
+    {
+      "name": "Rott Shaham, Tamar",
+      "memberSlug": null
+    },
+    {
+      "name": "Riedl, Christoph",
+      "memberSlug": null
+    },
+    {
+      "name": "Mirsky, Reuth",
+      "memberSlug": null
+    },
+    {
+      "name": "Sap, Maarten",
+      "memberSlug": null
+    },
+    {
+      "name": "Manheim, David",
+      "memberSlug": null
+    },
+    {
+      "name": "Ullman, Tomer",
+      "memberSlug": null
+    },
+    {
+      "name": "Bau, David",
+      "memberSlug": null
+    }
+  ],
+  "venue": "arXiv preprint arXiv:2602.20021",
+  "year": 2026,
+  "date": "2026-02",
+  "type": "Preprint",
+  "status": "Preprint",
+  "url": "https://arxiv.org/abs/2602.20021",
+  "code": null,
+  "image": null,
+  "abstract": "A two-week red-teaming study of autonomous language-model agents with email, shell and file access in a live Discord server, documenting how they failed on security, privacy and governance.",
+  "topics": [
+    "llm"
+  ]
+}

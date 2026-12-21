@@ -1,0 +1,34 @@
+{
+  "id": "oesterle2024raise",
+  "title": "RAISE the Bar: Restriction of Action Spaces for Improved Social Welfare and Equity in Traffic Management",
+  "authors": [
+    {
+      "name": "Oesterle, Michael",
+      "memberSlug": null
+    },
+    {
+      "name": "Grams, Tim",
+      "memberSlug": "grams"
+    },
+    {
+      "name": "Bartelt, Christian",
+      "memberSlug": "bartelt"
+    },
+    {
+      "name": "Stuckenschmidt, Heiner",
+      "memberSlug": null
+    }
+  ],
+  "venue": "AAMAS 2024",
+  "year": 2024,
+  "date": "2024-05",
+  "type": "Conference",
+  "status": "Published",
+  "url": "https://www.ifaamas.org/Proceedings/aamas2024/pdfs/p1492.pdf",
+  "code": null,
+  "image": "/papers/RAISE.webp",
+  "abstract": null,
+  "topics": [
+    "ml"
+  ]
+}

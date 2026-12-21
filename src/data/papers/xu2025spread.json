@@ -1,0 +1,58 @@
+{
+  "id": "xu2025spread",
+  "title": "Spread Your Wings: Demonstrating a Soft Floating Robotic Avatar with Flapping Wings for Novel Physical Interactions",
+  "authors": [
+    {
+      "name": "Xu, Mingyang",
+      "memberSlug": null
+    },
+    {
+      "name": "Ju, Yulan",
+      "memberSlug": null
+    },
+    {
+      "name": "Zhang, Qing",
+      "memberSlug": null
+    },
+    {
+      "name": "Kim, Christopher Changmok",
+      "memberSlug": null
+    },
+    {
+      "name": "Gao, Qingyuan",
+      "memberSlug": null
+    },
+    {
+      "name": "Pai, Yun Suen",
+      "memberSlug": null
+    },
+    {
+      "name": "Barbareschi, Giulia",
+      "memberSlug": null
+    },
+    {
+      "name": "Hoppe, Matthias",
+      "memberSlug": null
+    },
+    {
+      "name": "Kunze, Kai",
+      "memberSlug": "kai-kunze"
+    },
+    {
+      "name": "Minamizawa, Kouta",
+      "memberSlug": null
+    }
+  ],
+  "venue": "ACM SIGGRAPH 2025 Emerging Technologies",
+  "year": 2025,
+  "date": "2025-08",
+  "type": "Conference",
+  "status": "Published",
+  "url": "https://doi.org/10.1145/3721257.3734034",
+  "code": null,
+  "image": null,
+  "abstract": null,
+  "topics": [
+    "robotics"
+  ]
+}

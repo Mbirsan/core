@@ -1,0 +1,43 @@
+{
+  "id": "lee2026affective",
+  "title": "Affective Wearable Haptic Interventions: A Systematic Literature Review",
+  "authors": [
+    {
+      "name": "Lee, Jueun",
+      "memberSlug": null
+    },
+    {
+      "name": "Röddiger, Tobias",
+      "memberSlug": null
+    },
+    {
+      "name": "Makarem, Sarah",
+      "memberSlug": null
+    },
+    {
+      "name": "Riedel, Till",
+      "memberSlug": null
+    },
+    {
+      "name": "Kunze, Kai",
+      "memberSlug": "kai-kunze"
+    },
+    {
+      "name": "Beigl, Michael",
+      "memberSlug": null
+    }
+  ],
+  "venue": "Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies",
+  "year": 2026,
+  "date": "2026-03",
+  "type": "Conference",
+  "status": "Published",
+  "url": "https://doi.org/10.1145/3790116",
+  "code": null,
+  "image": null,
+  "abstract": null,
+  "topics": [
+    "wearables"
+  ],
+  "page": "/papers/pages/lee2026affective.webp"
+}

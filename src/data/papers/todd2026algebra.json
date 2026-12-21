@@ -1,0 +1,35 @@
+{
+  "id": "todd2026algebra",
+  "title": "In-Context Algebra",
+  "authors": [
+    {
+      "name": "Todd, Eric",
+      "memberSlug": null
+    },
+    {
+      "name": "Brinkmann, Jannik",
+      "memberSlug": "brinkmann"
+    },
+    {
+      "name": "Gandikota, Rohit",
+      "memberSlug": null
+    },
+    {
+      "name": "Bau, David",
+      "memberSlug": null
+    }
+  ],
+  "venue": "ICLR 2026",
+  "year": 2026,
+  "date": "2026-04",
+  "type": "Conference",
+  "status": "Published",
+  "url": "https://openreview.net/forum?id=J2peqXPQbB",
+  "code": "https://github.com/ericwtodd/algebra",
+  "image": null,
+  "abstract": "Trains transformers on group arithmetic where a symbol’s meaning is set only by the examples in the prompt, and identifies the mechanisms they learn: copying, recognising the identity element, and cancellation.",
+  "topics": [
+    "xai",
+    "ml"
+  ]
+}

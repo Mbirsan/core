@@ -1,0 +1,42 @@
+{
+  "id": "lee2026nasa",
+  "title": "NASA-Task Load Index in CHI: A Comprehensive Review and Subscale Meta-Analysis with Implementation Guidelines",
+  "authors": [
+    {
+      "name": "Lee, Juyoung",
+      "memberSlug": null
+    },
+    {
+      "name": "Starner, Thad",
+      "memberSlug": null
+    },
+    {
+      "name": "Kunze, Kai",
+      "memberSlug": "kai-kunze"
+    },
+    {
+      "name": "Kosch, Thomas",
+      "memberSlug": null
+    },
+    {
+      "name": "Pospelova, Maria",
+      "memberSlug": null
+    },
+    {
+      "name": "Woo, Woontack",
+      "memberSlug": null
+    }
+  ],
+  "venue": "ACM Transactions on Computer-Human Interaction",
+  "year": 2026,
+  "date": "2026-08",
+  "type": "Journal",
+  "status": "Published",
+  "url": "https://doi.org/10.1145/3837858",
+  "code": null,
+  "image": null,
+  "abstract": null,
+  "topics": [
+    "design"
+  ]
+}

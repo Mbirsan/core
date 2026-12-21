@@ -1,0 +1,43 @@
+{
+  "id": "lee2025closedloop",
+  "title": "Closed-Loop Rhythmic Haptic Biofeedback via Smartwatch for Relaxation and Sleep Onset",
+  "authors": [
+    {
+      "name": "Lee, Jueun",
+      "memberSlug": null
+    },
+    {
+      "name": "Moschina, Dennis",
+      "memberSlug": null
+    },
+    {
+      "name": "Ramesh, Supraja",
+      "memberSlug": null
+    },
+    {
+      "name": "Röddiger, Tobias",
+      "memberSlug": null
+    },
+    {
+      "name": "Kunze, Kai",
+      "memberSlug": "kai-kunze"
+    },
+    {
+      "name": "Beigl, Michael",
+      "memberSlug": null
+    }
+  ],
+  "venue": "Proceedings of the 2025 ACM International Symposium on Wearable Computers",
+  "year": 2025,
+  "date": "2025-10",
+  "type": "Conference",
+  "status": "Published",
+  "url": "https://doi.org/10.1145/3715071.3750412",
+  "code": null,
+  "image": null,
+  "abstract": null,
+  "page": "/papers/pages/lee2025closedloop.webp",
+  "topics": [
+    "wearables"
+  ]
+}

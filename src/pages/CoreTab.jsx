@@ -9,7 +9,7 @@ import { useLanguage } from '../i18n/useLanguage'
 // CORE Tab: the second of the CORE Labs, on machine learning for tabular data
 // and tabular foundation models. Everything on this page comes from data the
 // site already holds: the papers are the ones tagged `tabular` in
-// publications.json, and the people are the members who wrote them. To add a
+// the paper files in src/data/papers, and the people are the members who wrote them. To add a
 // paper, give it the topic; to put it under a thread below, add its id there.
 // Text pairs are [German, English].
 
@@ -23,7 +23,7 @@ const JUMPS = [
 ]
 
 // The three lines of work the papers fall into. `papers` are ids in
-// publications.json, newest first.
+// the paper files in src/data/papers, newest first.
 const THREADS = [
   {
     id: 'foundation-models',

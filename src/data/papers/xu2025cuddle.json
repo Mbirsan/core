@@ -1,0 +1,67 @@
+{
+  "id": "xu2025cuddle",
+  "title": "Cuddle-fish: Exploring a soft floating robot with flapping wings for physical interactions",
+  "authors": [
+    {
+      "name": "Xu, Mingyang",
+      "memberSlug": null
+    },
+    {
+      "name": "Shao, Jiayi",
+      "memberSlug": null
+    },
+    {
+      "name": "Ju, Yulan",
+      "memberSlug": null
+    },
+    {
+      "name": "Shen, Ximing",
+      "memberSlug": null
+    },
+    {
+      "name": "Gao, Qingyuan",
+      "memberSlug": null
+    },
+    {
+      "name": "Chen, Weijen",
+      "memberSlug": null
+    },
+    {
+      "name": "Zhang, Qing",
+      "memberSlug": null
+    },
+    {
+      "name": "Pai, Yun Suen",
+      "memberSlug": null
+    },
+    {
+      "name": "Barbareschi, Giulia",
+      "memberSlug": null
+    },
+    {
+      "name": "Hoppe, Matthias",
+      "memberSlug": null
+    },
+    {
+      "name": "Minamizawa, Kouta",
+      "memberSlug": null
+    },
+    {
+      "name": "Kunze, Kai",
+      "memberSlug": "kai-kunze"
+    }
+  ],
+  "venue": "Proceedings of the Augmented Humans International Conference 2025, 160-173",
+  "year": 2025,
+  "date": "2025-03",
+  "type": "Conference",
+  "status": "Published",
+  "url": "https://doi.org/10.1145/3745900.3746080",
+  "code": null,
+  "image": null,
+  "abstract": null,
+  "page": "/papers/pages/xu2025cuddle.webp",
+  "topics": [
+    "robotics"
+  ]
+}

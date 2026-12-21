@@ -1,0 +1,38 @@
+{
+  "id": "grams2025disentangling",
+  "title": "Disentangling Exploration of Large Language Models by Optimal Exploitation",
+  "authors": [
+    {
+      "name": "Grams, Tim",
+      "memberSlug": "grams"
+    },
+    {
+      "name": "Betz, Patrick",
+      "memberSlug": null
+    },
+    {
+      "name": "Marton, Sascha",
+      "memberSlug": "marton"
+    },
+    {
+      "name": "Lüdtke, Stefan",
+      "memberSlug": "ludtke"
+    },
+    {
+      "name": "Bartelt, Christian",
+      "memberSlug": "bartelt"
+    }
+  ],
+  "venue": "ECAI 2025",
+  "year": 2025,
+  "date": "2025-10",
+  "type": "Conference",
+  "status": "Published",
+  "url": "https://arxiv.org/abs/2501.08925",
+  "code": null,
+  "image": "/papers/disentangling.webp",
+  "abstract": "Examines exploration as a crucial skill for in-context reinforcement learning in unknown environments and investigates whether large language models can effectively explore partially observable settings.",
+  "topics": [
+    "llm"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "szilagyi2024benchmarking",
+  "title": "Benchmarking Autonomous Driving Systems using a Modular and Scalable Simulation Environment",
+  "authors": [
+    {
+      "name": "Szilagyi, David",
+      "memberSlug": "szilagyi",
+      "institution": "UBB"
+    },
+    {
+      "name": "Benta, K.I.",
+      "memberSlug": "benta"
+    },
+    {
+      "name": "Sacarea, Christian",
+      "memberSlug": "sacarea"
+    }
+  ],
+  "venue": "IEEE 36th ICTAI",
+  "year": 2024,
+  "date": "2024-10",
+  "type": "Conference",
+  "status": "Published",
+  "url": "https://doi.org/10.1109/ictai62512.2024.00067",
+  "code": null,
+  "image": "/papers/benchmarking-ad-simulation.webp",
+  "abstract": null,
+  "topics": [
+    "robotics"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "kolthoff2025guide",
+  "title": "GUIDE: LLM-Driven GUI Generation Decomposition for Automated Prototyping",
+  "authors": [
+    {
+      "name": "Kolthoff, Kristian",
+      "memberSlug": "kolthoff"
+    },
+    {
+      "name": "Kretzer, Felix",
+      "memberSlug": null
+    },
+    {
+      "name": "Bartelt, Christian",
+      "memberSlug": "bartelt"
+    },
+    {
+      "name": "Maedche, Alexander",
+      "memberSlug": null
+    },
+    {
+      "name": "Ponzetto, Simone Paolo",
+      "memberSlug": null
+    }
+  ],
+  "venue": "ICSE 2025",
+  "year": 2025,
+  "date": "2025-06",
+  "type": "Conference",
+  "status": "Published",
+  "url": "https://www.computer.org/csdl/proceedings-article/icse-companion/2025/368300a001/27vTfGNTz0s",
+  "code": "https://github.com/GUIDE-Prototyper/GUIDE",
+  "image": "/papers/guide.webp",
+  "abstract": null,
+  "topics": [
+    "llm"
+  ]
+}

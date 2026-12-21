@@ -1,0 +1,34 @@
+{
+  "id": "sesterhenn2025trove",
+  "title": "A Compute-Matched Re-Evaluation of TroVE on MATH",
+  "authors": [
+    {
+      "name": "Sesterhenn, Tobias",
+      "memberSlug": "sesterhenn"
+    },
+    {
+      "name": "Berlot-Attwell, Ian",
+      "memberSlug": null
+    },
+    {
+      "name": "Zenkner, Janis",
+      "memberSlug": "zenkner"
+    },
+    {
+      "name": "Bartelt, Christian",
+      "memberSlug": "bartelt"
+    }
+  ],
+  "venue": "ICML 2025 (AI4MATH Workshop)",
+  "year": 2025,
+  "date": "2025-07",
+  "type": "Workshop",
+  "status": "Published",
+  "url": "https://arxiv.org/abs/2507.22069",
+  "code": null,
+  "image": "/papers/trove.webp",
+  "abstract": null,
+  "topics": [
+    "llm"
+  ]
+}

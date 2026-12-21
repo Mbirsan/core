@@ -1,0 +1,51 @@
+{
+  "id": "knab2026trace",
+  "title": "Intervenable Concept Dynamics for Video Activity Forecasting",
+  "authors": [
+    {
+      "name": "Knab, Patrick",
+      "memberSlug": "knab"
+    },
+    {
+      "name": "Steinmann, David",
+      "memberSlug": null
+    },
+    {
+      "name": "De Felice, Giovanni",
+      "memberSlug": null
+    },
+    {
+      "name": "Divo, Felix",
+      "memberSlug": null
+    },
+    {
+      "name": "Schlegel, Udo",
+      "memberSlug": null
+    },
+    {
+      "name": "Stammer, Wolfgang",
+      "memberSlug": null
+    },
+    {
+      "name": "Marton, Sascha",
+      "memberSlug": "marton"
+    },
+    {
+      "name": "Bartelt, Christian",
+      "memberSlug": "bartelt"
+    }
+  ],
+  "venue": "NeurIPS 2026 (FMTS Workshop)",
+  "year": 2026,
+  "date": "2026-11",
+  "type": "Workshop",
+  "status": "Accepted",
+  "url": "https://arxiv.org/abs/2611.00020",
+  "code": null,
+  "image": null,
+  "abstract": "Introduces TRACE-CBM, a concept bottleneck model that forecasts future activities in video by recursively predicting how human-understandable concepts evolve, so that editing a concept can correct a forecast.",
+  "topics": [
+    "xai",
+    "robotics"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "zhang2025pro",
+  "title": "Pro's Eyes: A Wearable System for Synchronous and Asynchronous Observational Pattern Learning",
+  "authors": [
+    {
+      "name": "Zhang, Qing",
+      "memberSlug": null
+    },
+    {
+      "name": "Huang, Jing",
+      "memberSlug": null
+    },
+    {
+      "name": "Itoh, Yuta",
+      "memberSlug": null
+    },
+    {
+      "name": "Starner, Thad",
+      "memberSlug": null
+    },
+    {
+      "name": "Kunze, Kai",
+      "memberSlug": "kai-kunze"
+    },
+    {
+      "name": "Rekimoto, Jun",
+      "memberSlug": null
+    }
+  ],
+  "venue": "Proceedings of the SIGGRAPH Asia 2025 Emerging Technologies, 1-2",
+  "year": 2025,
+  "date": "2025-12",
+  "type": "Conference",
+  "status": "Published",
+  "url": "https://doi.org/10.1145/3757373.3763766",
+  "code": null,
+  "image": null,
+  "abstract": null,
+  "topics": [
+    "wearables"
+  ]
+}

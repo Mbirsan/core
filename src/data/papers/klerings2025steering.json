@@ -1,0 +1,35 @@
+{
+  "id": "klerings2025steering",
+  "title": "Steering Language Models in Multi-Token Generation: A Case Study on Tense and Aspect",
+  "authors": [
+    {
+      "name": "Klerings, Alina",
+      "memberSlug": null
+    },
+    {
+      "name": "Brinkmann, Jannik",
+      "memberSlug": "brinkmann"
+    },
+    {
+      "name": "Ruffinelli, Daniel",
+      "memberSlug": null
+    },
+    {
+      "name": "Ponzetto, Simone Paolo",
+      "memberSlug": null
+    }
+  ],
+  "venue": "EMNLP 2025",
+  "year": 2025,
+  "date": "2025-11",
+  "type": "Conference",
+  "status": "Published",
+  "url": "https://aclanthology.org/2025.emnlp-main.435/",
+  "code": "https://github.com/klerings/tense-aspect",
+  "image": null,
+  "abstract": "Finds separate directions for grammatical tense and aspect inside language models and shows that steering along them during generation controls both.",
+  "topics": [
+    "llm",
+    "xai"
+  ]
+}

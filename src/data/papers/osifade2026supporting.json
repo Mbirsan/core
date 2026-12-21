@@ -1,0 +1,35 @@
+{
+  "id": "osifade2026supporting",
+  "title": "Supporting Decision-Making in Emergency Situations Through Smart Glass and Collaborative Telepresence Robotics in Healthcare Environments",
+  "authors": [
+    {
+      "name": "Osifade, Timileyin Damilare",
+      "memberSlug": null
+    },
+    {
+      "name": "Elgarba, Ahmed Ashraf Abdelazim",
+      "memberSlug": null
+    },
+    {
+      "name": "Schulz, Dominik",
+      "memberSlug": "dominik-schulz"
+    },
+    {
+      "name": "Unbehaun, David",
+      "memberSlug": null
+    }
+  ],
+  "venue": "Proceedings of the 2026 ACM Interactive Health Conference",
+  "year": 2026,
+  "date": "2026-07",
+  "type": "Conference",
+  "status": "Published",
+  "url": "https://doi.org/10.1145/3786579.3804995",
+  "code": null,
+  "image": null,
+  "abstract": null,
+  "topics": [
+    "health",
+    "robotics"
+  ]
+}

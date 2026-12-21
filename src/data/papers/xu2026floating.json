@@ -1,0 +1,54 @@
+{
+  "id": "xu2026floating",
+  "title": "Floating Companion: Exploring Design Space for Soft Floating Robots in Indoor Environments",
+  "authors": [
+    {
+      "name": "Xu, Mingyang",
+      "memberSlug": null
+    },
+    {
+      "name": "Li, Yanheng",
+      "memberSlug": null
+    },
+    {
+      "name": "Dumlu, Burcu Nimet",
+      "memberSlug": null
+    },
+    {
+      "name": "LC, RAY",
+      "memberSlug": null
+    },
+    {
+      "name": "Barbareschi, Giulia",
+      "memberSlug": null
+    },
+    {
+      "name": "Hoppe, Matthias",
+      "memberSlug": null
+    },
+    {
+      "name": "Li, Jie",
+      "memberSlug": null
+    },
+    {
+      "name": "Minamizawa, Kouta",
+      "memberSlug": null
+    },
+    {
+      "name": "Kunze, Kai",
+      "memberSlug": "kai-kunze"
+    }
+  ],
+  "venue": "Proceedings of the 2026 Designing Interactive Systems Conference",
+  "year": 2026,
+  "date": "2026-06",
+  "type": "Conference",
+  "status": "Published",
+  "url": "https://doi.org/10.1145/3800645.3813051",
+  "code": null,
+  "image": null,
+  "abstract": null,
+  "topics": [
+    "robotics"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "dseg-lime",
+  "title": "Beyond Pixels: Enhancing LIME with Hierarchical Features and Segmentation Foundation Models",
+  "authors": [
+    {
+      "name": "Knab, Patrick",
+      "memberSlug": "knab"
+    },
+    {
+      "name": "Marton, Sascha",
+      "memberSlug": "marton"
+    },
+    {
+      "name": "Bartelt, Christian",
+      "memberSlug": "bartelt"
+    }
+  ],
+  "venue": "ECAI 2025",
+  "year": 2025,
+  "date": "2025-10",
+  "type": "Conference",
+  "status": "Published",
+  "url": "https://arxiv.org/abs/2403.07733",
+  "code": "https://github.com/patrick-knab/DSEG-LIME",
+  "image": "/papers/DSEG.webp",
+  "abstract": "Presents DSEG-LIME framework for improved image explanation using foundation model integration.",
+  "topics": [
+    "xai"
+  ]
+}

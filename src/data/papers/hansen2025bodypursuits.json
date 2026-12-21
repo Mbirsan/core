@@ -1,0 +1,54 @@
+{
+  "id": "hansen2025bodypursuits",
+  "title": "BodyPursuits: Exploring Smooth Pursuit Gaze Interaction Based on Body Motion Targets",
+  "authors": [
+    {
+      "name": "Hansen, Anja",
+      "memberSlug": null
+    },
+    {
+      "name": "Makarem, Sarah",
+      "memberSlug": null
+    },
+    {
+      "name": "Kunze, Kai",
+      "memberSlug": "kai-kunze"
+    },
+    {
+      "name": "Zhou, Yexu",
+      "memberSlug": null
+    },
+    {
+      "name": "Knierim, Michael Thomas",
+      "memberSlug": null
+    },
+    {
+      "name": "Clarke, Christopher",
+      "memberSlug": null
+    },
+    {
+      "name": "Gellersen, Hans",
+      "memberSlug": null
+    },
+    {
+      "name": "Beigl, Michael",
+      "memberSlug": null
+    },
+    {
+      "name": "Röddiger, Tobias",
+      "memberSlug": null
+    }
+  ],
+  "venue": "Proceedings of the 2025 Symposium on Eye Tracking Research and Applications",
+  "year": 2025,
+  "date": "2025-05",
+  "type": "Conference",
+  "status": "Published",
+  "url": "https://doi.org/10.1145/3715669.3723110",
+  "code": null,
+  "image": null,
+  "abstract": null,
+  "topics": [
+    "xr"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "chen2025multimodal",
+  "title": "A Multimodal Wearable Sensing System for Vocal Muscle Biofeedback in Singing Pitch Training",
+  "authors": [
+    {
+      "name": "Chen, Kanyu",
+      "memberSlug": null
+    },
+    {
+      "name": "Kato, Akira",
+      "memberSlug": null
+    },
+    {
+      "name": "Kunze, Kai",
+      "memberSlug": "kai-kunze"
+    }
+  ],
+  "venue": "Companion of the 2025 ACM International Joint Conference on Pervasive and Ubiquitous Computing",
+  "year": 2025,
+  "date": "2025-10",
+  "type": "Conference",
+  "status": "Published",
+  "url": "https://doi.org/10.1145/3714394.3750550",
+  "code": null,
+  "image": null,
+  "abstract": null,
+  "topics": [
+    "wearables"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "peng2025echosense",
+  "title": "EchoSense: Frontal Haptic Navigation in VR towards Biomimetic Empathy",
+  "authors": [
+    {
+      "name": "Peng, Danyang",
+      "memberSlug": null
+    },
+    {
+      "name": "Wang, Yihou",
+      "memberSlug": null
+    },
+    {
+      "name": "Tang, Antony",
+      "memberSlug": null
+    },
+    {
+      "name": "Shen, Ximing",
+      "memberSlug": null
+    },
+    {
+      "name": "Pai, Yun Suen",
+      "memberSlug": null
+    },
+    {
+      "name": "Barbareschi, Giulia",
+      "memberSlug": null
+    },
+    {
+      "name": "Anderson, Iain",
+      "memberSlug": null
+    },
+    {
+      "name": "Minamizawa, Kouta",
+      "memberSlug": null
+    },
+    {
+      "name": "Kunze, Kai",
+      "memberSlug": "kai-kunze"
+    }
+  ],
+  "venue": "Companion of the 2025 ACM International Joint Conference on Pervasive and Ubiquitous Computing",
+  "year": 2025,
+  "date": "2025-10",
+  "type": "Conference",
+  "status": "Published",
+  "url": "https://doi.org/10.1145/3714394.3754428",
+  "code": null,
+  "image": null,
+  "abstract": null,
+  "topics": [
+    "xr",
+    "wearables"
+  ]
+}

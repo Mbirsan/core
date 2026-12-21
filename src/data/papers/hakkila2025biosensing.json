@@ -1,0 +1,55 @@
+{
+  "id": "hakkila2025biosensing",
+  "title": "Biosensing, Enhanced Senses and Experience Design for Augmented Humans",
+  "authors": [
+    {
+      "name": "Häkkilä, Jonna",
+      "memberSlug": null
+    },
+    {
+      "name": "Mäntyjärvi, Jani",
+      "memberSlug": null
+    },
+    {
+      "name": "Gong, Zhengya",
+      "memberSlug": null
+    },
+    {
+      "name": "Müller, Heiko",
+      "memberSlug": null
+    },
+    {
+      "name": "Pettersson, Kati",
+      "memberSlug": null
+    },
+    {
+      "name": "Colley, Ashley",
+      "memberSlug": null
+    },
+    {
+      "name": "Raisamo, Roope",
+      "memberSlug": null
+    },
+    {
+      "name": "Kunze, Kai",
+      "memberSlug": "kai-kunze"
+    },
+    {
+      "name": "Schmidt, Albrecht",
+      "memberSlug": null
+    }
+  ],
+  "venue": "Companion of the 2025 ACM International Joint Conference on Pervasive and Ubiquitous Computing",
+  "year": 2025,
+  "date": "2025-10",
+  "type": "Conference",
+  "status": "Published",
+  "url": "https://doi.org/10.1145/3714394.3750568",
+  "code": null,
+  "image": null,
+  "abstract": null,
+  "topics": [
+    "xr",
+    "wearables"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "marton2024gradtree",
+  "title": "GradTree: Learning Axis-Aligned Decision Trees with Gradient Descent",
+  "authors": [
+    {
+      "name": "Marton, Sascha",
+      "memberSlug": "marton"
+    },
+    {
+      "name": "Lüdtke, Stefan",
+      "memberSlug": "ludtke"
+    },
+    {
+      "name": "Bartelt, Christian",
+      "memberSlug": "bartelt"
+    },
+    {
+      "name": "Stuckenschmidt, Heiner",
+      "memberSlug": null
+    }
+  ],
+  "venue": "AAAI 2024",
+  "year": 2024,
+  "date": "2024-02",
+  "type": "Conference",
+  "status": "Published",
+  "url": "https://doi.org/10.1609/aaai.v38i13.29345",
+  "code": null,
+  "image": null,
+  "abstract": "Learns hard, axis-aligned decision trees with gradient descent instead of greedy growth, which avoids locally optimal splits while keeping the tree interpretable.",
+  "topics": [
+    "tabular",
+    "xai"
+  ]
+}

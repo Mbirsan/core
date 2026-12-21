@@ -1,0 +1,34 @@
+{
+  "id": "lime-survey",
+  "title": "Which LIME should I trust? Concepts, Challenges, and Solutions",
+  "authors": [
+    {
+      "name": "Knab, Patrick",
+      "memberSlug": "knab"
+    },
+    {
+      "name": "Marton, Sascha",
+      "memberSlug": "marton"
+    },
+    {
+      "name": "Schlegel, Udo",
+      "memberSlug": null
+    },
+    {
+      "name": "Bartelt, Christian",
+      "memberSlug": "bartelt"
+    }
+  ],
+  "venue": "xAI 2025",
+  "year": 2025,
+  "date": "2025-03",
+  "type": "Conference",
+  "status": "Published",
+  "url": "https://patrick-knab.github.io/which-lime-to-trust/",
+  "code": null,
+  "image": "/papers/LIME.webp",
+  "abstract": null,
+  "topics": [
+    "xai"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "lu2026folding",
+  "title": "Two Stages of Folding: Convergent Mechanisms in AI Protein Folding Trunks",
+  "authors": [
+    {
+      "name": "Lu, Kevin",
+      "memberSlug": null
+    },
+    {
+      "name": "Brinkmann, Jannik",
+      "memberSlug": "brinkmann"
+    },
+    {
+      "name": "Huber, Stefan",
+      "memberSlug": null
+    },
+    {
+      "name": "Mueller, Aaron",
+      "memberSlug": null
+    },
+    {
+      "name": "Belinkov, Yonatan",
+      "memberSlug": null
+    },
+    {
+      "name": "Bau, David",
+      "memberSlug": null
+    },
+    {
+      "name": "Wendler, Chris",
+      "memberSlug": null
+    }
+  ],
+  "venue": "NeurIPS 2026",
+  "year": 2026,
+  "date": "2026-11",
+  "type": "Conference",
+  "status": "Accepted",
+  "url": "https://arxiv.org/abs/2602.06020",
+  "code": "https://github.com/kevinlu4588/ProteinFolding",
+  "image": null,
+  "abstract": "Intervenes on the internal states of ESMFold, OpenFold and Boltz-1 and shows that all three fold proteins in two stages: early blocks carry chemical cues, later blocks build up distance and contact information.",
+  "topics": [
+    "xai",
+    "ml"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "chen2025exploring",
+  "title": "Exploring Singing Breath: Physiological Insights and Directions for Breath-Aware Augmentation in Mixed Reality Design",
+  "authors": [
+    {
+      "name": "Chen, Kanyu",
+      "memberSlug": null
+    },
+    {
+      "name": "Chang, Zhuang",
+      "memberSlug": null
+    },
+    {
+      "name": "Zou, Qianyuan",
+      "memberSlug": null
+    },
+    {
+      "name": "Kunze, Kai",
+      "memberSlug": "kai-kunze"
+    }
+  ],
+  "venue": "Companion of the 2025 ACM International Joint Conference on Pervasive and Ubiquitous Computing",
+  "year": 2025,
+  "date": "2025-10",
+  "type": "Conference",
+  "status": "Published",
+  "url": "https://doi.org/10.1145/3714394.3756159",
+  "code": null,
+  "image": null,
+  "abstract": null,
+  "topics": [
+    "xr",
+    "wearables"
+  ]
+}

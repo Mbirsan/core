@@ -1,0 +1,35 @@
+{
+  "id": "naacl2025",
+  "title": "Large Language Models Share Representations of Latent Grammatical Concepts Across Typologically Diverse Languages",
+  "authors": [
+    {
+      "name": "Brinkmann, Jannik",
+      "memberSlug": "brinkmann"
+    },
+    {
+      "name": "Wendler, Chris",
+      "memberSlug": null
+    },
+    {
+      "name": "Bartelt, Christian",
+      "memberSlug": "bartelt"
+    },
+    {
+      "name": "Mueller, Aaron",
+      "memberSlug": null
+    }
+  ],
+  "venue": "NAACL 2025",
+  "year": 2025,
+  "date": "2025-05",
+  "type": "Conference",
+  "status": "Published",
+  "url": "https://arxiv.org/abs/2501.06346",
+  "code": null,
+  "image": "/papers/naacl2025.webp",
+  "abstract": null,
+  "topics": [
+    "llm",
+    "xai"
+  ]
+}

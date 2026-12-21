@@ -1,0 +1,39 @@
+{
+  "id": "zaidi2025tieboard",
+  "title": "TIEboard: A Digital Educational Tool for Kids Geometric Learning",
+  "authors": [
+    {
+      "name": "Zaidi, Arooj",
+      "memberSlug": null
+    },
+    {
+      "name": "Barbareschi, Giulia",
+      "memberSlug": null
+    },
+    {
+      "name": "Kunze, Kai",
+      "memberSlug": "kai-kunze"
+    },
+    {
+      "name": "Pai, Yun Suen",
+      "memberSlug": null
+    },
+    {
+      "name": "Yamaoka, Junichi",
+      "memberSlug": null
+    }
+  ],
+  "venue": "Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies",
+  "year": 2025,
+  "date": "2025-06",
+  "type": "Conference",
+  "status": "Published",
+  "url": "https://doi.org/10.1145/3729478",
+  "code": null,
+  "image": null,
+  "abstract": null,
+  "page": "/papers/pages/zaidi2025tieboard.webp",
+  "topics": [
+    "design"
+  ]
+}

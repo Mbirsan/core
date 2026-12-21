@@ -1,0 +1,34 @@
+{
+  "id": "attwell2026is",
+  "title": "Is This LLM Library Learning? Evaluation Must Account For Compute and Behaviour",
+  "authors": [
+    {
+      "name": "Berlot-Attwell, Ian",
+      "memberSlug": null
+    },
+    {
+      "name": "Sesterhenn, Tobias",
+      "memberSlug": "sesterhenn"
+    },
+    {
+      "name": "Rudzicz, Frank",
+      "memberSlug": null
+    },
+    {
+      "name": "Si, Xujie",
+      "memberSlug": null
+    }
+  ],
+  "venue": "EACL 2026",
+  "year": 2026,
+  "date": "2026-02",
+  "type": "Conference",
+  "status": "Accepted",
+  "url": "https://aclanthology.org/2026.eacl-long.163/",
+  "code": null,
+  "image": "/papers/eacl_paper.webp",
+  "abstract": null,
+  "topics": [
+    "llm"
+  ]
+}

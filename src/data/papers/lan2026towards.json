@@ -1,0 +1,43 @@
+{
+  "id": "lan2026towards",
+  "title": "Towards EMG-Driven Pseudo-Haptic Feedback for VR Surgical Training",
+  "authors": [
+    {
+      "name": "Lan, Wei",
+      "memberSlug": null
+    },
+    {
+      "name": "Peng, Danyang",
+      "memberSlug": null
+    },
+    {
+      "name": "Xia, Zicheng",
+      "memberSlug": null
+    },
+    {
+      "name": "Langlotz, Tobias",
+      "memberSlug": null
+    },
+    {
+      "name": "Zollmann, Stefanie",
+      "memberSlug": null
+    },
+    {
+      "name": "Kunze, Kai",
+      "memberSlug": "kai-kunze"
+    }
+  ],
+  "venue": "2026 IEEE Conference on Virtual Reality and 3D User Interfaces Abstracts and Workshops (VRW)",
+  "year": 2026,
+  "date": "2026-03",
+  "type": "Workshop",
+  "status": "Published",
+  "url": "https://doi.org/10.1109/VRW70859.2026.00143",
+  "code": null,
+  "image": null,
+  "abstract": null,
+  "topics": [
+    "xr",
+    "wearables"
+  ]
+}

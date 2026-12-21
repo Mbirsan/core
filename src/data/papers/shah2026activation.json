@@ -1,0 +1,31 @@
+{
+  "id": "shah2026activation",
+  "title": "Mitigating Adaptive Attacks against Reasoning Models with Activation Consistency Training",
+  "authors": [
+    {
+      "name": "Shah, Avidan",
+      "memberSlug": null
+    },
+    {
+      "name": "Brinkmann, Jannik",
+      "memberSlug": "brinkmann"
+    },
+    {
+      "name": "Angell, Rico",
+      "memberSlug": null
+    }
+  ],
+  "venue": "NeurIPS 2026 (FLMSec Workshop)",
+  "year": 2026,
+  "date": "2026-11",
+  "type": "Workshop",
+  "status": "Accepted",
+  "url": "https://openreview.net/forum?id=iQqYYBo3EQ",
+  "code": null,
+  "image": null,
+  "abstract": "Fine-tunes a reasoning model so its hidden activations on an adversarially rewritten prompt match those on the clean prompt, making it more robust against an adaptive prompt-injection attacker.",
+  "topics": [
+    "llm",
+    "xai"
+  ]
+}
