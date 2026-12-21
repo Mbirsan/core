@@ -14,7 +14,8 @@
     "optimize-images": "node scripts/optimize-images.mjs",
     "brand-guide": "node scripts/brand-guide.mjs",
     "brand-kit": "node scripts/brand-guide.mjs && node scripts/brand-kit.mjs",
-    "replace-video": "node scripts/replace-video.mjs"
+    "replace-video": "node scripts/replace-video.mjs",
+    "add-paper": "node scripts/add-paper.mjs"
   },
   "dependencies": {
     "@fontsource/ibm-plex-sans": "5.3.0",
