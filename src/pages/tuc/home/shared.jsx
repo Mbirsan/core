@@ -29,7 +29,8 @@ export const MemberPhoto = ({ member, className = '', imgClassName = '', fallbac
     )
 }
 
-const ICON_LINK = 'inline-flex h-8 w-8 items-center justify-center rounded-full transition-colors'
+// relative z-10: above a name link stretched over the whole row (tuc/Home.jsx).
+const ICON_LINK = 'relative z-10 inline-flex h-8 w-8 items-center justify-center rounded-full transition-colors'
 
 // The links of a member without a business card, shown beside them instead.
 const PROFILE_LINKS = [

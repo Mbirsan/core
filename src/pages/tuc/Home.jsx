@@ -6,6 +6,7 @@ import ThirdPartyLogo from '../../components/common/ThirdPartyLogo'
 import ShellLink from '../../components/common/ShellLink'
 import { MemberPhoto, MemberLinks } from './home/shared'
 import MemberLink from '../../components/team/MemberLink'
+import { hasCard } from '../../data/team'
 import { groupMembers, stats, hero, about, topics, work, affiliations, contact, groupPhoto, roleLabel, displayName } from './home/content'
 
 
@@ -23,11 +24,19 @@ const H2 = ({ children }) => (
     </h2>
 )
 
+// With a business card, the whole row opens it: the name link is stretched
+// over the row, and the icons sit above it.
 const Person = ({ m, txt }) => (
-    <li className="group flex items-center gap-4 rounded-xl p-3 transition hover:bg-site-100/50">
+    <li className={`group relative flex items-center gap-4 rounded-xl p-3 transition ${hasCard(m) ? 'hover:bg-site-100/50 has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-primary-400' : ''}`}>
         <MemberPhoto member={m} className="h-16 w-16 shrink-0 rounded-full ring-2 ring-white shadow" />
         <div className="min-w-0">
-            <h3 className="font-semibold leading-snug"><MemberLink slug={m.slug} className="transition-colors hover:text-primary-700">{displayName(m)}</MemberLink></h3>
+            <h3 className="font-semibold leading-snug">
+                {hasCard(m) ? (
+                    <MemberLink slug={m.slug} className="transition-colors after:absolute after:inset-0 after:rounded-xl after:content-[''] focus:outline-none group-hover:text-primary-700">{displayName(m)}</MemberLink>
+                ) : (
+                    displayName(m)
+                )}
+            </h3>
             <p className="text-sm text-slate-600">{txt(roleLabel(m))}</p>
             <MemberLinks member={m} className="-ml-2 text-slate-500 [&_a:hover]:bg-white [&_a:hover]:text-primary-700" />
         </div>
